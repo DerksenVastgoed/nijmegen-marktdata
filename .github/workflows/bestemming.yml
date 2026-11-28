@@ -105,7 +105,14 @@ jobs:
           KETEN="${{ github.event.inputs.keten }}"
           KETEN="${KETEN:-0}"
           echo "Nog $REST te gaan, deze ronde $OPGEHAALD opgehaald, schakel $KETEN"
-          if [ "$REST" -gt 0 ] && [ "$OPGEHAALD" -gt 0 ] && [ "$KETEN" -lt 15 ]; then
+          # HOOGSTENS 40 SCHAKELS (29 november; was 15). Gemeten op 28
+          # november: 363 tot 599 panden per ronde, na schakel 7 nog 7046 te
+          # gaan; bij de traagste ronde zijn dat 20 rondes, klaar bij schakel
+          # 27. Met 15 bleven er zo'n 4000 tot de wekelijkse ronde liggen. Een
+          # rem op "te gaan moet dalen" kan niet: in ronde 3 steeg te gaan van
+          # 9547 naar 10119 terwijl die ronde 723 panden afmaakte. De rem op
+          # nul opgehaald blijft; 40 is de grens als dat ooit niet genoeg is.
+          if [ "$REST" -gt 0 ] && [ "$OPGEHAALD" -gt 0 ] && [ "$KETEN" -lt 40 ]; then
             gh workflow run bestemming.yml -f modus=alles -f minuten=120 \
               -f keten="$((KETEN + 1))"
             echo "Vervolgronde gestart"
