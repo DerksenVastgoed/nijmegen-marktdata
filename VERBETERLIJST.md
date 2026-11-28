@@ -20,7 +20,8 @@ Wat nog niet klopt sinds de splitsing van 11 november 2026.
   helemaal opnieuw gevraagd: de hele ring, zes lagen per pand. Dat kost
   meerdere runs van 120 minuten. Sinds de vervolgronde (zelfde patroon als
   inhaal-3dbag.yml) start een ronde met alles zichzelf opnieuw tot de
-  wachtrij leeg is, met maximaal 15 schakels. De maten van de maatvoering
+  wachtrij leeg is, met maximaal 40 schakels (was 15; op 28 november bleek
+  15 niet genoeg voor de ring, zie de vervolgstap in bestemming.yml). De maten van de maatvoering
   (zevende laag) staan in het veld 'maatvoering', gemeten op 28 november.
 
 - **planregels.py (28 november)** haalt de tekst op van elk artikel waar een
