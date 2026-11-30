@@ -411,11 +411,25 @@ def lees(pad=UIT_PAD):
         return {}
 
 
+def _bestemmingen(pad=BESTEMMINGEN):
+    """
+    bestemmingen.json via bestemming.lees, de enige lezer van dat bestand.
+    Sinds 30 november staan de verwijzingen daar als nummers in een tabel;
+    een eigen json.load zag dan nummers in plaats van links, en vond geen
+    enkel artikel meer. Een ontbrekend bestand blijft een fout, zoals voorheen
+    met open().
+    """
+    import os
+    import bestemming
+    if not os.path.exists(pad):
+        raise FileNotFoundError(pad)
+    return bestemming.lees(pad, streng=True)
+
+
 def ophalen(minuten, bestemmingen_pad=BESTEMMINGEN, uit_pad=UIT_PAD,
             verslag_pad=VERSLAG, haal=None):
     haal = haal or _haal
-    with open(bestemmingen_pad, encoding="utf-8") as f:
-        links = links_uit(json.load(f))
+    links = links_uit(_bestemmingen(bestemmingen_pad))
     opgeslagen = lees(uit_pad)
     artikelen = opgeslagen.setdefault("artikelen", {})
     wachtrij = [u for u in sorted(links) if te_halen(u, artikelen)]
@@ -476,8 +490,7 @@ def hotel(bestemmingen_pad=BESTEMMINGEN, uit_pad=UIT_PAD):
     'pension' of 'logies' noemt. Letterlijk, omdat een horecacategorie per
     plan anders kan zijn ingevuld; die afleiding hoort niet in deze lijst.
     """
-    with open(bestemmingen_pad, encoding="utf-8") as f:
-        panden = json.load(f).get("panden") or {}
+    panden = _bestemmingen(bestemmingen_pad).get("panden") or {}
     artikelen = lees(uit_pad).get("artikelen") or {}
     rijen = []
     for p, rec in panden.items():
@@ -663,8 +676,17 @@ def proef():
     # tekst staan, de rest komt binnen.
     d = tempfile.mkdtemp()
     bp, up, vp = (os.path.join(d, n) for n in ("b.json", "u.json", "v.md"))
-    with open(bp, "w", encoding="utf-8") as f:
-        json.dump(best, f)
+    # Ingepakt, zoals bestemming.py het sinds 30 november wegschrijft: de
+    # verwijzingen als nummers in de verwijzingstabel.
+    import bestemming
+    bestemming.schrijven(best, bp)
+    try:
+        _ingepakt = links_uit(_bestemmingen(bp))
+    except (AttributeError, TypeError) as e:
+        _ingepakt = repr(e)
+    if _ingepakt != links:
+        afw.append(f"een ingepakt bestemmingenbestand geeft andere links: "
+                   f"{_ingepakt}")
     oud = {"artikelen": {BRON + "FBP/r_FBP.html": {
         "titel": "oud", "tekst": "oude tekst", "gehaald": "2026-01-01"}}}
     with open(up, "w", encoding="utf-8") as f:
@@ -680,6 +702,8 @@ def proef():
         stdout, sys.stdout = sys.stdout, open(os.devnull, "w")
         try:
             ophalen(0, bp, up, vp, haal=nep)
+        except (AttributeError, TypeError) as e:
+            afw.append(f"ophalen valt om op het bestemmingenbestand: {e!r}")
         finally:
             sys.stdout.close()
             sys.stdout = stdout
@@ -691,7 +715,8 @@ def proef():
     if u.get(BRON + "BP5000/r_BP5000_2.10.html", {}).get("titel") != \
             "r_BP5000_2.10.html":
         afw.append(f"een gelukte ophaling staat er niet in: {sorted(u)}")
-    if "- mislukt: 1" not in open(vp, encoding="utf-8").read():
+    if not os.path.exists(vp) or \
+            "- mislukt: 1" not in open(vp, encoding="utf-8").read():
         afw.append("het verslag telt de mislukte ophaling niet")
 
     for a in afw:
