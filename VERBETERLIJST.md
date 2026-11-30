@@ -23,6 +23,10 @@ Wat nog niet klopt sinds de splitsing van 11 november 2026.
   wachtrij leeg is, met maximaal 40 schakels (was 15; op 28 november bleek
   15 niet genoeg voor de ring, zie de vervolgstap in bestemming.yml). De maten van de maatvoering
   (zevende laag) staan in het veld 'maatvoering', gemeten op 28 november.
+  Sinds 30 november staan de verwijzingen als nummers in een tabel (zie
+  TABEL in bestemming.py): 104.543.574 naar 19.209.802 bytes. Het grootste
+  veld is daarna 'plangebied', 8.231.141 bytes over 10.296 panden; of dat
+  ook herhaling is, is niet geteld.
 
 - **planregels.py (28 november)** haalt de tekst op van elk artikel waar een
   bestemming naar wijst, en koppelt elke functieaanduiding aan zijn bepaling

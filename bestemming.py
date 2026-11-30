@@ -285,12 +285,125 @@ def zoek(tekst, bestemming=None, pad=UIT_PAD):
     return sorted(uit, key=lambda r: r[1])
 
 
-def lees(pad=UIT_PAD):
+def lees(pad=UIT_PAD, streng=False):
+    """
+    bestemmingen.json zoals de code hem kent: elk pand met zijn eigen
+    verwijzingen uitgeschreven, ook als het bestand ze als nummers in de
+    verwijzingstabel bewaart (zie inpakken). Een bestand zonder tabel, van
+    voor 30 november, komt ongewijzigd terug.
+
+    streng: een bestand dat er is maar niet te lezen is, geeft een fout in
+    plaats van een leeg bestand. Voor ophalen, dat het resultaat terugschrijft:
+    een leeg begin zou de hele voorraad overschrijven. Lezers (het dossier,
+    de brief) houden het oude gedrag: niet te lezen is niet gevraagd.
+    """
     try:
         with open(pad, encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
+            return uitpakken(json.load(f))
+    except FileNotFoundError:
         return {"bron": "", "panden": {}}
+    except Exception:
+        if streng:
+            raise
+        return {"bron": "", "panden": {}}
+
+
+# DE VERWIJZINGEN STAAN ÉÉN KEER IN HET BESTAND (30 november 2026). Op 30
+# november om 01:15 UTC weigerde GitHub de push van de ronde: "File
+# bestemmingen.json is 105.20 MB; this exceeds GitHub's file size limit of
+# 100.00 MB". Gemeten op het bestand van main (104.543.574 bytes, 10.296
+# panden): het veld 'verwijzingen' was 77.526.916 bytes, met 186.111
+# verwijzingen waarvan er 655 verschillend waren (153.259 bytes). Elk pand
+# droeg dezelfde plancode en link naar de planregels opnieuw mee. Het bestand
+# groeide op 29 november met 4,1 tot 6,1 miljoen bytes per ronde, en er
+# stonden nog 404 panden open. Daarom staat elke verschillende verwijzing nu
+# een keer in TABEL, en verwijst een pand ernaar met een nummer. Alleen het
+# bestand verandert: lees() schrijft de nummers weer uit, zodat elke lezer in
+# het geheugen hetzelfde record ziet als voorheen.
+TABEL = "verwijzingstabel"
+# GitHub weigert een bestand boven 100 MiB; het bestand van 104.543.574 bytes
+# (99,70 MiB) kwam er nog door. 90 MiB is een gekozen marge, geen gemeten
+# grens: ophalen meldt een fout voor het bestand wordt teruggezet, zodat een
+# te groot bestand een leesbare melding geeft in plaats van een geweigerde
+# push zonder uitleg.
+GRENS_BYTES = 90 * 1024 * 1024
+
+
+def inpakken(opgeslagen):
+    """De vorm op schijf: verwijzingen als nummers in TABEL."""
+    tabel, nummer, panden = [], {}, {}
+    for p, rec in (opgeslagen.get("panden") or {}).items():
+        verw = rec.get("verwijzingen")
+        if isinstance(verw, dict):
+            nrs = {}
+            for laag, lijst in verw.items():
+                if lijst is None:
+                    # None is "niet te lezen"; dat blijft het.
+                    nrs[laag] = None
+                    continue
+                nrs[laag] = []
+                for v in lijst:
+                    s = json.dumps(v, sort_keys=True, ensure_ascii=False)
+                    if s not in nummer:
+                        nummer[s] = len(tabel)
+                        tabel.append(v)
+                    nrs[laag].append(nummer[s])
+            rec = dict(rec, verwijzingen=nrs)
+        panden[p] = rec
+    uit = {}
+    for k, v in opgeslagen.items():
+        if k == TABEL:
+            continue
+        if k == "panden":
+            uit[TABEL] = tabel
+            uit["panden"] = panden
+        else:
+            uit[k] = v
+    if "panden" not in uit:
+        uit[TABEL], uit["panden"] = tabel, panden
+    return uit
+
+
+def uitpakken(opgeslagen):
+    """
+    De vorm in het geheugen: elk pand met zijn eigen verwijzingen. Elk pand
+    krijgt een eigen kopie, zodat een wijziging aan het ene record niet in
+    alle panden met dezelfde verwijzing terechtkomt. Een nummer buiten de
+    tabel is een fout, geen lege verwijzing.
+    """
+    if not isinstance(opgeslagen, dict) or TABEL not in opgeslagen:
+        return opgeslagen
+    tabel = [json.dumps(v, ensure_ascii=False) for v in opgeslagen[TABEL]]
+    panden = {}
+    for p, rec in (opgeslagen.get("panden") or {}).items():
+        verw = rec.get("verwijzingen")
+        if isinstance(verw, dict):
+            rec = dict(rec, verwijzingen={
+                laag: None if nrs is None else [json.loads(tabel[i])
+                                                for i in nrs]
+                for laag, nrs in verw.items()})
+        panden[p] = rec
+    return {k: (panden if k == "panden" else v)
+            for k, v in opgeslagen.items() if k != TABEL}
+
+
+def schrijven(opgeslagen, pad=UIT_PAD):
+    """Ingepakt wegschrijven; geeft het aantal bytes terug."""
+    import os
+    with open(pad, "w", encoding="utf-8") as f:
+        json.dump(inpakken(opgeslagen), f, ensure_ascii=False, indent=1)
+    return os.path.getsize(pad)
+
+
+def te_groot(grootte, grens=GRENS_BYTES):
+    """De melding als het bestand boven de grens komt, anders None."""
+    if grootte <= grens:
+        return None
+    def punten(n):
+        return f"{n:_}".replace("_", ".")
+    return (f"bestemmingen.json is {punten(grootte)} bytes, boven de grens "
+            f"van {punten(grens)} bytes (GitHub weigert boven 104.857.600). "
+            f"Niet teruggezet; kijk welk veld groeit voor de volgende ronde.")
 
 
 def verken(punten_adres):
@@ -328,8 +441,8 @@ def verken(punten_adres):
     return 0
 
 
-def ophalen(minuten, rest_pad=None):
-    opgeslagen = lees()
+def ophalen(minuten, rest_pad=None, pad=UIT_PAD):
+    opgeslagen = lees(pad, streng=True)
     panden = opgeslagen.setdefault("panden", {})
     punten = punten_per_pand(met_niet_woningen=True)
     wachtrij = [(p, te_vragen(panden.get(p))) for p in punten]
@@ -376,8 +489,12 @@ def ophalen(minuten, rest_pad=None):
                           "PDOK, CC-0; niet volledig, twee keer per jaar "
                           "bijgewerkt, zonder plannen in de nieuwe standaard")
     opgeslagen["bijgewerkt"] = dt.date.today().isoformat()
-    with open(UIT_PAD, "w", encoding="utf-8") as f:
-        json.dump(opgeslagen, f, ensure_ascii=False, indent=1)
+    melding = te_groot(schrijven(opgeslagen, pad))
+    if melding:
+        # Exitcode 1: de stap Terugcommitten in bestemming.yml draait dan
+        # niet, en de vervolgronde ook niet.
+        print("FOUT: " + melding, file=sys.stderr)
+        return 1
     if rest_pad:
         # Voor de vervolgronde in bestemming.yml: door zolang er rest is en
         # deze ronde iets opleverde (zelfde regel als inhaal-3dbag.yml).
@@ -939,6 +1056,73 @@ def proef():
                    f"{rest_stand(10, 10, 0)}, {rest_stand(10, 3, 1)}")
     if rest_stand(10, 0, 21)["opgehaald"] != 0:
         afw.append("een ronde zonder resultaat telt als opgehaald")
+
+    # DE VERWIJZINGSTABEL (30 november): heen en terug exact hetzelfde, elke
+    # verschillende verwijzing een keer, en een oud bestand ongewijzigd.
+    _a = {"naam": "Waarde - Archeologie 4", "plan": "FBP", "artikel": "",
+          "tekst": "https://r/a.html#_6", "typeplan": "", "planstatus": ""}
+    _m = {"naam": "maatvoering", "plan": "BP", "artikel": "", "tekst": "",
+          "typeplan": "", "planstatus": "", "maten": {"bouwhoogte": "13"}}
+    _vol = {"bron": "b", "panden": {
+        "A": {"adres": "A 1", "dubbelbestemming": ["Waarde - Archeologie 4"],
+              "verwijzingen": {"dubbelbestemming": [_a], "maatvoering": [_m],
+                               "gebiedsaanduiding": [],
+                               "bouwaanduiding": None}},
+        "B": {"adres": "B 2", "verwijzingen": {"dubbelbestemming": [_a],
+                                               "maatvoering": [dict(_m)]}},
+        "C": {"adres": "C 3", "enkelbestemming": ["Wonen"]}},
+        "bijgewerkt": "2026-11-30"}
+    _in = inpakken(_vol)
+    if uitpakken(json.loads(json.dumps(_in))) != _vol:
+        afw.append("inpakken en uitpakken geven niet hetzelfde record: "
+                   f"{uitpakken(json.loads(json.dumps(_in)))}")
+    if len(_in.get(TABEL) or []) != 2:
+        afw.append(f"de verwijzingstabel bevat dubbele verwijzingen: "
+                   f"{_in.get(TABEL)}")
+    if list(_in) != ["bron", TABEL, "panden", "bijgewerkt"]:
+        afw.append(f"de volgorde van het bestand verandert: {list(_in)}")
+    _oud = json.loads(json.dumps(_vol))
+    if uitpakken(_oud) != _vol:
+        afw.append("een oud bestand zonder verwijzingstabel wordt anders "
+                   "gelezen")
+    try:
+        _uit = uitpakken(json.loads(json.dumps(_in)))
+        _uit["panden"]["A"]["verwijzingen"]["dubbelbestemming"][0]["naam"] \
+            = "x"
+        if _uit["panden"]["B"]["verwijzingen"]["dubbelbestemming"][0][
+                "naam"] != "Waarde - Archeologie 4":
+            afw.append("panden delen na uitpakken dezelfde verwijzing")
+    except (TypeError, KeyError, IndexError) as e:
+        afw.append(f"uitpakken geeft geen verwijzingen terug: {e!r}")
+    fd, _tp = tempfile.mkstemp(suffix=".json")
+    os.close(fd)
+    try:
+        _n = schrijven(_vol, _tp)
+        if lees(_tp) != _vol or _n != os.path.getsize(_tp):
+            afw.append("schrijven en lees geven niet hetzelfde bestand terug")
+        with open(_tp, "w", encoding="utf-8") as f:
+            json.dump(dict(_in, panden={"A": {"verwijzingen": {
+                "dubbelbestemming": [7]}}}), f)
+        if lees(_tp) != {"bron": "", "panden": {}}:
+            afw.append("een kapot bestand geeft een lezer iets anders dan leeg")
+        with open(_tp, encoding="utf-8") as f:
+            _kapot = f.read()
+        try:
+            # Een minuut van bijna nul: komt ophalen toch voorbij het lezen,
+            # dan stopt de wachtrij meteen en vraagt de proef niets aan PDOK.
+            ophalen(1e-9, pad=_tp)
+            afw.append("ophalen begint leeg bij een kapot bestand")
+        except Exception:
+            pass
+        with open(_tp, encoding="utf-8") as f:
+            if f.read() != _kapot:
+                afw.append("ophalen overschrijft een kapot bestand")
+    finally:
+        os.unlink(_tp)
+    if te_groot(GRENS_BYTES) is not None or te_groot(GRENS_BYTES + 1) is None:
+        afw.append("een bestand boven de grens wordt niet gemeld")
+    if GRENS_BYTES >= 100 * 1024 * 1024:
+        afw.append("de grens ligt niet onder die van GitHub")
 
     for a in afw:
         print("AFWIJKING: " + a, file=sys.stderr)

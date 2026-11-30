@@ -538,6 +538,24 @@ proef: bestemming:de lezer neemt andere velden dan 'naam'
 soort: gegevens
 
 ---
+eis: bestemmingen.json bewaart elke verschillende verwijzing een keer, elke
+  lezer krijgt via bestemming.lees exact het record van voorheen, en een
+  ronde die het bestand boven de grens brengt zet het niet terug.
+waarom: 30 november 2026, 01:15 UTC. GitHub weigerde de push van de ronde
+  Bestemmingen per pand: "File bestemmingen.json is 105.20 MB; this exceeds
+  GitHub's file size limit of 100.00 MB". Op main stond 104.543.574 bytes,
+  waarvan 77.526.916 in 'verwijzingen': 186.111 verwijzingen, 655
+  verschillend. Na inpakken 19.209.802 bytes, en heen en terug gelijk voor
+  alle 10.296 panden. planregels.py las het bestand met een eigen json.load
+  en had na het inpakken nummers in plaats van links gezien.
+proef: bestemming:de verwijzingstabel bevat dubbele verwijzingen;
+  bestemming:inpakken en uitpakken geven niet hetzelfde record;
+  bestemming:een bestand boven de grens wordt niet gemeld;
+  bestemming:ophalen overschrijft een kapot bestand;
+  planregels:een ingepakt bestemmingenbestand geeft andere links
+soort: gegevens
+
+---
 eis: Of een pand in een rijksbeschermd gezicht ligt, wordt per pand gemeten
   op het vlak van de RCE, niet per buurt aangenomen.
 waarom: 17 oktober. BESCHERMD_GEZICHT stond per buurt als vaste tekst, met
