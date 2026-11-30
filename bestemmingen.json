@@ -8950,6 +8950,692 @@
    "tekst": "",
    "typeplan": "bestemmingsplan",
    "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Maatschappelijk",
+   "plan": "NL.IMRO.0268.BP3011-OH01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3011-OH01/r_NL.IMRO.0268.BP3011-OH01_2.4.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "onherroepelijk"
+  },
+  {
+   "naam": "maximale goot- en bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP3011-OH01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "onherroepelijk",
+   "maten": {
+    "maximum bouwhoogte (m)": "12",
+    "maximum goothoogte (m)": "12"
+   }
+  },
+  {
+   "naam": "Groen",
+   "plan": "NL.IMRO.0268.BP5500-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.11.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximale goot- en bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP5500-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "5",
+    "maximum goothoogte (m)": "5"
+   }
+  },
+  {
+   "naam": "Gemengd Quartier Romain",
+   "plan": "NL.IMRO.026800008000-",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art12.html",
+   "typeplan": "gemeentelijk plan; bestemmingsplan artikel 10",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "veiligheidszone - vervoer gevaarlijke stoffen 2",
+   "plan": "NL.IMRO.0268.BP8005-VG01",
+   "artikel": "13.3",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8005-VG01/r_NL.IMRO.0268.BP8005-VG01.html#_13.3_Veiligheidszone-vervoergevaarlijkestoffen2",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum goothoogte (m), maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP8005-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "50",
+    "maximum goothoogte (m)": "50"
+   }
+  },
+  {
+   "naam": "maximum goothoogte (m), maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP8005-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "62",
+    "maximum goothoogte (m)": "62"
+   }
+  },
+  {
+   "naam": "maximum bouwhoogte (m), maximum bebouwingspercentage (%)",
+   "plan": "NL.IMRO.0268.BP8005-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bebouwingspercentage (%)": "50",
+    "maximum bouwhoogte (m)": "70"
+   }
+  },
+  {
+   "naam": "maximum goothoogte (m), maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP8005-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "24",
+    "maximum goothoogte (m)": "24"
+   }
+  },
+  {
+   "naam": "Waarde - Archeologie 3",
+   "plan": "NL.IMRO.0268.BP13004-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13004-VG01/r_NL.IMRO.0268.BP13004-VG01.html#_5_Waarde-Archeologie3",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Gemengd - 1",
+   "plan": "NL.IMRO.0268.BP13004-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13004-VG01/r_NL.IMRO.0268.BP13004-VG01.html#_3_Gemengd-1",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "onderwijs",
+   "plan": "NL.IMRO.0268.BP13004-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Nijmegen Oost - 4 (Hugo de Grootstraat 41, Basisschool de Buut)",
+   "plan": "NL.IMRO.0268.BP13004-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13004-VG01/r_NL.IMRO.0268.BP13004-VG01.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13004-VG01/t_NL.IMRO.0268.BP13004-VG01.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum goothoogte (m), maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP13004-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "10",
+    "maximum goothoogte (m)": "10"
+   }
+  },
+  {
+   "naam": "Waarde - Archeologie 3",
+   "plan": "NL.IMRO.0268.BP37000-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37000-VG01/r_NL.IMRO.0268.BP37000-VG01.html#_8_Waarde-Archeologie3",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Hoogspanningsleiding",
+   "plan": "NL.IMRO.02680000428-",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/v_NL.IMRO.02680000428-0001_art12.html",
+   "typeplan": "gemeentelijk plan; bestemmingsplan artikel 10",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Gemengd",
+   "plan": "NL.IMRO.0268.BP37000-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37000-VG01/r_NL.IMRO.0268.BP37000-VG01.html#_3_Gemengd",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Bedrijf categorie 2",
+   "plan": "NL.IMRO.02680000428-",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/v_NL.IMRO.02680000428-0001_art03.html",
+   "typeplan": "gemeentelijk plan; bestemmingsplan artikel 10",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "specifieke vorm van gemengd - 2",
+   "plan": "NL.IMRO.0268.BP37000-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "overige zone - .geluidgezoneerd industrieterrein",
+   "plan": "NL.IMRO.0268.BP37000-VG01",
+   "artikel": "15.1",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37000-VG01/r_NL.IMRO.0268.BP37000-VG01.html#_15.1_geluidgezoneerdindustrieterrein",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Stadsbrug",
+   "plan": "NL.IMRO.02680000428-",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/t_NL.IMRO.02680000428-0001.pdf,https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/vb_NL.IMRO.02680000428-0001.pdf,https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/v_NL.IMRO.02680000428-0001.html",
+   "typeplan": "gemeentelijk plan; bestemmingsplan artikel 10",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Nijmegen Mercuriuspark",
+   "plan": "NL.IMRO.0268.BP37000-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37000-VG01/r_NL.IMRO.0268.BP37000-VG01.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37000-VG01/t_NL.IMRO.0268.BP37000-VG01.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum bouwhoogte (m), maximum bebouwingspercentage (%)",
+   "plan": "NL.IMRO.0268.BP37000-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bebouwingspercentage (%)": "70",
+    "maximum bouwhoogte (m)": "18"
+   }
+  },
+  {
+   "naam": "maatvoeringsvlak",
+   "plan": "NL.IMRO.02680000428-",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "gemeentelijk plan; bestemmingsplan artikel 10",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maatvoering; bebouwingspercentage terrein (%)": "80",
+    "maatvoering; hoogte; bouwhoogte; maximum bouwhoogte (m)": "18",
+    "maatvoering; hoogte; goothoogte; maximum goothoogte (m)": "18"
+   }
+  },
+  {
+   "naam": "Waarde - Archeologie 3",
+   "plan": "NL.IMRO.0268.BP5015-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5015-VG01/r_NL.IMRO.0268.BP5015-VG01.html#_5_Waarde-Archeologie3",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Gemengd",
+   "plan": "NL.IMRO.0268.BP5015-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5015-VG01/r_NL.IMRO.0268.BP5015-VG01.html#_3_Gemengd",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "terras",
+   "plan": "NL.IMRO.0268.BP5015-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Nijmegen Centrum - Binnenstad - 15 (optopping appartementen, voormalig VenD pand)",
+   "plan": "NL.IMRO.0268.BP5015-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5015-VG01/b_NL.IMRO.0268.BP5015-VG01_tb.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5015-VG01/r_NL.IMRO.0268.BP5015-VG01.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5015-VG01/t_NL.IMRO.0268.BP5015-VG01.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum goothoogte (m), maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP5015-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "16,5",
+    "maximum goothoogte (m)": "16,5"
+   }
+  },
+  {
+   "naam": "Maatschappelijk",
+   "plan": "NL.IMRO.0268.BP13001-VG02",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13001-VG02/r_NL.IMRO.0268.BP13001-VG02.html#_5_Maatschappelijk",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum goothoogte (m), maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP13001-VG02",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "8",
+    "maximum goothoogte (m)": "8"
+   }
+  },
+  {
+   "naam": "specifieke vorm van bedrijf - .kringloopbedrijf",
+   "plan": "NL.IMRO.0268.BP41W60-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Gemengd categorie 2",
+   "plan": "NL.IMRO.02680000428-",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/v_NL.IMRO.02680000428-0001_art06.html",
+   "typeplan": "gemeentelijk plan; bestemmingsplan artikel 10",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximale goot-, bouwhoogte (m) en maximum bebouwingspercentage (%)",
+   "plan": "NL.IMRO.0268.BP13000-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bebouwingspercentage terrein (%)": "55",
+    "maximum bouwhoogte (m)": "4",
+    "maximum goothoogte (m)": "4"
+   }
+  },
+  {
+   "naam": "Bedrijf",
+   "plan": "NL.IMRO.0268.BP9000-VG02",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.3.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximale goot- en bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP9000-VG02",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "4",
+    "maximum goothoogte (m)": "4"
+   }
+  },
+  {
+   "naam": "Waarde - Archeologie 3",
+   "plan": "NL.IMRO.0268.BP5501-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5501-VG01/r_NL.IMRO.0268.BP5501-VG01.html#_9_Waarde-Archeologie3",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Gemengd",
+   "plan": "NL.IMRO.0268.BP5501-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5501-VG01/r_NL.IMRO.0268.BP5501-VG01.html#_3_Gemengd",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "veiligheidszone - vervoer gevaarlijke stoffen 2",
+   "plan": "NL.IMRO.0268.BP5501-VG01",
+   "artikel": "14.1",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5501-VG01/r_NL.IMRO.0268.BP5501-VG01.html#_14.1_veiligheidszone-vervoergevaarlijkestoffen2",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Nijmegen Centrum - Stationsomgeving - 1 (Stationsplein 12-23)",
+   "plan": "NL.IMRO.0268.BP5501-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5501-VG01/r_NL.IMRO.0268.BP5501-VG01.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5501-VG01/t_NL.IMRO.0268.BP5501-VG01.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum goothoogte (m), maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP5501-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "23",
+    "maximum goothoogte (m)": "23"
+   }
+  },
+  {
+   "naam": "Waarde - Archeologie 3",
+   "plan": "NL.IMRO.0268.BP13012-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13012-VG01/r_NL.IMRO.0268.BP13012-VG01.html#_6_Waarde-Archeologie3",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Wonen",
+   "plan": "NL.IMRO.0268.BP13012-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13012-VG01/r_NL.IMRO.0268.BP13012-VG01.html#_5_Wonen",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "specifieke vorm van wonen - centraal wonen",
+   "plan": "NL.IMRO.0268.BP13012-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "parkeergarage",
+   "plan": "NL.IMRO.0268.BP13012-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Nijmegen Oost - 12 (Berg en Dalseweg 293 -295)",
+   "plan": "NL.IMRO.0268.BP13012-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13012-VG01/r_NL.IMRO.0268.BP13012-VG01.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13012-VG01/t_NL.IMRO.0268.BP13012-VG01.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximale goot-, bouwhoogte (m) en maximum bebouwingspercentage (%)",
+   "plan": "NL.IMRO.0268.BP13000-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bebouwingspercentage terrein (%)": "40",
+    "maximum bouwhoogte (m)": "10",
+    "maximum goothoogte (m)": "8"
+   }
+  },
+  {
+   "naam": "maximum aantal wooneenheden",
+   "plan": "NL.IMRO.0268.BP13012-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum aantal wooneenheden": "48"
+   }
+  },
+  {
+   "naam": "maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP13012-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "5"
+   }
+  },
+  {
+   "naam": "Leiding - Hoogspanningsverbinding",
+   "plan": "NL.IMRO.0268.BP10000-VG02",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_2.23.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Bedrijf - Electriciteitscentrale",
+   "plan": "NL.IMRO.0268.BP10000-VG02",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_2.5.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximale bouwhoogte (m) en maximum bebouwingspercentage (%)",
+   "plan": "NL.IMRO.0268.BP10000-VG02",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bebouwingspercentage terrein (%)": "20",
+    "maximum bouwhoogte (m)": "33"
+   }
+  },
+  {
+   "naam": "specifieke vorm van gemengd - 3",
+   "plan": "NL.IMRO.0268.BP8005-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "specifieke vorm van waarde - archeologie nap 9,95",
+   "plan": "NL.IMRO.0268.BP8005-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum bebouwingspercentage (%)",
+   "plan": "NL.IMRO.0268.BP8005-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bebouwingspercentage (%)": "60"
+   }
+  },
+  {
+   "naam": "Waarde - Archeologie 2",
+   "plan": "NL.IMRO.0268.BP5016-VG02",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG02/r_NL.IMRO.0268.BP5016-VG02.html#_5_Waarde-Archeologie2",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Waarde - Archeologie 2",
+   "plan": "NL.IMRO.0268.BP5016-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG01/r_NL.IMRO.0268.BP5016-VG01.html#_5_Waarde-Archeologie2",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Centrum",
+   "plan": "NL.IMRO.0268.BP5016-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG01/r_NL.IMRO.0268.BP5016-VG01.html#_3_Centrum",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Centrum",
+   "plan": "NL.IMRO.0268.BP5016-VG02",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG02/r_NL.IMRO.0268.BP5016-VG02.html#_3_Centrum",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "supermarkt",
+   "plan": "NL.IMRO.0268.BP5016-VG02",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "supermarkt",
+   "plan": "NL.IMRO.0268.BP5016-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage)",
+   "plan": "NL.IMRO.0268.BP5016-VG01",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG01/b_NL.IMRO.0268.BP5016-VG01_tb.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG01/r_NL.IMRO.0268.BP5016-VG01.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG01/t_NL.IMRO.0268.BP5016-VG01.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage)",
+   "plan": "NL.IMRO.0268.BP5016-VG02",
+   "artikel": "",
+   "tekst": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG02/b_NL.IMRO.0268.BP5016-VG02_tb.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG02/r_NL.IMRO.0268.BP5016-VG02.html,https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG02/t_NL.IMRO.0268.BP5016-VG02.html",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP5016-VG02",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "18"
+   }
+  },
+  {
+   "naam": "maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP5016-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "18"
+   }
+  },
+  {
+   "naam": "maatschappelijk",
+   "plan": "NL.IMRO.0268.BP5016-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maatschappelijk",
+   "plan": "NL.IMRO.0268.BP5016-VG02",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP5016-VG02",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "27"
+   }
+  },
+  {
+   "naam": "maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP5016-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "27"
+   }
+  },
+  {
+   "naam": "horeca",
+   "plan": "NL.IMRO.0268.BP5016-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "horeca",
+   "plan": "NL.IMRO.0268.BP5016-VG02",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld"
+  },
+  {
+   "naam": "maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP5016-VG01",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "8"
+   }
+  },
+  {
+   "naam": "maximum bouwhoogte (m)",
+   "plan": "NL.IMRO.0268.BP5016-VG02",
+   "artikel": "",
+   "tekst": "",
+   "typeplan": "bestemmingsplan",
+   "planstatus": "vastgesteld",
+   "maten": {
+    "maximum bouwhoogte (m)": "8"
+   }
   }
  ],
  "panden": {
@@ -760894,59 +761580,3238 @@
     ]
    },
    "gezien": "2026-11-30"
+  },
+  "0268100000026759": {
+   "adres": "Eerste Oude Heselaan 260",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 3",
+    "Waarde - Archeologie 2"
+   ],
+   "enkelbestemming": [
+    "Gemengd"
+   ],
+   "functieaanduiding": [
+    "wonen"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Oud West 2015"
+   ],
+   "maatvoering": [
+    "maximum goothoogte (m), maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     263,
+     264
+    ],
+    "enkelbestemming": [
+     328
+    ],
+    "functieaanduiding": [
+     329
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     270
+    ],
+    "maatvoering": [
+     197
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000008464": {
+   "adres": "Biezendwarsstraat 33",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Maatschappelijk"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "milieuzone - functiemengingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Oud West 2015",
+    "Nijmegen Oud West - 11 (Voorzieningenhart Waterkwartier - De Biezen)"
+   ],
+   "maatvoering": [
+    "maximum goothoogte (m), maximum bouwhoogte (m)",
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     263,
+     628
+    ],
+    "enkelbestemming": [
+     514,
+     913
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     389
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     270,
+     631
+    ],
+    "maatvoering": [
+     386,
+     914
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000087617": {
+   "adres": "Molenstraat 50",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 3"
+   ],
+   "functieaanduiding": [
+    "specifieke vorm van dienstverlening - .20%",
+    "detailhandel"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282
+    ],
+    "enkelbestemming": [
+     307
+    ],
+    "functieaanduiding": [
+     308,
+     533
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284,
+     285
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286
+    ],
+    "maatvoering": [
+     117
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000088220": {
+   "adres": "Keizer Karelplein 32T",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Waarde - Cultuurhistorie 2"
+   ],
+   "enkelbestemming": [
+    "Groen"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Stationsomgeving"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     297,
+     795
+    ],
+    "enkelbestemming": [
+     915
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     301
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     302
+    ],
+    "maatvoering": [
+     916
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000009487": {
+   "adres": "Waalbandijk 12J",
+   "dubbelbestemming": [
+    "Waarde - Archeologie maatwerk",
+    "Waterstaat - Waterkering",
+    "Waarde - Archeologie maatwerk 2"
+   ],
+   "enkelbestemming": [
+    "Gemengd Quartier Romain",
+    "Gemengd"
+   ],
+   "functieaanduiding": [
+    "specifieke vorm van waarde - archeologie nap 10,95",
+    "specifieke vorm van gemengd - 1"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "Onderzoekszone wegverkeer",
+    "Archeologisch waardevol",
+    "Straalpaden",
+    "milieuzone - functiemengingsgebied",
+    "veiligheidszone - vervoer gevaarlijke stoffen 2"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Waalfront",
+    "Nijmegen Waalfront - 5 (Ulpia en Fabrica)"
+   ],
+   "maatvoering": [
+    "maximum goothoogte (m), maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     867,
+     868,
+     351
+    ],
+    "enkelbestemming": [
+     917,
+     869
+    ],
+    "functieaanduiding": [
+     377,
+     870,
+     871
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     354,
+     355,
+     567,
+     872,
+     918
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     356,
+     875
+    ],
+    "maatvoering": [
+     919
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000109182": {
+   "adres": "Waalbandijk 14",
+   "dubbelbestemming": [
+    "Waarde - Archeologie maatwerk",
+    "Waterstaat - Waterkering",
+    "Waarde - Archeologie maatwerk 2"
+   ],
+   "enkelbestemming": [
+    "Gemengd Quartier Romain",
+    "Gemengd"
+   ],
+   "functieaanduiding": [
+    "specifieke vorm van waarde - archeologie nap 10,95",
+    "specifieke vorm van gemengd - 1"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "Onderzoekszone wegverkeer",
+    "Archeologisch waardevol",
+    "Straalpaden",
+    "milieuzone - functiemengingsgebied",
+    "veiligheidszone - vervoer gevaarlijke stoffen 2"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Waalfront",
+    "Nijmegen Waalfront - 5 (Ulpia en Fabrica)"
+   ],
+   "maatvoering": [
+    "maximum goothoogte (m), maximum bouwhoogte (m)",
+    "maximum bouwhoogte (m), maximum bebouwingspercentage (%)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     867,
+     868,
+     351
+    ],
+    "enkelbestemming": [
+     917,
+     869
+    ],
+    "functieaanduiding": [
+     377,
+     870,
+     871
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     354,
+     355,
+     567,
+     872,
+     918
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     356,
+     875
+    ],
+    "maatvoering": [
+     920,
+     921
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000109183": {
+   "adres": "Waalbandijk 14E",
+   "dubbelbestemming": [
+    "Water - rivierzone (WA-R)",
+    "Waarde - Archeologie maatwerk",
+    "Waterstaat - Waterkering",
+    "Waarde - Archeologie maatwerk 2"
+   ],
+   "enkelbestemming": [
+    "Verkeer",
+    "Gemengd"
+   ],
+   "functieaanduiding": [
+    "specifieke vorm van waarde - archeologie nap 10,95",
+    "specifieke vorm van gemengd - 1"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "Onderzoekszone wegverkeer",
+    "Archeologisch waardevol",
+    "Straalpaden",
+    "milieuzone - functiemengingsgebied",
+    "vrijwaringszone - vaarweg",
+    "veiligheidszone - vervoer gevaarlijke stoffen 1"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Waalfront",
+    "Nijmegen Waalfront - 5 (Ulpia en Fabrica)"
+   ],
+   "maatvoering": [
+    "maximum goothoogte (m), maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     723,
+     867,
+     868,
+     351
+    ],
+    "enkelbestemming": [
+     375,
+     869
+    ],
+    "functieaanduiding": [
+     377,
+     870,
+     871
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     354,
+     355,
+     567,
+     872,
+     873,
+     874
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     356,
+     875
+    ],
+    "maatvoering": [
+     922
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000090330": {
+   "adres": "Hugo de Grootstraat 41",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 1"
+   ],
+   "functieaanduiding": [
+    "onderwijs"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Oost",
+    "Nijmegen Oost - 4 (Hugo de Grootstraat 41, Basisschool de Buut)"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)",
+    "maximum goothoogte (m), maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     287,
+     923
+    ],
+    "enkelbestemming": [
+     290,
+     924
+    ],
+    "functieaanduiding": [
+     558,
+     925
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     289,
+     926
+    ],
+    "maatvoering": [
+     50,
+     927
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000090396": {
+   "adres": "Kanaalstraat 200",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Hoogspanningsleiding"
+   ],
+   "enkelbestemming": [
+    "Gemengd",
+    "Bedrijf categorie 2"
+   ],
+   "functieaanduiding": [
+    "specifieke vorm van gemengd - 2"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "overige zone - .geluidgezoneerd industrieterrein"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Stadsbrug",
+    "Nijmegen Mercuriuspark"
+   ],
+   "maatvoering": [
+    "maximum bouwhoogte (m), maximum bebouwingspercentage (%)",
+    "maatvoeringsvlak"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     928,
+     929
+    ],
+    "enkelbestemming": [
+     930,
+     931
+    ],
+    "functieaanduiding": [
+     932
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     933
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     934,
+     935
+    ],
+    "maatvoering": [
+     936,
+     937
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000028697": {
+   "adres": "Broerstraat 10",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Detailhandel",
+    "Gemengd"
+   ],
+   "functieaanduiding": [
+    "terras"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad - 15 (optopping appartementen, voormalig VenD pand)",
+    "Nijmegen Centrum - Binnenstad"
+   ],
+   "maatvoering": [
+    "maximum goothoogte (m), maximum bouwhoogte (m)",
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     282,
+     938
+    ],
+    "enkelbestemming": [
+     730,
+     939
+    ],
+    "functieaanduiding": [
+     940
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     285
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     941,
+     286
+    ],
+    "maatvoering": [
+     942,
+     174
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000091185": {
+   "adres": "Kopseweg 7",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Maatschappelijk",
+    "Gemengd - 1"
+   ],
+   "functieaanduiding": [
+    "onderwijs"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Oost",
+    "Nijmegen Oost - 1 (Ubbergseveldweg-Kopseweg)"
+   ],
+   "maatvoering": [
+    "maximale goot-, bouwhoogte (m) en maximum bebouwingspercentage (%)",
+    "maximum goothoogte (m), maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     287,
+     686
+    ],
+    "enkelbestemming": [
+     943,
+     290
+    ],
+    "functieaanduiding": [
+     558
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     289,
+     688
+    ],
+    "maatvoering": [
+     689,
+     944
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000091849": {
+   "adres": "Industrieweg 54",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 4"
+   ],
+   "enkelbestemming": [
+    "Bedrijf"
+   ],
+   "functieaanduiding": [
+    "specifieke vorm van bedrijf - .kringloopbedrijf",
+    "bedrijf tot en met categorie 3.2"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "overige zone - .geluidgezoneerd industrieterrein"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Haven- en Industriegebied Nijmegen-West 1979 - 60 (Novio terrein)"
+   ],
+   "maatvoering": [
+    "maximum bouwhoogte (m), maximum bebouwingspercentage (%)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     274
+    ],
+    "enkelbestemming": [
+     902
+    ],
+    "functieaanduiding": [
+     945,
+     909
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     904
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     905
+    ],
+    "maatvoering": [
+     910
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000091856": {
+   "adres": "Industrieweg 46",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 4"
+   ],
+   "enkelbestemming": [
+    "Bedrijventerrein - 1"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "other: .geluidgezoneerd industrieterrein"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Kanaalhavens"
+   ],
+   "maatvoering": [
+    "maximale bouwhoogte (m) en maximum bebouwingspercentage (%)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     274
+    ],
+    "enkelbestemming": [
+     839
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     846
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     842
+    ],
+    "maatvoering": [
+     847
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000009262": {
+   "adres": "Bottelstraat 10",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Waarde - Cultuurhistorie 1"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 4"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282,
+     306
+    ],
+    "enkelbestemming": [
+     323
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284,
+     285
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286
+    ],
+    "maatvoering": [
+     234
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000021438": {
+   "adres": "Industrieweg 101",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 4"
+   ],
+   "enkelbestemming": [
+    "Bedrijventerrein - 1"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "geluidzone - industrie"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Kanaalhavens"
+   ],
+   "maatvoering": [
+    "maximale bouwhoogte (m) en maximum bebouwingspercentage (%)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     274
+    ],
+    "enkelbestemming": [
+     839
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     841
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     842
+    ],
+    "maatvoering": [
+     843
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000092419": {
+   "adres": "Weurtseweg 301",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Hoogspanningsleiding"
+   ],
+   "enkelbestemming": [
+    "Gemengd",
+    "Gemengd categorie 2"
+   ],
+   "functieaanduiding": [
+    "specifieke vorm van gemengd - 2"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "overige zone - .geluidgezoneerd industrieterrein"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Stadsbrug",
+    "Nijmegen Mercuriuspark"
+   ],
+   "maatvoering": [
+    "maximum bouwhoogte (m), maximum bebouwingspercentage (%)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     928,
+     929
+    ],
+    "enkelbestemming": [
+     930,
+     946
+    ],
+    "functieaanduiding": [
+     932
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     933
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     934,
+     935
+    ],
+    "maatvoering": [
+     936
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000029895": {
+   "adres": "Zeigelhof 28",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 4"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282
+    ],
+    "enkelbestemming": [
+     323
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284,
+     285
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286
+    ],
+    "maatvoering": [
+     400
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000067196": {
+   "adres": "Gelderselaan 74H",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 1"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Oost"
+   ],
+   "maatvoering": [
+    "maximale goot-, bouwhoogte (m) en maximum bebouwingspercentage (%)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     287
+    ],
+    "enkelbestemming": [
+     290
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     289
+    ],
+    "maatvoering": [
+     947
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000001563": {
+   "adres": "Tooropstraat 11",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Bedrijf"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Oost"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     287
+    ],
+    "enkelbestemming": [
+     294
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     289
+    ],
+    "maatvoering": [
+     122
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000094154": {
+   "adres": "Voorstadslaan 90",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Gemengd"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "milieuzone - functiemengingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Oud West 2015"
+   ],
+   "maatvoering": [
+    "maximum bebouwingspercentage (%)",
+    "maximum goothoogte (m), maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     263
+    ],
+    "enkelbestemming": [
+     328
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     389
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     270
+    ],
+    "maatvoering": [
+     223,
+     142
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000059409": {
+   "adres": "Postweg 50A-1",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Waarde - Natuur en landschap"
+   ],
+   "enkelbestemming": [
+    "Bedrijf"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Groenewoud Kwakkenberg"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     425,
+     426
+    ],
+    "enkelbestemming": [
+     948
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     322
+    ],
+    "maatvoering": [
+     949
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000059410": {
+   "adres": "Postweg 50A-2",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Waarde - Natuur en landschap"
+   ],
+   "enkelbestemming": [
+    "Bedrijf"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Groenewoud Kwakkenberg"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     425,
+     426
+    ],
+    "enkelbestemming": [
+     948
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     322
+    ],
+    "maatvoering": [
+     853
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000056711": {
+   "adres": "Postweg 50A-5",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Waarde - Natuur en landschap"
+   ],
+   "enkelbestemming": [
+    "Bedrijf"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Groenewoud Kwakkenberg"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     425,
+     426
+    ],
+    "enkelbestemming": [
+     948
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     322
+    ],
+    "maatvoering": [
+     853
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000088548": {
+   "adres": "Groesbeeksedwarsweg 15",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Wonen"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Oost"
+   ],
+   "maatvoering": [],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     287
+    ],
+    "enkelbestemming": [
+     288
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     289
+    ],
+    "maatvoering": [],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000002919": {
+   "adres": "Gruitberg 22",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 4"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282
+    ],
+    "enkelbestemming": [
+     323
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286
+    ],
+    "maatvoering": [
+     61
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000006190": {
+   "adres": "Waalkade 60",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Waarde - Cultuurhistorie 1",
+    "Waterstaat - Waterkering"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 5"
+   ],
+   "functieaanduiding": [
+    "verblijfsgebied",
+    "specifieke vorm van dienstverlening - .50%",
+    "terras"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "veiligheidszone - vervoer gevaarlijke stoffen"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282,
+     306,
+     342
+    ],
+    "enkelbestemming": [
+     325
+    ],
+    "functieaanduiding": [
+     589,
+     326,
+     588
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     341
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286
+    ],
+    "maatvoering": [
+     117
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000045647": {
+   "adres": "Burchtstraat 3",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Waarde - Cultuurhistorie 1"
+   ],
+   "enkelbestemming": [
+    "Detailhandel"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282,
+     306
+    ],
+    "enkelbestemming": [
+     730
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286
+    ],
+    "maatvoering": [
+     61
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000108086": {
+   "adres": "Lijnbaanstraat 22",
+   "dubbelbestemming": [
+    "Maatschappelijk - Grondwaterbeschermingsgebied",
+    "Waarde - Archeologie maatwerk 2"
+   ],
+   "enkelbestemming": [
+    "Gemengd Dijkhoven"
+   ],
+   "functieaanduiding": [
+    "specifieke vorm van waarde - archeologie nap 9,95"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "Onderzoekszone wegverkeer",
+    "Archeologisch waardevol"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Waalfront"
+   ],
+   "maatvoering": [],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     544,
+     351
+    ],
+    "enkelbestemming": [
+     376
+    ],
+    "functieaanduiding": [
+     418
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     354,
+     355
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     356
+    ],
+    "maatvoering": [],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000022226": {
+   "adres": "Nonnenplaats 24",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3",
+    "Waarde - Cultuurhistorie 1"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 4"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern",
+    "milieuzone - grondwaterbeschermingsgebied",
+    "veiligheidszone - vervoer gevaarlijke stoffen"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282,
+     306
+    ],
+    "enkelbestemming": [
+     323
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284,
+     285,
+     341
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286
+    ],
+    "maatvoering": [
+     260
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000109397": {
+   "adres": "Achter Metterswane 5",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 1",
+    "Gemengd"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "veiligheidszone - vervoer gevaarlijke stoffen",
+    "milieuzone - grondwaterbeschermingsgebied",
+    "veiligheidszone - vervoer gevaarlijke stoffen 2"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Stationsomgeving",
+    "Nijmegen Centrum - Stationsomgeving - 1 (Stationsplein 12-23)"
+   ],
+   "maatvoering": [
+    "maximum goothoogte (m), maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     297,
+     950
+    ],
+    "enkelbestemming": [
+     802,
+     951
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     300,
+     301,
+     952
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     302,
+     953
+    ],
+    "maatvoering": [
+     954
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000109853": {
+   "adres": "Germanicuspad 43",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Gemengd - 1",
+    "Wonen"
+   ],
+   "functieaanduiding": [
+    "onderwijs",
+    "specifieke vorm van wonen - centraal wonen",
+    "parkeergarage"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Oost",
+    "Nijmegen Oost - 12 (Berg en Dalseweg 293 -295)"
+   ],
+   "maatvoering": [
+    "maximale goot-, bouwhoogte (m) en maximum bebouwingspercentage (%)",
+    "maximum aantal wooneenheden",
+    "maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     955
+    ],
+    "enkelbestemming": [
+     290,
+     956
+    ],
+    "functieaanduiding": [
+     558,
+     957,
+     958
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     289,
+     959
+    ],
+    "maatvoering": [
+     960,
+     961,
+     962
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000110174": {
+   "adres": "Winselingseweg 24",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 4",
+    "Waterstaat - Waterstaatkundige functie",
+    "Leiding - Hoogspanningsverbinding"
+   ],
+   "enkelbestemming": [
+    "Bedrijf - Electriciteitscentrale"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "other: .geluidgezoneerd industrieterrein"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Kanaalhavens"
+   ],
+   "maatvoering": [
+    "maximale bouwhoogte (m) en maximum bebouwingspercentage (%)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     274,
+     878,
+     963
+    ],
+    "enkelbestemming": [
+     964
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     846
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     842
+    ],
+    "maatvoering": [
+     965
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000106833": {
+   "adres": "Havenweg 126",
+   "dubbelbestemming": [
+    "Maatschappelijk - Grondwaterbeschermingsgebied",
+    "Waarde - Archeologie maatwerk",
+    "Waterstaat - Waterkering",
+    "Waarde - Archeologie maatwerk 2"
+   ],
+   "enkelbestemming": [
+    "Gemengd Quartier Romain",
+    "Gemengd"
+   ],
+   "functieaanduiding": [
+    "specifieke vorm van gemengd - 3",
+    "specifieke vorm van waarde - archeologie nap 9,95"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "Onderzoekszone wegverkeer",
+    "Archeologisch waardevol",
+    "milieuzone - functiemengingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Waalfront",
+    "Nijmegen Waalfront - 5 (Ulpia en Fabrica)"
+   ],
+   "maatvoering": [
+    "maximum goothoogte (m), maximum bouwhoogte (m)",
+    "maximum bebouwingspercentage (%)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     544,
+     867,
+     868,
+     351
+    ],
+    "enkelbestemming": [
+     917,
+     869
+    ],
+    "functieaanduiding": [
+     966,
+     967,
+     418
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     354,
+     355,
+     872
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     356,
+     875
+    ],
+    "maatvoering": [
+     876,
+     968
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000065842": {
+   "adres": "Winselingseweg 20",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 4",
+    "Waterstaat - Waterstaatkundige functie"
+   ],
+   "enkelbestemming": [
+    "Bedrijf - Electriciteitscentrale"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "other: .geluidgezoneerd industrieterrein"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Kanaalhavens"
+   ],
+   "maatvoering": [
+    "maximale bouwhoogte (m) en maximum bebouwingspercentage (%)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     274,
+     878
+    ],
+    "enkelbestemming": [
+     964
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     846
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     842
+    ],
+    "maatvoering": [
+     965
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000111116": {
+   "adres": "Stationsplein 12",
+   "dubbelbestemming": [
+    "Waarde - Archeologie maatwerk 2"
+   ],
+   "enkelbestemming": [
+    "Verkeer"
+   ],
+   "functieaanduiding": [
+    "railverkeer",
+    "specifieke vorm van waarde - archeologie nap 15"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "veiligheidszone - vervoer gevaarlijke stoffen",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Stationsomgeving"
+   ],
+   "maatvoering": [],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     351
+    ],
+    "enkelbestemming": [
+     816
+    ],
+    "functieaanduiding": [
+     911,
+     912
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     300,
+     301
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     302
+    ],
+    "maatvoering": [],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000111117": {
+   "adres": "Stationsplein 14",
+   "dubbelbestemming": [
+    "Waarde - Archeologie maatwerk 2"
+   ],
+   "enkelbestemming": [
+    "Verkeer"
+   ],
+   "functieaanduiding": [
+    "railverkeer",
+    "specifieke vorm van waarde - archeologie nap 15"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "veiligheidszone - vervoer gevaarlijke stoffen",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Stationsomgeving"
+   ],
+   "maatvoering": [],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     351
+    ],
+    "enkelbestemming": [
+     816
+    ],
+    "functieaanduiding": [
+     911,
+     912
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     300,
+     301
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     302
+    ],
+    "maatvoering": [],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000111686": {
+   "adres": "Stadsbinderstraat 14",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Centrum"
+   ],
+   "functieaanduiding": [
+    "supermarkt"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad",
+    "Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage)"
+   ],
+   "maatvoering": [
+    "maximum bouwhoogte (m)",
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282,
+     969,
+     970
+    ],
+    "enkelbestemming": [
+     421,
+     971,
+     972
+    ],
+    "functieaanduiding": [
+     973,
+     974
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284,
+     285
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286,
+     975,
+     976
+    ],
+    "maatvoering": [
+     977,
+     978,
+     309
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000111682": {
+   "adres": "Stadsbinderstraat 12",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Centrum"
+   ],
+   "functieaanduiding": [],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad",
+    "Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage)"
+   ],
+   "maatvoering": [
+    "maximum bouwhoogte (m)",
+    "maximale goot- en bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282,
+     969,
+     970
+    ],
+    "enkelbestemming": [
+     971,
+     421,
+     972
+    ],
+    "functieaanduiding": [],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284,
+     285
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286,
+     975,
+     976
+    ],
+    "maatvoering": [
+     977,
+     978,
+     309
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000111681": {
+   "adres": "Stadsbinderstraat 2",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Centrum"
+   ],
+   "functieaanduiding": [
+    "maatschappelijk"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad",
+    "Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage)"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)",
+    "maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282,
+     969,
+     970
+    ],
+    "enkelbestemming": [
+     971,
+     421,
+     972
+    ],
+    "functieaanduiding": [
+     979,
+     980
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284,
+     285
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286,
+     975,
+     976
+    ],
+    "maatvoering": [
+     309,
+     977,
+     978
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000111684": {
+   "adres": "Stadsbinderstraat 1",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Centrum"
+   ],
+   "functieaanduiding": [
+    "maatschappelijk"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad",
+    "Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage)"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)",
+    "maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282,
+     969,
+     970
+    ],
+    "enkelbestemming": [
+     971,
+     421,
+     972
+    ],
+    "functieaanduiding": [
+     979,
+     980
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284,
+     285
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286,
+     975,
+     976
+    ],
+    "maatvoering": [
+     309,
+     981,
+     982
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
+  },
+  "0268100000111685": {
+   "adres": "Stadsbinderstraat 273",
+   "dubbelbestemming": [
+    "Waarde - Archeologie 2",
+    "Waarde - Archeologie 3"
+   ],
+   "enkelbestemming": [
+    "Centrum"
+   ],
+   "functieaanduiding": [
+    "horeca"
+   ],
+   "bouwaanduiding": [],
+   "gebiedsaanduiding": [
+    "wetgevingzone - middeleeuwse kern",
+    "milieuzone - grondwaterbeschermingsgebied"
+   ],
+   "bestemmingsplangebied": [
+    "Facetbestemmingsplan kamerverhuur",
+    "Facetbestemmingsplan Parkeren",
+    "Facetbestemmingsplan Archeologie 2023",
+    "Nijmegen Centrum - Binnenstad",
+    "Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage)"
+   ],
+   "maatvoering": [
+    "maximale goot- en bouwhoogte (m)",
+    "maximum bouwhoogte (m)"
+   ],
+   "plangebied": [
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met enkele actualiseringen",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met het aanwijzen van twee civiele radarstations",
+    "Nationale Omgevingsvisie",
+    "Programma Noordzee 2022-2027",
+    "Nationaal Water Programma 2022-2027",
+    "Wijziging van de Regeling Algemene Regels Ruimtelijke Ordening in verband met diverse ontwikkelingen 2018",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (kustfundament, grote rivieren, radarstations en hoogspanningsverbindingen)",
+    "wijziging van het besluit algemene regels ruimtelijke ordening (grote rivieren, elektriciteitsvoorzieningen, ecologische hoofdstructuur, IJsselmeergebied en enige technische wijzigingen)",
+    "Besluit algemene regels ruimtelijke ordening"
+   ],
+   "verwijzingen": {
+    "dubbelbestemming": [
+     264,
+     282,
+     969,
+     970
+    ],
+    "enkelbestemming": [
+     421,
+     971,
+     972
+    ],
+    "functieaanduiding": [
+     983,
+     984
+    ],
+    "bouwaanduiding": [],
+    "gebiedsaanduiding": [
+     284,
+     285
+    ],
+    "bestemmingsplangebied": [
+     267,
+     268,
+     269,
+     286,
+     975,
+     976
+    ],
+    "maatvoering": [
+     309,
+     985,
+     986
+    ],
+    "plangebied": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "gezien": "2026-11-30"
   }
  },
  "bijgewerkt": "2026-11-30",
  "telling_functieaanduiding": {
   "specifieke vorm van dienstverlening - .30%": 292,
   "gemengd": 205,
-  "horeca": 183,
-  "specifieke vorm van dienstverlening - .50%": 174,
-  "specifieke vorm van dienstverlening - .20%": 161,
+  "horeca": 184,
+  "specifieke vorm van dienstverlening - .50%": 175,
+  "specifieke vorm van dienstverlening - .20%": 162,
   "specifieke vorm van waarde - archeologie nap 10,05": 132,
   "bedrijf": 128,
-  "wonen": 112,
+  "wonen": 113,
   "horeca van categorie .1a": 87,
   "specifieke vorm van waarde - archeologie nap 11,40": 64,
-  "specifieke vorm van waarde - archeologie nap 10,95": 46,
-  "specifieke vorm van waarde - archeologie nap 9,95": 44,
-  "detailhandel": 31,
+  "specifieke vorm van waarde - archeologie nap 10,95": 49,
+  "specifieke vorm van waarde - archeologie nap 9,95": 46,
+  "detailhandel": 32,
+  "specifieke vorm van gemengd - 1": 31,
   "specifieke vorm van waarde - archeologie nap 11,25": 31,
+  "onderwijs": 30,
   "praktijkruimte": 28,
-  "specifieke vorm van gemengd - 1": 28,
-  "onderwijs": 27,
   "specifieke vorm van horeca - .2": 23,
-  "parkeergarage": 21,
+  "parkeergarage": 22,
   "specifieke vorm van waarde - archeologie nap 10,50": 14,
   "specifieke vorm van horeca - .3": 9,
   "specifieke vorm van bedrijf - .timmerbedrijf": 9,
   "garage": 7,
+  "specifieke vorm van gemengd - 3": 7,
   "horeca tot en met horecacategorie .1b": 7,
-  "specifieke vorm van gemengd - 3": 6,
   "raamprostitutie (raamexploitatie)": 5,
   "discotheek": 5,
   "specifieke vorm van bedrijf - .1": 4,
+  "terras": 4,
+  "verblijfsgebied": 4,
   "parkeerterrein": 4,
   "groothandel": 3,
   "bedrijfswoning": 3,
   "zorgwoning": 3,
-  "verblijfsgebied": 3,
+  "specifieke vorm van gemengd - 2": 3,
   "specifieke vorm van verkeer - .station": 3,
+  "bedrijf tot en met categorie 3.2": 3,
+  "railverkeer": 3,
+  "specifieke vorm van waarde - archeologie nap 15": 3,
   "bedrijf tot en met categorie 4.1": 2,
   "specifieke vorm van detailhandel - .modehuis": 2,
   "cafetaria": 2,
   "sport": 2,
-  "terras": 2,
   "specifieke vorm van waarde - archeologie nap 14,30": 2,
+  "specifieke vorm van wonen - centraal wonen": 2,
   "specifieke vorm van bedrijf - .aannemersbedrijf": 2,
   "specifieke vorm van gemengd - garagebedrijf": 2,
   "specifieke vorm van gemengd - autoschadeherstelbedrijf": 2,
-  "bedrijf tot en met categorie 3.2": 2,
+  "maatschappelijk": 2,
   "justitiële inrichting": 1,
   "seksinrichting": 1,
   "specifieke vorm van bedrijf - .drukkerij": 1,
   "specifieke vorm van bedrijf - .elektromotoren revisiebedrijf": 1,
-  "specifieke vorm van gemengd - 2": 1,
   "specifieke vorm van horeca - .4": 1,
   "specifieke vorm van dienstverlening - studie begelijding": 1,
   "specifieke vorm van horeca - .5": 1,
@@ -760954,7 +764819,6 @@
   "specifieke vorm van horeca - .1": 1,
   "bedrijf uitgesloten": 1,
   "specifieke vorm van gemengd - seniorenwoning": 1,
-  "specifieke vorm van wonen - centraal wonen": 1,
   "specifieke vorm van waarde - archeologie nap 17": 1,
   "specifieke vorm van gemengd - timmerwerkplaats": 1,
   "verkooppunt motorbrandstoffen met lpg": 1,
@@ -760971,7 +764835,7 @@
   "specifieke vorm van bedrijf - verkooppunt motorbrandstoffen met CNG": 1,
   "kantoor": 1,
   "specifieke vorm van detailhandel - .bloemisterij": 1,
-  "railverkeer": 1,
-  "specifieke vorm van waarde - archeologie nap 15": 1
+  "specifieke vorm van bedrijf - .kringloopbedrijf": 1,
+  "supermarkt": 1
  }
 }
