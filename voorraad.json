@@ -6545,6 +6545,7 @@
   "0268010000001132": {
    "adres": "Ahornstraat 3",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -6566,11 +6567,13 @@
    ],
    "sleutel": "ahornstraat3",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000001132"
+   "vbo": "0268010000001132",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000001135": {
    "adres": "Ahornstraat 7",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -6592,7 +6595,8 @@
    ],
    "sleutel": "ahornstraat7",
    "status": "Verbouwing verblijfsobject",
-   "vbo": "0268010000001135"
+   "vbo": "0268010000001135",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000001152": {
    "adres": "Berg en Dalseweg 54",
@@ -9454,6 +9458,7 @@
   "0268010000001647": {
    "adres": "Berg en Dalseweg 306",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -9474,11 +9479,13 @@
    ],
    "sleutel": "bergendalseweg306",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000001647"
+   "vbo": "0268010000001647",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000001648": {
    "adres": "Berg en Dalseweg 308",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -9502,7 +9509,8 @@
    ],
    "sleutel": "bergendalseweg308",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000001648"
+   "vbo": "0268010000001648",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000001649": {
    "adres": "Berg en Dalseweg 311",
@@ -9560,6 +9568,7 @@
   "0268010000001651": {
    "adres": "Berg en Dalseweg 314",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -9583,7 +9592,8 @@
    ],
    "sleutel": "bergendalseweg314",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000001651"
+   "vbo": "0268010000001651",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000001652": {
    "adres": "Berg en Dalseweg 315",
@@ -10798,6 +10808,7 @@
   "0268010000002068": {
    "adres": "Berg en Dalseweg 316",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -10821,11 +10832,13 @@
    ],
    "sleutel": "bergendalseweg316",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002068"
+   "vbo": "0268010000002068",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002069": {
    "adres": "Berg en Dalseweg 318",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -10846,7 +10859,8 @@
    ],
    "sleutel": "bergendalseweg318",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002069"
+   "vbo": "0268010000002069",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002070": {
    "adres": "Berg en Dalseweg 319",
@@ -10876,6 +10890,7 @@
   "0268010000002071": {
    "adres": "Berg en Dalseweg 322",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -10896,7 +10911,8 @@
    ],
    "sleutel": "bergendalseweg322",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002071"
+   "vbo": "0268010000002071",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002072": {
    "adres": "Berg en Dalseweg 323",
@@ -10926,6 +10942,7 @@
   "0268010000002073": {
    "adres": "Berg en Dalseweg 324",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -10949,7 +10966,8 @@
    ],
    "sleutel": "bergendalseweg324",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002073"
+   "vbo": "0268010000002073",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002074": {
    "adres": "Berg en Dalseweg 325",
@@ -10979,6 +10997,7 @@
   "0268010000002075": {
    "adres": "Berg en Dalseweg 326",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -11002,7 +11021,8 @@
    ],
    "sleutel": "bergendalseweg326",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002075"
+   "vbo": "0268010000002075",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002076": {
    "adres": "Berg en Dalseweg 326A",
@@ -18528,6 +18548,7 @@
   "0268010000002882": {
    "adres": "Berg en Dalseweg 277",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18551,11 +18572,13 @@
    ],
    "sleutel": "bergendalseweg277",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002882"
+   "vbo": "0268010000002882",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002883": {
    "adres": "Berg en Dalseweg 279",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18579,11 +18602,13 @@
    ],
    "sleutel": "bergendalseweg279",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002883"
+   "vbo": "0268010000002883",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002885": {
    "adres": "Berg en Dalseweg 283",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18604,11 +18629,13 @@
    ],
    "sleutel": "bergendalseweg283",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002885"
+   "vbo": "0268010000002885",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002886": {
    "adres": "Berg en Dalseweg 284",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18632,11 +18659,13 @@
    ],
    "sleutel": "bergendalseweg284",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002886"
+   "vbo": "0268010000002886",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002887": {
    "adres": "Berg en Dalseweg 285",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18657,7 +18686,8 @@
    ],
    "sleutel": "bergendalseweg285",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000002887"
+   "vbo": "0268010000002887",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000002890": {
    "adres": "Bankastraat 6",
@@ -18802,6 +18832,7 @@
   "0268010000003017": {
    "adres": "Berg en Dalseweg 287",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18826,11 +18857,13 @@
    ],
    "sleutel": "bergendalseweg287",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000003017"
+   "vbo": "0268010000003017",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000003018": {
    "adres": "Berg en Dalseweg 288",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18851,11 +18884,13 @@
    ],
    "sleutel": "bergendalseweg288",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000003018"
+   "vbo": "0268010000003018",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000003019": {
    "adres": "Berg en Dalseweg 290",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18879,11 +18914,13 @@
    ],
    "sleutel": "bergendalseweg290",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000003019"
+   "vbo": "0268010000003019",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000003020": {
    "adres": "Berg en Dalseweg 291",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18907,11 +18944,13 @@
    ],
    "sleutel": "bergendalseweg291",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000003020"
+   "vbo": "0268010000003020",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000003021": {
    "adres": "Berg en Dalseweg 294",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18932,11 +18971,13 @@
    ],
    "sleutel": "bergendalseweg294",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000003021"
+   "vbo": "0268010000003021",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000003022": {
    "adres": "Berg en Dalseweg 296",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -18957,7 +18998,8 @@
    ],
    "sleutel": "bergendalseweg296",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000003022"
+   "vbo": "0268010000003022",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000003023": {
    "adres": "Berg en Dalseweg 299",
@@ -18990,6 +19032,7 @@
   "0268010000003024": {
    "adres": "Berg en Dalseweg 300",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -19013,7 +19056,8 @@
    ],
    "sleutel": "bergendalseweg300",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000003024"
+   "vbo": "0268010000003024",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000003025": {
    "adres": "Berg en Dalseweg 301",
@@ -31184,6 +31228,7 @@
   "0268010000004818": {
    "adres": "Deken Hensburchstraat 7",
    "bag_gezien": "2026-10-16",
+   "betaald_parkeervlak": "D",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -31205,7 +31250,8 @@
    ],
    "sleutel": "dekenhensburchstraat7",
    "status": "Verbouwing verblijfsobject",
-   "vbo": "0268010000004818"
+   "vbo": "0268010000004818",
+   "vlak_soort": "onbekend"
   },
   "0268010000004821": {
    "adres": "Delistraat 1",
@@ -43691,6 +43737,7 @@
   "0268010000006776": {
    "adres": "Graafseweg 115",
    "bag_gezien": "2026-10-14",
+   "betaald_parkeervlak": "Y",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -43712,7 +43759,8 @@
    ],
    "sleutel": "graafseweg115",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000006776"
+   "vbo": "0268010000006776",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000006827": {
    "adres": "Bloemerstraat 8",
@@ -45996,6 +46044,7 @@
   "0268010000007261": {
    "adres": "Industrieweg 5",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46019,7 +46068,8 @@
    ],
    "sleutel": "industrieweg5",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007261"
+   "vbo": "0268010000007261",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007262": {
    "adres": "Industrieweg 10",
@@ -46084,6 +46134,7 @@
   "0268010000007264": {
    "adres": "Industrieweg 13",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46107,11 +46158,13 @@
    ],
    "sleutel": "industrieweg13",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007264"
+   "vbo": "0268010000007264",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007265": {
    "adres": "Industrieweg 15",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46135,11 +46188,13 @@
    ],
    "sleutel": "industrieweg15",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007265"
+   "vbo": "0268010000007265",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007266": {
    "adres": "Industrieweg 17",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46163,7 +46218,8 @@
    ],
    "sleutel": "industrieweg17",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007266"
+   "vbo": "0268010000007266",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007267": {
    "adres": "Industrieweg 18",
@@ -46228,6 +46284,7 @@
   "0268010000007269": {
    "adres": "Industrieweg 21",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46251,11 +46308,13 @@
    ],
    "sleutel": "industrieweg21",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007269"
+   "vbo": "0268010000007269",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007270": {
    "adres": "Industrieweg 23",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46279,7 +46338,8 @@
    ],
    "sleutel": "industrieweg23",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007270"
+   "vbo": "0268010000007270",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007271": {
    "adres": "Industrieweg 24",
@@ -46314,6 +46374,7 @@
   "0268010000007272": {
    "adres": "Industrieweg 25",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46337,7 +46398,8 @@
    ],
    "sleutel": "industrieweg25",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007272"
+   "vbo": "0268010000007272",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007273": {
    "adres": "Industrieweg 26",
@@ -46402,6 +46464,7 @@
   "0268010000007275": {
    "adres": "Industrieweg 31",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46425,7 +46488,8 @@
    ],
    "sleutel": "industrieweg31",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007275"
+   "vbo": "0268010000007275",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007276": {
    "adres": "Industrieweg 32",
@@ -46460,6 +46524,7 @@
   "0268010000007277": {
    "adres": "Industrieweg 33",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46483,7 +46548,8 @@
    ],
    "sleutel": "industrieweg33",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007277"
+   "vbo": "0268010000007277",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007278": {
    "adres": "Industrieweg 34",
@@ -46518,6 +46584,7 @@
   "0268010000007279": {
    "adres": "Industrieweg 35",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -46541,7 +46608,8 @@
    ],
    "sleutel": "industrieweg35",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000007279"
+   "vbo": "0268010000007279",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000007312": {
    "adres": "Bijleveldsingel 57",
@@ -51398,6 +51466,7 @@
   "0268010000008212": {
    "adres": "Dommer van Poldersveldtweg 331",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -51416,7 +51485,8 @@
    ],
    "sleutel": "dommervanpoldersveldtweg331",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008212"
+   "vbo": "0268010000008212",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008224": {
    "adres": "Graadt van Roggenstraat 41",
@@ -52198,6 +52268,7 @@
   "0268010000008378": {
    "adres": "Graadt van Roggenstraat 125",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52221,11 +52292,13 @@
    ],
    "sleutel": "graadtvanroggenstraat125",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008378"
+   "vbo": "0268010000008378",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008379": {
    "adres": "Graadt van Roggenstraat 127",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52246,11 +52319,13 @@
    ],
    "sleutel": "graadtvanroggenstraat127",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008379"
+   "vbo": "0268010000008379",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008380": {
    "adres": "Graadt van Roggenstraat 133",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52271,11 +52346,13 @@
    ],
    "sleutel": "graadtvanroggenstraat133",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008380"
+   "vbo": "0268010000008380",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008381": {
    "adres": "Graadt van Roggenstraat 135",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52299,11 +52376,13 @@
    ],
    "sleutel": "graadtvanroggenstraat135",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008381"
+   "vbo": "0268010000008381",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008382": {
    "adres": "Graadt van Roggenstraat 137",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52327,11 +52406,13 @@
    ],
    "sleutel": "graadtvanroggenstraat137",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008382"
+   "vbo": "0268010000008382",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008383": {
    "adres": "Graadt van Roggenstraat 143",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52355,11 +52436,13 @@
    ],
    "sleutel": "graadtvanroggenstraat143",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008383"
+   "vbo": "0268010000008383",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008384": {
    "adres": "Graadt van Roggenstraat 145",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52380,11 +52463,13 @@
    ],
    "sleutel": "graadtvanroggenstraat145",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008384"
+   "vbo": "0268010000008384",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008385": {
    "adres": "Graadt van Roggenstraat 147",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52408,11 +52493,13 @@
    ],
    "sleutel": "graadtvanroggenstraat147",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008385"
+   "vbo": "0268010000008385",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008386": {
    "adres": "Graadt van Roggenstraat 151",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52433,11 +52520,13 @@
    ],
    "sleutel": "graadtvanroggenstraat151",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008386"
+   "vbo": "0268010000008386",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008387": {
    "adres": "Graadt van Roggenstraat 153",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52461,11 +52550,13 @@
    ],
    "sleutel": "graadtvanroggenstraat153",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008387"
+   "vbo": "0268010000008387",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008388": {
    "adres": "Graadt van Roggenstraat 159",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52486,11 +52577,13 @@
    ],
    "sleutel": "graadtvanroggenstraat159",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008388"
+   "vbo": "0268010000008388",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008389": {
    "adres": "Graadt van Roggenstraat 161",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52514,11 +52607,13 @@
    ],
    "sleutel": "graadtvanroggenstraat161",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008389"
+   "vbo": "0268010000008389",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008390": {
    "adres": "Graadt van Roggenstraat 163",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -52542,7 +52637,8 @@
    ],
    "sleutel": "graadtvanroggenstraat163",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000008390"
+   "vbo": "0268010000008390",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000008406": {
    "adres": "Dominicanenstraat 1",
@@ -65002,6 +65098,7 @@
   "0268010000010360": {
    "adres": "Graafseweg 201",
    "bag_gezien": "2026-10-16",
+   "betaald_parkeervlak": "Y",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -65023,11 +65120,13 @@
    ],
    "sleutel": "graafseweg201",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000010360"
+   "vbo": "0268010000010360",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000010371": {
    "adres": "Graafseweg 225",
    "bag_gezien": "2026-10-23",
+   "betaald_parkeervlak": "Y",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -65049,7 +65148,8 @@
    ],
    "sleutel": "graafseweg225",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000010371"
+   "vbo": "0268010000010371",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000010381": {
    "adres": "Evertsenstraat 2",
@@ -76154,6 +76254,7 @@
   "0268010000011987": {
    "adres": "Industrieweg 37",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76177,11 +76278,13 @@
    ],
    "sleutel": "industrieweg37",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011987"
+   "vbo": "0268010000011987",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000011988": {
    "adres": "Industrieweg 39",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76205,7 +76308,8 @@
    ],
    "sleutel": "industrieweg39",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011988"
+   "vbo": "0268010000011988",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000011989": {
    "adres": "Industrieweg 40",
@@ -76270,6 +76374,7 @@
   "0268010000011991": {
    "adres": "Industrieweg 43",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76293,7 +76398,8 @@
    ],
    "sleutel": "industrieweg43",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011991"
+   "vbo": "0268010000011991",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000011992": {
    "adres": "Industrieweg 44",
@@ -76328,6 +76434,7 @@
   "0268010000011993": {
    "adres": "Industrieweg 45",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76348,11 +76455,13 @@
    ],
    "sleutel": "industrieweg45",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011993"
+   "vbo": "0268010000011993",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000011994": {
    "adres": "Industrieweg 47",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76376,11 +76485,13 @@
    ],
    "sleutel": "industrieweg47",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011994"
+   "vbo": "0268010000011994",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000011995": {
    "adres": "Industrieweg 51",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76401,11 +76512,13 @@
    ],
    "sleutel": "industrieweg51",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011995"
+   "vbo": "0268010000011995",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000011996": {
    "adres": "Industrieweg 53",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76426,11 +76539,13 @@
    ],
    "sleutel": "industrieweg53",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011996"
+   "vbo": "0268010000011996",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000011997": {
    "adres": "Industrieweg 55",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76454,11 +76569,13 @@
    ],
    "sleutel": "industrieweg55",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011997"
+   "vbo": "0268010000011997",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000011998": {
    "adres": "Industrieweg 59",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76479,11 +76596,13 @@
    ],
    "sleutel": "industrieweg59",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011998"
+   "vbo": "0268010000011998",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000011999": {
    "adres": "Industrieweg 61",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76507,11 +76626,13 @@
    ],
    "sleutel": "industrieweg61",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000011999"
+   "vbo": "0268010000011999",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000012000": {
    "adres": "Industrieweg 63",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76535,11 +76656,13 @@
    ],
    "sleutel": "industrieweg63",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000012000"
+   "vbo": "0268010000012000",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000012001": {
    "adres": "Industrieweg 67",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76563,11 +76686,13 @@
    ],
    "sleutel": "industrieweg67",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000012001"
+   "vbo": "0268010000012001",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000012002": {
    "adres": "Industrieweg 69",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76591,11 +76716,13 @@
    ],
    "sleutel": "industrieweg69",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000012002"
+   "vbo": "0268010000012002",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000012003": {
    "adres": "Industrieweg 71",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -76619,7 +76746,8 @@
    ],
    "sleutel": "industrieweg71",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000012003"
+   "vbo": "0268010000012003",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000012135": {
    "adres": "Kronenburgergas 1",
@@ -125012,6 +125140,7 @@
   "0268010000020556": {
    "adres": "Palmstraat 23",
    "bag_gezien": "2026-10-23",
+   "betaald_parkeervlak": "Y",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -125033,7 +125162,8 @@
    ],
    "sleutel": "palmstraat23",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000020556"
+   "vbo": "0268010000020556",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000020578": {
    "adres": "Pontanusstraat 2",
@@ -198575,7 +198705,6 @@
   "0268010000029444": {
    "adres": "Slotemaker de Bruïneweg 110A",
    "bag_gezien": "2026-10-15",
-   "betaald_parkeervlak": "Q",
    "buurten": [
     "St. Anna"
    ],
@@ -198596,8 +198725,7 @@
    ],
    "sleutel": "slotemakerdebruineweg110a",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000029444",
-   "vlak_soort": "vergunningenzone"
+   "vbo": "0268010000029444"
   },
   "0268010000029445": {
    "adres": "Slotemaker de Bruïneweg 112",
@@ -276039,6 +276167,7 @@
   "0268010000042180": {
    "adres": "Zonnebloemstraat 2",
    "bag_gezien": "2026-10-23",
+   "betaald_parkeervlak": "Y",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -276060,7 +276189,8 @@
    ],
    "sleutel": "zonnebloemstraat2",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000042180"
+   "vbo": "0268010000042180",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000042190": {
    "adres": "Kartuizerhof 6",
@@ -281583,6 +281713,7 @@
   "0268010000043587": {
    "adres": "Kanunnik van Osstraat 53",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "D",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -281604,7 +281735,8 @@
    ],
    "sleutel": "kanunnikvanosstraat53",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000043587"
+   "vbo": "0268010000043587",
+   "vlak_soort": "onbekend"
   },
   "0268010000043588": {
    "adres": "Archipelhof 51",
@@ -296216,6 +296348,7 @@
   "0268010000046884": {
    "adres": "Berg en Dalseweg 289",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -296236,7 +296369,8 @@
    ],
    "sleutel": "bergendalseweg289",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000046884"
+   "vbo": "0268010000046884",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000046886": {
    "adres": "Groesbeeksedwarsweg 280",
@@ -298887,6 +299021,7 @@
   "0268010000047313": {
    "adres": "Industrieweg 9",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -298910,7 +299045,8 @@
    ],
    "sleutel": "industrieweg9",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000047313"
+   "vbo": "0268010000047313",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000047314": {
    "adres": "Industrieweg 22",
@@ -298945,6 +299081,7 @@
   "0268010000047315": {
    "adres": "Industrieweg 29",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -298968,7 +299105,8 @@
    ],
    "sleutel": "industrieweg29",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000047315"
+   "vbo": "0268010000047315",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000047316": {
    "adres": "Groesbeekseweg 175",
@@ -306531,7 +306669,6 @@
   "0268010000048352": {
    "adres": "Kastanjelaan 120",
    "bag_gezien": "2026-10-15",
-   "betaald_parkeervlak": "Q",
    "buurten": [
     "St. Anna"
    ],
@@ -306552,8 +306689,7 @@
    ],
    "sleutel": "kastanjelaan120",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000048352",
-   "vlak_soort": "vergunningenzone"
+   "vbo": "0268010000048352"
   },
   "0268010000048353": {
    "adres": "Molenstraat 45",
@@ -316061,6 +316197,7 @@
   "0268010000050070": {
    "adres": "Industrieweg 11",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -316084,11 +316221,13 @@
    ],
    "sleutel": "industrieweg11",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000050070"
+   "vbo": "0268010000050070",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000050071": {
    "adres": "Industrieweg 19",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -316112,11 +316251,13 @@
    ],
    "sleutel": "industrieweg19",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000050071"
+   "vbo": "0268010000050071",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000050072": {
    "adres": "Industrieweg 27",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -316140,7 +316281,8 @@
    ],
    "sleutel": "industrieweg27",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000050072"
+   "vbo": "0268010000050072",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000050085": {
    "adres": "Doddendaal 9",
@@ -334566,6 +334708,7 @@
   "0268010000052701": {
    "adres": "Berg en Dalseweg 298",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -334586,7 +334729,8 @@
    ],
    "sleutel": "bergendalseweg298",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000052701"
+   "vbo": "0268010000052701",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000052705": {
    "adres": "Straalmanstraat 7",
@@ -338567,6 +338711,7 @@
   "0268010000053151": {
    "adres": "Floraweg 15",
    "bag_gezien": "2026-10-31",
+   "betaald_parkeervlak": "Y",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -338585,7 +338730,8 @@
    ],
    "sleutel": "floraweg15",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000053151"
+   "vbo": "0268010000053151",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000053156": {
    "adres": "Frans Halsstraat 34",
@@ -379904,6 +380050,7 @@
   "0268010000059388": {
    "adres": "Berg en Dalseweg 320",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -379927,7 +380074,8 @@
    ],
    "sleutel": "bergendalseweg320",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000059388"
+   "vbo": "0268010000059388",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000059389": {
    "adres": "Berg en Dalseweg 330A",
@@ -380320,6 +380468,7 @@
   "0268010000059543": {
    "adres": "Berg en Dalseweg 304",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -380340,11 +380489,13 @@
    ],
    "sleutel": "bergendalseweg304",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000059543"
+   "vbo": "0268010000059543",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000059544": {
    "adres": "Berg en Dalseweg 312",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -380368,7 +380519,8 @@
    ],
    "sleutel": "bergendalseweg312",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000059544"
+   "vbo": "0268010000059544",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000059549": {
    "adres": "Archipelstraat 1",
@@ -380400,6 +380552,7 @@
   "0268010000059558": {
    "adres": "Berg en Dalseweg 292",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -380423,11 +380576,13 @@
    ],
    "sleutel": "bergendalseweg292",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000059558"
+   "vbo": "0268010000059558",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000059559": {
    "adres": "Berg en Dalseweg 286",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -380451,7 +380606,8 @@
    ],
    "sleutel": "bergendalseweg286",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000059559"
+   "vbo": "0268010000059559",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000059567": {
    "adres": "Marialaan 78",
@@ -433462,6 +433618,7 @@
   "0268010000070118": {
    "adres": "Berg en Dalseweg 281",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -433485,7 +433642,8 @@
    ],
    "sleutel": "bergendalseweg281",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000070118"
+   "vbo": "0268010000070118",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000070119": {
    "adres": "de Ruyterstraat 1",
@@ -454707,7 +454865,6 @@
   "0268010000073926": {
    "adres": "Kastanjelaan 118",
    "bag_gezien": "2026-10-15",
-   "betaald_parkeervlak": "Q",
    "buurten": [
     "St. Anna"
    ],
@@ -454728,8 +454885,7 @@
    ],
    "sleutel": "kastanjelaan118",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000073926",
-   "vlak_soort": "vergunningenzone"
+   "vbo": "0268010000073926"
   },
   "0268010000073930": {
    "adres": "Kanaalstraat 117",
@@ -457899,6 +458055,7 @@
   "0268010000074601": {
    "adres": "Industrieweg 41",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -457922,11 +458079,13 @@
    ],
    "sleutel": "industrieweg41",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000074601"
+   "vbo": "0268010000074601",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000074602": {
    "adres": "Industrieweg 49",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -457947,11 +458106,13 @@
    ],
    "sleutel": "industrieweg49",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000074602"
+   "vbo": "0268010000074602",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000074603": {
    "adres": "Industrieweg 57",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -457975,11 +458136,13 @@
    ],
    "sleutel": "industrieweg57",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000074603"
+   "vbo": "0268010000074603",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000074604": {
    "adres": "Industrieweg 65",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -458003,11 +458166,13 @@
    ],
    "sleutel": "industrieweg65",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000074604"
+   "vbo": "0268010000074604",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000074605": {
    "adres": "Industrieweg 75",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -458028,7 +458193,8 @@
    ],
    "sleutel": "industrieweg75",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000074605"
+   "vbo": "0268010000074605",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000074620": {
    "adres": "Jan van Galenstraat 10",
@@ -472662,6 +472828,7 @@
   "0268010000076959": {
    "adres": "Berg en Dalseweg 302",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -472682,11 +472849,13 @@
    ],
    "sleutel": "bergendalseweg302",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000076959"
+   "vbo": "0268010000076959",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000076960": {
    "adres": "Berg en Dalseweg 310",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -472710,7 +472879,8 @@
    ],
    "sleutel": "bergendalseweg310",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000076960"
+   "vbo": "0268010000076960",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000077013": {
    "adres": "Ubbergseveldweg 101E",
@@ -476415,6 +476585,7 @@
   "0268010000077673": {
    "adres": "Floraweg 9",
    "bag_gezien": "2026-10-16",
+   "betaald_parkeervlak": "Y",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -476436,7 +476607,8 @@
    ],
    "sleutel": "floraweg9",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000077673"
+   "vbo": "0268010000077673",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000077677": {
    "adres": "Dominicanenstraat 44",
@@ -484572,6 +484744,7 @@
   "0268010000078831": {
    "adres": "Industrieweg 73",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -484595,7 +484768,8 @@
    ],
    "sleutel": "industrieweg73",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000078831"
+   "vbo": "0268010000078831",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000078846": {
    "adres": "Gorisstraat 21",
@@ -486997,6 +487171,7 @@
   "0268010000079153": {
    "adres": "Industrieweg 7",
    "bag_gezien": "2026-11-22",
+   "betaald_parkeervlak": "Y",
    "buurten": [
     "Biezen"
    ],
@@ -487020,7 +487195,8 @@
    ],
    "sleutel": "industrieweg7",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000079153"
+   "vbo": "0268010000079153",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000079162": {
    "adres": "Groenewoudseweg 50",
@@ -487873,6 +488049,7 @@
   "0268010000079250": {
    "adres": "Graadt van Roggenstraat 129",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -487896,11 +488073,13 @@
    ],
    "sleutel": "graadtvanroggenstraat129",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000079250"
+   "vbo": "0268010000079250",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000079251": {
    "adres": "Graadt van Roggenstraat 141",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -487921,11 +488100,13 @@
    ],
    "sleutel": "graadtvanroggenstraat141",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000079251"
+   "vbo": "0268010000079251",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000079252": {
    "adres": "Graadt van Roggenstraat 155",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -487946,7 +488127,8 @@
    ],
    "sleutel": "graadtvanroggenstraat155",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000079252"
+   "vbo": "0268010000079252",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000079288": {
    "adres": "Beekmansdalseweg 1",
@@ -491040,6 +491222,7 @@
   "0268010000079739": {
    "adres": "Graadt van Roggenstraat 123",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -491063,11 +491246,13 @@
    ],
    "sleutel": "graadtvanroggenstraat123",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000079739"
+   "vbo": "0268010000079739",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000079740": {
    "adres": "Graadt van Roggenstraat 131",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -491088,7 +491273,8 @@
    ],
    "sleutel": "graadtvanroggenstraat131",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000079740"
+   "vbo": "0268010000079740",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000079741": {
    "adres": "Professor Bellefroidstraat 95",
@@ -492537,6 +492723,7 @@
   "0268010000079873": {
    "adres": "Graadt van Roggenstraat 139",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -492560,11 +492747,13 @@
    ],
    "sleutel": "graadtvanroggenstraat139",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000079873"
+   "vbo": "0268010000079873",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000079874": {
    "adres": "Graadt van Roggenstraat 149",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -492588,11 +492777,13 @@
    ],
    "sleutel": "graadtvanroggenstraat149",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000079874"
+   "vbo": "0268010000079874",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000079875": {
    "adres": "Graadt van Roggenstraat 157",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -492613,7 +492804,8 @@
    ],
    "sleutel": "graadtvanroggenstraat157",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000079875"
+   "vbo": "0268010000079875",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000079876": {
    "adres": "Kronenburgersingel 307",
@@ -513437,7 +513629,6 @@
   "0268010000082404": {
    "adres": "Kastanjelaan 122",
    "bag_gezien": "2026-10-15",
-   "betaald_parkeervlak": "Q",
    "buurten": [
     "St. Anna"
    ],
@@ -513458,8 +513649,7 @@
    ],
    "sleutel": "kastanjelaan122",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000082404",
-   "vlak_soort": "vergunningenzone"
+   "vbo": "0268010000082404"
   },
   "0268010000082405": {
    "adres": "Molenstraat 45A",
@@ -642999,7 +643189,6 @@
   "0268010000100741": {
    "adres": "Knollenpad 104",
    "bag_gezien": "2026-10-15",
-   "betaald_parkeervlak": "Q",
    "buurten": [
     "St. Anna"
    ],
@@ -643023,13 +643212,11 @@
    ],
    "sleutel": "knollenpad104",
    "status": "Verbouwing verblijfsobject",
-   "vbo": "0268010000100741",
-   "vlak_soort": "vergunningenzone"
+   "vbo": "0268010000100741"
   },
   "0268010000100742": {
    "adres": "Knollenpad 106",
    "bag_gezien": "2026-10-15",
-   "betaald_parkeervlak": "Q",
    "buurten": [
     "St. Anna"
    ],
@@ -643053,13 +643240,11 @@
    ],
    "sleutel": "knollenpad106",
    "status": "Verbouwing verblijfsobject",
-   "vbo": "0268010000100742",
-   "vlak_soort": "vergunningenzone"
+   "vbo": "0268010000100742"
   },
   "0268010000100743": {
    "adres": "Knollenpad 108",
    "bag_gezien": "2026-10-15",
-   "betaald_parkeervlak": "Q",
    "buurten": [
     "St. Anna"
    ],
@@ -643083,8 +643268,7 @@
    ],
    "sleutel": "knollenpad108",
    "status": "Verbouwing verblijfsobject",
-   "vbo": "0268010000100743",
-   "vlak_soort": "vergunningenzone"
+   "vbo": "0268010000100743"
   },
   "0268010000100746": {
    "adres": "Raadhuisstraat 6A-14",
@@ -647013,6 +647197,7 @@
   "0268010000101417": {
    "adres": "Berg en Dalseweg 275",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -647036,11 +647221,13 @@
    ],
    "sleutel": "bergendalseweg275",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000101417"
+   "vbo": "0268010000101417",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000101418": {
    "adres": "Berg en Dalseweg 275A",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -647064,11 +647251,13 @@
    ],
    "sleutel": "bergendalseweg275a",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000101418"
+   "vbo": "0268010000101418",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000101419": {
    "adres": "Berg en Dalseweg 275B",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -647092,11 +647281,13 @@
    ],
    "sleutel": "bergendalseweg275b",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000101419"
+   "vbo": "0268010000101419",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000101420": {
    "adres": "Berg en Dalseweg 275C",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -647120,7 +647311,8 @@
    ],
    "sleutel": "bergendalseweg275c",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000101420"
+   "vbo": "0268010000101420",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000101421": {
    "adres": "Augustijnenstraat 33A",
@@ -667330,6 +667522,7 @@
   "0268010000105103": {
    "adres": "Graadt van Roggenstraat 103",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667353,11 +667546,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105103"
+   "vbo": "0268010000105103",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105104": {
    "adres": "Graadt van Roggenstraat 103A",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667381,11 +667576,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103a",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105104"
+   "vbo": "0268010000105104",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105105": {
    "adres": "Graadt van Roggenstraat 103B",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667409,11 +667606,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103b",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105105"
+   "vbo": "0268010000105105",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105106": {
    "adres": "Graadt van Roggenstraat 103C",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667437,11 +667636,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103c",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105106"
+   "vbo": "0268010000105106",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105107": {
    "adres": "Graadt van Roggenstraat 103D",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667465,11 +667666,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103d",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105107"
+   "vbo": "0268010000105107",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105108": {
    "adres": "Graadt van Roggenstraat 103E",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667493,11 +667696,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103e",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105108"
+   "vbo": "0268010000105108",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105109": {
    "adres": "Graadt van Roggenstraat 103F",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667521,11 +667726,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103f",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105109"
+   "vbo": "0268010000105109",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105110": {
    "adres": "Graadt van Roggenstraat 103G",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667549,11 +667756,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103g",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105110"
+   "vbo": "0268010000105110",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105111": {
    "adres": "Graadt van Roggenstraat 103H",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667577,11 +667786,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103h",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105111"
+   "vbo": "0268010000105111",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105112": {
    "adres": "Graadt van Roggenstraat 103J",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667605,11 +667816,13 @@
    ],
    "sleutel": "graadtvanroggenstraat103j",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105112"
+   "vbo": "0268010000105112",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105113": {
    "adres": "Graadt van Roggenstraat 105",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667633,11 +667846,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105113"
+   "vbo": "0268010000105113",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105114": {
    "adres": "Graadt van Roggenstraat 105A",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667661,11 +667876,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105a",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105114"
+   "vbo": "0268010000105114",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105115": {
    "adres": "Graadt van Roggenstraat 105B",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667689,11 +667906,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105b",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105115"
+   "vbo": "0268010000105115",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105116": {
    "adres": "Graadt van Roggenstraat 105C",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667717,11 +667936,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105c",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105116"
+   "vbo": "0268010000105116",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105117": {
    "adres": "Graadt van Roggenstraat 105D",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667745,11 +667966,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105d",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105117"
+   "vbo": "0268010000105117",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105118": {
    "adres": "Graadt van Roggenstraat 105E",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667773,11 +667996,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105e",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105118"
+   "vbo": "0268010000105118",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105119": {
    "adres": "Graadt van Roggenstraat 105F",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667801,11 +668026,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105f",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105119"
+   "vbo": "0268010000105119",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105120": {
    "adres": "Graadt van Roggenstraat 105G",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667829,11 +668056,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105g",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105120"
+   "vbo": "0268010000105120",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105121": {
    "adres": "Graadt van Roggenstraat 105H",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667857,11 +668086,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105h",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105121"
+   "vbo": "0268010000105121",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105122": {
    "adres": "Graadt van Roggenstraat 105J",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667885,11 +668116,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105j",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105122"
+   "vbo": "0268010000105122",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105123": {
    "adres": "Graadt van Roggenstraat 105K",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667913,11 +668146,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105k",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105123"
+   "vbo": "0268010000105123",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105124": {
    "adres": "Graadt van Roggenstraat 105L",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667941,11 +668176,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105l",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105124"
+   "vbo": "0268010000105124",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105125": {
    "adres": "Graadt van Roggenstraat 105M",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667969,11 +668206,13 @@
    ],
    "sleutel": "graadtvanroggenstraat105m",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105125"
+   "vbo": "0268010000105125",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105126": {
    "adres": "Graadt van Roggenstraat 107",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -667997,11 +668236,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105126"
+   "vbo": "0268010000105126",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105127": {
    "adres": "Graadt van Roggenstraat 107A",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668025,11 +668266,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107a",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105127"
+   "vbo": "0268010000105127",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105128": {
    "adres": "Graadt van Roggenstraat 107B",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668053,11 +668296,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107b",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105128"
+   "vbo": "0268010000105128",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105129": {
    "adres": "Graadt van Roggenstraat 107C",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668081,11 +668326,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107c",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105129"
+   "vbo": "0268010000105129",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105130": {
    "adres": "Graadt van Roggenstraat 107D",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668109,11 +668356,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107d",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105130"
+   "vbo": "0268010000105130",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105131": {
    "adres": "Graadt van Roggenstraat 107E",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668137,11 +668386,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107e",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105131"
+   "vbo": "0268010000105131",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105132": {
    "adres": "Graadt van Roggenstraat 107F",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668165,11 +668416,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107f",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105132"
+   "vbo": "0268010000105132",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105133": {
    "adres": "Graadt van Roggenstraat 107G",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668193,11 +668446,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107g",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105133"
+   "vbo": "0268010000105133",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105134": {
    "adres": "Graadt van Roggenstraat 107H",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668221,11 +668476,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107h",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105134"
+   "vbo": "0268010000105134",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105135": {
    "adres": "Graadt van Roggenstraat 107J",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668249,11 +668506,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107j",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105135"
+   "vbo": "0268010000105135",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105136": {
    "adres": "Graadt van Roggenstraat 107K",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668277,11 +668536,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107k",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105136"
+   "vbo": "0268010000105136",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105137": {
    "adres": "Graadt van Roggenstraat 107L",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668305,11 +668566,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107l",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105137"
+   "vbo": "0268010000105137",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105138": {
    "adres": "Graadt van Roggenstraat 107M",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668333,11 +668596,13 @@
    ],
    "sleutel": "graadtvanroggenstraat107m",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105138"
+   "vbo": "0268010000105138",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105139": {
    "adres": "Graadt van Roggenstraat 109",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668361,11 +668626,13 @@
    ],
    "sleutel": "graadtvanroggenstraat109",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105139"
+   "vbo": "0268010000105139",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105140": {
    "adres": "Graadt van Roggenstraat 109A",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668389,11 +668656,13 @@
    ],
    "sleutel": "graadtvanroggenstraat109a",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105140"
+   "vbo": "0268010000105140",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105141": {
    "adres": "Graadt van Roggenstraat 109B",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668417,11 +668686,13 @@
    ],
    "sleutel": "graadtvanroggenstraat109b",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105141"
+   "vbo": "0268010000105141",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105142": {
    "adres": "Graadt van Roggenstraat 109C",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668445,11 +668716,13 @@
    ],
    "sleutel": "graadtvanroggenstraat109c",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105142"
+   "vbo": "0268010000105142",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105143": {
    "adres": "Graadt van Roggenstraat 109D",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668473,11 +668746,13 @@
    ],
    "sleutel": "graadtvanroggenstraat109d",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105143"
+   "vbo": "0268010000105143",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105144": {
    "adres": "Graadt van Roggenstraat 109E",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668501,11 +668776,13 @@
    ],
    "sleutel": "graadtvanroggenstraat109e",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105144"
+   "vbo": "0268010000105144",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105145": {
    "adres": "Graadt van Roggenstraat 109F",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668529,11 +668806,13 @@
    ],
    "sleutel": "graadtvanroggenstraat109f",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105145"
+   "vbo": "0268010000105145",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105146": {
    "adres": "Graadt van Roggenstraat 109G",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668557,11 +668836,13 @@
    ],
    "sleutel": "graadtvanroggenstraat109g",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105146"
+   "vbo": "0268010000105146",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105147": {
    "adres": "Graadt van Roggenstraat 109H",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668585,11 +668866,13 @@
    ],
    "sleutel": "graadtvanroggenstraat109h",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105147"
+   "vbo": "0268010000105147",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105148": {
    "adres": "Graadt van Roggenstraat 111",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668613,11 +668896,13 @@
    ],
    "sleutel": "graadtvanroggenstraat111",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105148"
+   "vbo": "0268010000105148",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105149": {
    "adres": "Graadt van Roggenstraat 111A",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668641,11 +668926,13 @@
    ],
    "sleutel": "graadtvanroggenstraat111a",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105149"
+   "vbo": "0268010000105149",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105150": {
    "adres": "Graadt van Roggenstraat 111B",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668669,11 +668956,13 @@
    ],
    "sleutel": "graadtvanroggenstraat111b",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105150"
+   "vbo": "0268010000105150",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105151": {
    "adres": "Graadt van Roggenstraat 111C",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668697,11 +668986,13 @@
    ],
    "sleutel": "graadtvanroggenstraat111c",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105151"
+   "vbo": "0268010000105151",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105152": {
    "adres": "Graadt van Roggenstraat 111D",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668725,11 +669016,13 @@
    ],
    "sleutel": "graadtvanroggenstraat111d",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105152"
+   "vbo": "0268010000105152",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105153": {
    "adres": "Graadt van Roggenstraat 111E",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668753,11 +669046,13 @@
    ],
    "sleutel": "graadtvanroggenstraat111e",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105153"
+   "vbo": "0268010000105153",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105154": {
    "adres": "Graadt van Roggenstraat 111F",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668781,11 +669076,13 @@
    ],
    "sleutel": "graadtvanroggenstraat111f",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105154"
+   "vbo": "0268010000105154",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105155": {
    "adres": "Graadt van Roggenstraat 111G",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668809,11 +669106,13 @@
    ],
    "sleutel": "graadtvanroggenstraat111g",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105155"
+   "vbo": "0268010000105155",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105156": {
    "adres": "Graadt van Roggenstraat 111H",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -668837,7 +669136,8 @@
    ],
    "sleutel": "graadtvanroggenstraat111h",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105156"
+   "vbo": "0268010000105156",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105159": {
    "adres": "Regulierstraat 3A-1",
@@ -688218,6 +688518,7 @@
   "0268010000108212": {
    "adres": "Elzenstraat 4A-1",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688239,11 +688540,13 @@
    ],
    "sleutel": "elzenstraat4a1",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108212"
+   "vbo": "0268010000108212",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108213": {
    "adres": "Elzenstraat 4A-2",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688265,11 +688568,13 @@
    ],
    "sleutel": "elzenstraat4a2",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108213"
+   "vbo": "0268010000108213",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108214": {
    "adres": "Elzenstraat 4A-3",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688291,11 +688596,13 @@
    ],
    "sleutel": "elzenstraat4a3",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108214"
+   "vbo": "0268010000108214",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108215": {
    "adres": "Elzenstraat 4A-4",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688317,11 +688624,13 @@
    ],
    "sleutel": "elzenstraat4a4",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108215"
+   "vbo": "0268010000108215",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108216": {
    "adres": "Elzenstraat 4A-5",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688343,11 +688652,13 @@
    ],
    "sleutel": "elzenstraat4a5",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108216"
+   "vbo": "0268010000108216",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108217": {
    "adres": "Elzenstraat 4A-6",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688369,11 +688680,13 @@
    ],
    "sleutel": "elzenstraat4a6",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108217"
+   "vbo": "0268010000108217",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108218": {
    "adres": "Elzenstraat 4A-7",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688395,11 +688708,13 @@
    ],
    "sleutel": "elzenstraat4a7",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108218"
+   "vbo": "0268010000108218",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108219": {
    "adres": "Elzenstraat 4A-8",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688421,11 +688736,13 @@
    ],
    "sleutel": "elzenstraat4a8",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108219"
+   "vbo": "0268010000108219",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108220": {
    "adres": "Elzenstraat 4A-9",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688447,11 +688764,13 @@
    ],
    "sleutel": "elzenstraat4a9",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108220"
+   "vbo": "0268010000108220",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108221": {
    "adres": "Elzenstraat 4A-10",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688473,11 +688792,13 @@
    ],
    "sleutel": "elzenstraat4a10",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108221"
+   "vbo": "0268010000108221",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108222": {
    "adres": "Elzenstraat 4A-11",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688499,11 +688820,13 @@
    ],
    "sleutel": "elzenstraat4a11",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108222"
+   "vbo": "0268010000108222",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108223": {
    "adres": "Elzenstraat 4A-12",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688525,11 +688848,13 @@
    ],
    "sleutel": "elzenstraat4a12",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108223"
+   "vbo": "0268010000108223",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108224": {
    "adres": "Elzenstraat 4A-13",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688551,11 +688876,13 @@
    ],
    "sleutel": "elzenstraat4a13",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108224"
+   "vbo": "0268010000108224",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108225": {
    "adres": "Elzenstraat 4A-14",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688577,11 +688904,13 @@
    ],
    "sleutel": "elzenstraat4a14",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108225"
+   "vbo": "0268010000108225",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108226": {
    "adres": "Elzenstraat 4A-15",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688603,11 +688932,13 @@
    ],
    "sleutel": "elzenstraat4a15",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108226"
+   "vbo": "0268010000108226",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108227": {
    "adres": "Elzenstraat 4A-16",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688629,11 +688960,13 @@
    ],
    "sleutel": "elzenstraat4a16",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108227"
+   "vbo": "0268010000108227",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108228": {
    "adres": "Elzenstraat 4A-17",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688655,11 +688988,13 @@
    ],
    "sleutel": "elzenstraat4a17",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108228"
+   "vbo": "0268010000108228",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108229": {
    "adres": "Elzenstraat 4A-18",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688681,11 +689016,13 @@
    ],
    "sleutel": "elzenstraat4a18",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108229"
+   "vbo": "0268010000108229",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108230": {
    "adres": "Elzenstraat 4B",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688707,11 +689044,13 @@
    ],
    "sleutel": "elzenstraat4b",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108230"
+   "vbo": "0268010000108230",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108231": {
    "adres": "Elzenstraat 4C",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688733,11 +689072,13 @@
    ],
    "sleutel": "elzenstraat4c",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108231"
+   "vbo": "0268010000108231",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108232": {
    "adres": "Elzenstraat 4D",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688759,11 +689100,13 @@
    ],
    "sleutel": "elzenstraat4d",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108232"
+   "vbo": "0268010000108232",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108233": {
    "adres": "Elzenstraat 4E",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -688785,7 +689128,8 @@
    ],
    "sleutel": "elzenstraat4e",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108233"
+   "vbo": "0268010000108233",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108237": {
    "adres": "Hatertseweg 791",
@@ -699292,7 +699636,7 @@
    "adressen_onveranderd": 24461,
    "adressen_verwijderd": 0,
    "buiten_de_ring": 133630,
-   "datum": "2026-11-29",
+   "datum": "2026-11-30",
    "fouten": 0,
    "historie_overgeslagen": 2572,
    "laatste_fout": "",
@@ -699323,13 +699667,13 @@
    "postcodes_nijmegen": 1517,
    "postcodes_totaal": 1517,
    "punt_behouden": 0,
-   "ronde_cyclus_begonnen": "2026-11-29",
+   "ronde_cyclus_begonnen": "2026-11-30",
    "ronde_cyclus_runs": 1,
    "ronde_hervat": false,
    "ronde_objecten": 165406,
    "ronde_paginas": 171,
    "ronde_ronde_af": true,
-   "ronde_seconden": 219.3,
+   "ronde_seconden": 295.2,
    "ronde_tegels": 16,
    "ronde_tegels_deze_run": 16,
    "ronde_tegels_gedeeld": 0,
@@ -699350,10 +699694,10 @@
    "zonder_punt": 0,
    "zonder_vbo": 0
   },
-  "bijgewerkt": "2026-11-29",
+  "bijgewerkt": "2026-11-30",
   "labels": {
    "aanroepen_per_minuut": 0.0,
-   "datum": "2026-11-29",
+   "datum": "2026-11-30",
    "fouten": 0,
    "geen_label_bekend": 0,
    "gevraagd": 0,
@@ -699374,9 +699718,9 @@
    "seconden": 0.0
   },
   "panden": {
-   "cyclus_begonnen": "2026-11-29",
+   "cyclus_begonnen": "2026-11-30",
    "cyclus_runs": 1,
-   "datum": "2026-11-29",
+   "datum": "2026-11-30",
    "fout": "",
    "hervat": false,
    "met_bouwjaar": 187665,
@@ -699385,8 +699729,8 @@
    "omzettingen": 187665,
    "paginas": 196,
    "pandstatussen": {
-    "Bouw gestart": 634,
-    "Bouwvergunning verleend": 1609,
+    "Bouw gestart": 635,
+    "Bouwvergunning verleend": 1608,
     "Niet gerealiseerd pand": 1086,
     "Pand buiten gebruik": 5,
     "Pand gesloopt": 16392,
@@ -699397,7 +699741,7 @@
     "Verbouwing pand": 442
    },
    "ronde_af": true,
-   "seconden": 242.8,
+   "seconden": 319.7,
    "tegels": 16,
    "tegels_deze_run": 16,
    "tegels_gedeeld": 0,
@@ -714512,6 +714856,7 @@
   "0268010000026567": {
    "adres": "Postweg 60",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Galgenveld"
    ],
@@ -714531,7 +714876,8 @@
    ],
    "sleutel": "postweg60",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000026567"
+   "vbo": "0268010000026567",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000026814": {
    "adres": "St. Stephanusstraat 94",
@@ -730632,6 +730978,7 @@
   "0268010000066059": {
    "adres": "Postweg 62A",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Galgenveld"
    ],
@@ -730651,7 +730998,8 @@
    ],
    "sleutel": "postweg62a",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000066059"
+   "vbo": "0268010000066059",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000066062": {
    "adres": "Plein 1944 136",
@@ -731498,6 +731846,7 @@
   "0268010000066368": {
    "adres": "Postweg 62",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Galgenveld"
    ],
@@ -731517,7 +731866,8 @@
    ],
    "sleutel": "postweg62",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000066368"
+   "vbo": "0268010000066368",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000066369": {
    "adres": "Professor Cornelissenstraat 4A",
@@ -732028,6 +732378,7 @@
   "0268010000066464": {
    "adres": "Elzenstraat 2",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "onderwijsfunctie"
@@ -732045,7 +732396,8 @@
    ],
    "sleutel": "elzenstraat2",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000066464"
+   "vbo": "0268010000066464",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000066469": {
    "adres": "Daalseweg 279A",
@@ -756109,6 +756461,7 @@
   "0268010000105101": {
    "adres": "Graadt van Roggenstraat 101",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -756128,11 +756481,13 @@
    ],
    "sleutel": "graadtvanroggenstraat101",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105101"
+   "vbo": "0268010000105101",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105102": {
    "adres": "Graadt van Roggenstraat 101A",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -756152,7 +756507,8 @@
    ],
    "sleutel": "graadtvanroggenstraat101a",
    "status": "Verblijfsobject in gebruik",
-   "vbo": "0268010000105102"
+   "vbo": "0268010000105102",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000105157": {
    "adres": "Bloemerstraat 133",
@@ -757207,6 +757563,7 @@
   "0268010000108211": {
    "adres": "Elzenstraat 4",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "overige gebruiksfunctie"
@@ -757224,11 +757581,13 @@
    ],
    "sleutel": "elzenstraat4",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108211"
+   "vbo": "0268010000108211",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108234": {
    "adres": "Elzenstraat 4F",
    "bag_gezien": "2026-11-18",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "bijeenkomstfunctie"
@@ -757246,7 +757605,8 @@
    ],
    "sleutel": "elzenstraat4f",
    "status": "Verblijfsobject in gebruik (niet ingemeten)",
-   "vbo": "0268010000108234"
+   "vbo": "0268010000108234",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000108246": {
    "adres": "Groesbeekseweg 186",
@@ -757842,6 +758202,7 @@
   "0268010000111416": {
    "adres": "Germanicuspad 43",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -757861,7 +758222,8 @@
    ],
    "sleutel": "germanicuspad43",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111416"
+   "vbo": "0268010000111416",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111438": {
    "adres": "Ziekerstraat 75",
@@ -777617,6 +777979,7 @@
   "0268010000111395": {
    "adres": "Germanicuspad 1",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777636,11 +777999,13 @@
    ],
    "sleutel": "germanicuspad1",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111395"
+   "vbo": "0268010000111395",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111396": {
    "adres": "Germanicuspad 3",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777660,11 +778025,13 @@
    ],
    "sleutel": "germanicuspad3",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111396"
+   "vbo": "0268010000111396",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111397": {
    "adres": "Germanicuspad 5",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777684,11 +778051,13 @@
    ],
    "sleutel": "germanicuspad5",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111397"
+   "vbo": "0268010000111397",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111398": {
    "adres": "Germanicuspad 7",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777708,11 +778077,13 @@
    ],
    "sleutel": "germanicuspad7",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111398"
+   "vbo": "0268010000111398",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111399": {
    "adres": "Germanicuspad 9",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777732,11 +778103,13 @@
    ],
    "sleutel": "germanicuspad9",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111399"
+   "vbo": "0268010000111399",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111400": {
    "adres": "Germanicuspad 11",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777756,11 +778129,13 @@
    ],
    "sleutel": "germanicuspad11",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111400"
+   "vbo": "0268010000111400",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111401": {
    "adres": "Germanicuspad 13",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777780,11 +778155,13 @@
    ],
    "sleutel": "germanicuspad13",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111401"
+   "vbo": "0268010000111401",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111402": {
    "adres": "Germanicuspad 15",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777804,11 +778181,13 @@
    ],
    "sleutel": "germanicuspad15",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111402"
+   "vbo": "0268010000111402",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111403": {
    "adres": "Germanicuspad 17",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777828,11 +778207,13 @@
    ],
    "sleutel": "germanicuspad17",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111403"
+   "vbo": "0268010000111403",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111404": {
    "adres": "Germanicuspad 19",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777852,11 +778233,13 @@
    ],
    "sleutel": "germanicuspad19",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111404"
+   "vbo": "0268010000111404",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111405": {
    "adres": "Germanicuspad 21",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777876,11 +778259,13 @@
    ],
    "sleutel": "germanicuspad21",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111405"
+   "vbo": "0268010000111405",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111406": {
    "adres": "Germanicuspad 23",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777900,11 +778285,13 @@
    ],
    "sleutel": "germanicuspad23",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111406"
+   "vbo": "0268010000111406",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111407": {
    "adres": "Germanicuspad 25",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777924,11 +778311,13 @@
    ],
    "sleutel": "germanicuspad25",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111407"
+   "vbo": "0268010000111407",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111408": {
    "adres": "Germanicuspad 27",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777948,11 +778337,13 @@
    ],
    "sleutel": "germanicuspad27",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111408"
+   "vbo": "0268010000111408",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111409": {
    "adres": "Germanicuspad 29",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777972,11 +778363,13 @@
    ],
    "sleutel": "germanicuspad29",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111409"
+   "vbo": "0268010000111409",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111410": {
    "adres": "Germanicuspad 31",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -777996,11 +778389,13 @@
    ],
    "sleutel": "germanicuspad31",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111410"
+   "vbo": "0268010000111410",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111411": {
    "adres": "Germanicuspad 33",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778020,11 +778415,13 @@
    ],
    "sleutel": "germanicuspad33",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111411"
+   "vbo": "0268010000111411",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111412": {
    "adres": "Germanicuspad 35",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778044,11 +778441,13 @@
    ],
    "sleutel": "germanicuspad35",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111412"
+   "vbo": "0268010000111412",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111413": {
    "adres": "Germanicuspad 37",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778068,11 +778467,13 @@
    ],
    "sleutel": "germanicuspad37",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111413"
+   "vbo": "0268010000111413",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111414": {
    "adres": "Germanicuspad 39",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778092,11 +778493,13 @@
    ],
    "sleutel": "germanicuspad39",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111414"
+   "vbo": "0268010000111414",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111415": {
    "adres": "Germanicuspad 41",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778116,11 +778519,13 @@
    ],
    "sleutel": "germanicuspad41",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111415"
+   "vbo": "0268010000111415",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111417": {
    "adres": "Germanicuspad 45",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778140,11 +778545,13 @@
    ],
    "sleutel": "germanicuspad45",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111417"
+   "vbo": "0268010000111417",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111418": {
    "adres": "Germanicuspad 47",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778164,11 +778571,13 @@
    ],
    "sleutel": "germanicuspad47",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111418"
+   "vbo": "0268010000111418",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111419": {
    "adres": "Germanicuspad 49",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778188,11 +778597,13 @@
    ],
    "sleutel": "germanicuspad49",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111419"
+   "vbo": "0268010000111419",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111420": {
    "adres": "Germanicuspad 51",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778212,11 +778623,13 @@
    ],
    "sleutel": "germanicuspad51",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111420"
+   "vbo": "0268010000111420",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111421": {
    "adres": "Germanicuspad 53",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778236,11 +778649,13 @@
    ],
    "sleutel": "germanicuspad53",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111421"
+   "vbo": "0268010000111421",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111422": {
    "adres": "Germanicuspad 55",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778260,11 +778675,13 @@
    ],
    "sleutel": "germanicuspad55",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111422"
+   "vbo": "0268010000111422",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111423": {
    "adres": "Germanicuspad 57",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778284,11 +778701,13 @@
    ],
    "sleutel": "germanicuspad57",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111423"
+   "vbo": "0268010000111423",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111424": {
    "adres": "Germanicuspad 59",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778308,11 +778727,13 @@
    ],
    "sleutel": "germanicuspad59",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111424"
+   "vbo": "0268010000111424",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111425": {
    "adres": "Germanicuspad 61",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778332,11 +778753,13 @@
    ],
    "sleutel": "germanicuspad61",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111425"
+   "vbo": "0268010000111425",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111426": {
    "adres": "Germanicuspad 63",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778356,11 +778779,13 @@
    ],
    "sleutel": "germanicuspad63",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111426"
+   "vbo": "0268010000111426",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111427": {
    "adres": "Germanicuspad 65",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778380,11 +778805,13 @@
    ],
    "sleutel": "germanicuspad65",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111427"
+   "vbo": "0268010000111427",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111428": {
    "adres": "Germanicuspad 67",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778404,11 +778831,13 @@
    ],
    "sleutel": "germanicuspad67",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111428"
+   "vbo": "0268010000111428",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111429": {
    "adres": "Germanicuspad 69",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778428,11 +778857,13 @@
    ],
    "sleutel": "germanicuspad69",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111429"
+   "vbo": "0268010000111429",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111430": {
    "adres": "Germanicuspad 71",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778452,11 +778883,13 @@
    ],
    "sleutel": "germanicuspad71",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111430"
+   "vbo": "0268010000111430",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111431": {
    "adres": "Germanicuspad 73",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778476,11 +778909,13 @@
    ],
    "sleutel": "germanicuspad73",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111431"
+   "vbo": "0268010000111431",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111432": {
    "adres": "Germanicuspad 75",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778500,11 +778935,13 @@
    ],
    "sleutel": "germanicuspad75",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111432"
+   "vbo": "0268010000111432",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111433": {
    "adres": "Germanicuspad 77",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778524,11 +778961,13 @@
    ],
    "sleutel": "germanicuspad77",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111433"
+   "vbo": "0268010000111433",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111434": {
    "adres": "Germanicuspad 79",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778548,11 +778987,13 @@
    ],
    "sleutel": "germanicuspad79",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111434"
+   "vbo": "0268010000111434",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111435": {
    "adres": "Germanicuspad 81",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778572,11 +779013,13 @@
    ],
    "sleutel": "germanicuspad81",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111435"
+   "vbo": "0268010000111435",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111436": {
    "adres": "Germanicuspad 83",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -778596,7 +779039,8 @@
    ],
    "sleutel": "germanicuspad83",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000111436"
+   "vbo": "0268010000111436",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000111626": {
    "adres": "St. Jacobslaan 96A-1",
@@ -785853,6 +786297,7 @@
   "0268010000112240": {
    "adres": "Agrippinastraat 5",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -785872,11 +786317,13 @@
    ],
    "sleutel": "agrippinastraat5",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112240"
+   "vbo": "0268010000112240",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112241": {
    "adres": "Agrippinastraat 3",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -785896,11 +786343,13 @@
    ],
    "sleutel": "agrippinastraat3",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112241"
+   "vbo": "0268010000112241",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112242": {
    "adres": "Agrippinastraat 1",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -785920,11 +786369,13 @@
    ],
    "sleutel": "agrippinastraat1",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112242"
+   "vbo": "0268010000112242",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112243": {
    "adres": "Agrippinastraat 13",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -785944,11 +786395,13 @@
    ],
    "sleutel": "agrippinastraat13",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112243"
+   "vbo": "0268010000112243",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112244": {
    "adres": "Agrippinastraat 11",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -785968,11 +786421,13 @@
    ],
    "sleutel": "agrippinastraat11",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112244"
+   "vbo": "0268010000112244",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112245": {
    "adres": "Agrippinastraat 9",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -785992,11 +786447,13 @@
    ],
    "sleutel": "agrippinastraat9",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112245"
+   "vbo": "0268010000112245",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112246": {
    "adres": "Agrippinastraat 7",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786016,11 +786473,13 @@
    ],
    "sleutel": "agrippinastraat7",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112246"
+   "vbo": "0268010000112246",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112247": {
    "adres": "Agrippinastraat 21",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786040,11 +786499,13 @@
    ],
    "sleutel": "agrippinastraat21",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112247"
+   "vbo": "0268010000112247",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112248": {
    "adres": "Agrippinastraat 19",
    "bag_gezien": "2026-11-07",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786064,11 +786525,13 @@
    ],
    "sleutel": "agrippinastraat19",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112248"
+   "vbo": "0268010000112248",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112249": {
    "adres": "Agrippinastraat 17",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786088,11 +786551,13 @@
    ],
    "sleutel": "agrippinastraat17",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112249"
+   "vbo": "0268010000112249",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112250": {
    "adres": "Agrippinastraat 15",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786112,11 +786577,13 @@
    ],
    "sleutel": "agrippinastraat15",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112250"
+   "vbo": "0268010000112250",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112251": {
    "adres": "Agrippinastraat 31",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786136,11 +786603,13 @@
    ],
    "sleutel": "agrippinastraat31",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112251"
+   "vbo": "0268010000112251",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112252": {
    "adres": "Agrippinastraat 29",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786160,11 +786629,13 @@
    ],
    "sleutel": "agrippinastraat29",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112252"
+   "vbo": "0268010000112252",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112253": {
    "adres": "Agrippinastraat 27",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786184,11 +786655,13 @@
    ],
    "sleutel": "agrippinastraat27",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112253"
+   "vbo": "0268010000112253",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112254": {
    "adres": "Agrippinastraat 25",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786208,11 +786681,13 @@
    ],
    "sleutel": "agrippinastraat25",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112254"
+   "vbo": "0268010000112254",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112255": {
    "adres": "Agrippinastraat 23",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786232,11 +786707,13 @@
    ],
    "sleutel": "agrippinastraat23",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112255"
+   "vbo": "0268010000112255",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112256": {
    "adres": "Agrippinastraat 41",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786256,11 +786733,13 @@
    ],
    "sleutel": "agrippinastraat41",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112256"
+   "vbo": "0268010000112256",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112257": {
    "adres": "Agrippinastraat 39",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786280,11 +786759,13 @@
    ],
    "sleutel": "agrippinastraat39",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112257"
+   "vbo": "0268010000112257",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112258": {
    "adres": "Agrippinastraat 37",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786304,11 +786785,13 @@
    ],
    "sleutel": "agrippinastraat37",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112258"
+   "vbo": "0268010000112258",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112259": {
    "adres": "Agrippinastraat 35",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786328,11 +786811,13 @@
    ],
    "sleutel": "agrippinastraat35",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112259"
+   "vbo": "0268010000112259",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112260": {
    "adres": "Agrippinastraat 33",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786352,11 +786837,13 @@
    ],
    "sleutel": "agrippinastraat33",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112260"
+   "vbo": "0268010000112260",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112261": {
    "adres": "Agrippinastraat 53",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786376,11 +786863,13 @@
    ],
    "sleutel": "agrippinastraat53",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112261"
+   "vbo": "0268010000112261",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112262": {
    "adres": "Agrippinastraat 51",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786400,11 +786889,13 @@
    ],
    "sleutel": "agrippinastraat51",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112262"
+   "vbo": "0268010000112262",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112263": {
    "adres": "Agrippinastraat 49",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786424,11 +786915,13 @@
    ],
    "sleutel": "agrippinastraat49",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112263"
+   "vbo": "0268010000112263",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112264": {
    "adres": "Agrippinastraat 47",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786448,11 +786941,13 @@
    ],
    "sleutel": "agrippinastraat47",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112264"
+   "vbo": "0268010000112264",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112265": {
    "adres": "Agrippinastraat 45",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786472,11 +786967,13 @@
    ],
    "sleutel": "agrippinastraat45",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112265"
+   "vbo": "0268010000112265",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112266": {
    "adres": "Agrippinastraat 43",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [
     "Hunnerberg"
    ],
@@ -786496,7 +786993,8 @@
    ],
    "sleutel": "agrippinastraat43",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000112266"
+   "vbo": "0268010000112266",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000112271": {
    "adres": "Karbouwstraat 4",
@@ -818427,6 +818925,7 @@
   "0268010000115288": {
    "adres": "Ahornstraat 3",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -818444,11 +818943,13 @@
    ],
    "sleutel": "ahornstraat3",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000115288"
+   "vbo": "0268010000115288",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000115289": {
    "adres": "Ahornstraat 3A",
    "bag_gezien": "2026-11-05",
+   "betaald_parkeervlak": "2e ring oost",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -818466,7 +818967,8 @@
    ],
    "sleutel": "ahornstraat3a",
    "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000115289"
+   "vbo": "0268010000115289",
+   "vlak_soort": "vergunningenzone"
   },
   "0268010000115558": {
    "adres": "Huygensweg 27",
@@ -819528,1521 +820030,1521 @@
   }
  },
  "postcodes": {
-  "6511AA": "2026-11-29",
-  "6511AB": "2026-11-29",
-  "6511AC": "2026-11-29",
-  "6511AD": "2026-11-29",
-  "6511AE": "2026-11-29",
-  "6511AG": "2026-11-29",
-  "6511AH": "2026-11-29",
-  "6511AJ": "2026-11-29",
-  "6511AK": "2026-11-29",
-  "6511AL": "2026-11-29",
-  "6511AM": "2026-11-29",
-  "6511AN": "2026-11-29",
-  "6511AP": "2026-11-29",
-  "6511AR": "2026-11-29",
-  "6511AS": "2026-11-29",
-  "6511AT": "2026-11-29",
-  "6511AV": "2026-11-29",
-  "6511AW": "2026-11-29",
-  "6511BA": "2026-11-29",
-  "6511BB": "2026-11-29",
-  "6511BC": "2026-11-29",
-  "6511BD": "2026-11-29",
-  "6511BE": "2026-11-29",
-  "6511BG": "2026-11-29",
-  "6511BH": "2026-11-29",
-  "6511BJ": "2026-11-29",
-  "6511BK": "2026-11-29",
-  "6511BL": "2026-11-29",
-  "6511BM": "2026-11-29",
-  "6511BN": "2026-11-29",
-  "6511BP": "2026-11-29",
-  "6511BR": "2026-11-29",
-  "6511BS": "2026-11-29",
-  "6511BT": "2026-11-29",
-  "6511BV": "2026-11-29",
-  "6511BW": "2026-11-29",
-  "6511CA": "2026-11-29",
-  "6511CB": "2026-11-29",
-  "6511CC": "2026-11-29",
-  "6511CD": "2026-11-29",
-  "6511CE": "2026-11-29",
-  "6511CG": "2026-11-29",
-  "6511CH": "2026-11-29",
-  "6511CJ": "2026-11-29",
-  "6511CK": "2026-11-29",
-  "6511CL": "2026-11-29",
-  "6511CM": "2026-11-29",
-  "6511CN": "2026-11-29",
-  "6511CP": "2026-11-29",
-  "6511CR": "2026-11-29",
-  "6511CS": "2026-11-29",
-  "6511CT": "2026-11-29",
-  "6511CV": "2026-11-29",
-  "6511CW": "2026-11-29",
-  "6511CX": "2026-11-29",
-  "6511CZ": "2026-11-29",
-  "6511DA": "2026-11-29",
-  "6511DB": "2026-11-29",
-  "6511DD": "2026-11-29",
-  "6511DE": "2026-11-29",
-  "6511DG": "2026-11-29",
-  "6511DH": "2026-11-29",
-  "6511DJ": "2026-11-29",
-  "6511DK": "2026-11-29",
-  "6511DM": "2026-11-29",
-  "6511DN": "2026-11-29",
-  "6511DP": "2026-11-29",
-  "6511DS": "2026-11-29",
-  "6511DT": "2026-11-29",
-  "6511DV": "2026-11-29",
-  "6511DW": "2026-11-29",
-  "6511DX": "2026-11-29",
-  "6511DZ": "2026-11-29",
-  "6511EA": "2026-11-29",
-  "6511EB": "2026-11-29",
-  "6511EC": "2026-11-29",
-  "6511ED": "2026-11-29",
-  "6511EE": "2026-11-29",
-  "6511EG": "2026-11-29",
-  "6511EH": "2026-11-29",
-  "6511EJ": "2026-11-29",
-  "6511EK": "2026-11-29",
-  "6511EL": "2026-11-29",
-  "6511EM": "2026-11-29",
-  "6511EN": "2026-11-29",
-  "6511EP": "2026-11-29",
-  "6511ER": "2026-11-29",
-  "6511ES": "2026-11-29",
-  "6511ET": "2026-11-29",
-  "6511EV": "2026-11-29",
-  "6511GA": "2026-11-29",
-  "6511GB": "2026-11-29",
-  "6511GC": "2026-11-29",
-  "6511GD": "2026-11-29",
-  "6511GE": "2026-11-29",
-  "6511GG": "2026-11-29",
-  "6511GH": "2026-11-29",
-  "6511GJ": "2026-11-29",
-  "6511GK": "2026-11-29",
-  "6511GL": "2026-11-29",
-  "6511GM": "2026-11-29",
-  "6511GN": "2026-11-29",
-  "6511GP": "2026-11-29",
-  "6511GR": "2026-11-29",
-  "6511GS": "2026-11-29",
-  "6511GT": "2026-11-29",
-  "6511GV": "2026-11-29",
-  "6511GW": "2026-11-29",
-  "6511GX": "2026-11-29",
-  "6511HA": "2026-11-29",
-  "6511HB": "2026-11-29",
-  "6511HC": "2026-11-29",
-  "6511HD": "2026-11-29",
-  "6511HE": "2026-11-29",
-  "6511HG": "2026-11-29",
-  "6511HH": "2026-11-29",
-  "6511HJ": "2026-11-29",
-  "6511HK": "2026-11-29",
-  "6511HL": "2026-11-29",
-  "6511HM": "2026-11-29",
-  "6511HN": "2026-11-29",
-  "6511HP": "2026-11-29",
-  "6511HR": "2026-11-29",
-  "6511HS": "2026-11-29",
-  "6511HV": "2026-11-29",
-  "6511HW": "2026-11-29",
-  "6511HX": "2026-11-29",
-  "6511HZ": "2026-11-29",
-  "6511JA": "2026-11-29",
-  "6511JB": "2026-11-29",
-  "6511JC": "2026-11-29",
-  "6511JD": "2026-11-29",
-  "6511JE": "2026-11-29",
-  "6511JG": "2026-11-29",
-  "6511JH": "2026-11-29",
-  "6511JJ": "2026-11-29",
-  "6511JK": "2026-11-29",
-  "6511JL": "2026-11-29",
-  "6511JM": "2026-11-29",
-  "6511JN": "2026-11-29",
-  "6511JP": "2026-11-29",
-  "6511JR": "2026-11-29",
-  "6511JT": "2026-11-29",
-  "6511JV": "2026-11-29",
-  "6511JW": "2026-11-29",
-  "6511JX": "2026-11-29",
-  "6511JZ": "2026-11-29",
-  "6511KA": "2026-11-29",
-  "6511KB": "2026-11-29",
-  "6511KC": "2026-11-29",
-  "6511KD": "2026-11-29",
-  "6511KE": "2026-11-29",
-  "6511KG": "2026-11-29",
-  "6511KH": "2026-11-29",
-  "6511KJ": "2026-11-29",
-  "6511KK": "2026-11-29",
-  "6511KL": "2026-11-29",
-  "6511KM": "2026-11-29",
-  "6511KN": "2026-11-29",
-  "6511KP": "2026-11-29",
-  "6511KR": "2026-11-29",
-  "6511KS": "2026-11-29",
-  "6511KT": "2026-11-29",
-  "6511KV": "2026-11-29",
-  "6511KW": "2026-11-29",
-  "6511LA": "2026-11-29",
-  "6511LB": "2026-11-29",
-  "6511LC": "2026-11-29",
-  "6511LD": "2026-11-29",
-  "6511LE": "2026-11-29",
-  "6511LG": "2026-11-29",
-  "6511LH": "2026-11-29",
-  "6511LJ": "2026-11-29",
-  "6511LK": "2026-11-29",
-  "6511LL": "2026-11-29",
-  "6511LM": "2026-11-29",
-  "6511LN": "2026-11-29",
-  "6511LP": "2026-11-29",
-  "6511LR": "2026-11-29",
-  "6511LS": "2026-11-29",
-  "6511LT": "2026-11-29",
-  "6511LV": "2026-11-29",
-  "6511LW": "2026-11-29",
-  "6511LX": "2026-11-29",
-  "6511LZ": "2026-11-29",
-  "6511MA": "2026-11-29",
-  "6511MB": "2026-11-29",
-  "6511MC": "2026-11-29",
-  "6511MD": "2026-11-29",
-  "6511ME": "2026-11-29",
-  "6511MG": "2026-11-29",
-  "6511MH": "2026-11-29",
-  "6511MJ": "2026-11-29",
-  "6511MK": "2026-11-29",
-  "6511ML": "2026-11-29",
-  "6511MN": "2026-11-29",
-  "6511MP": "2026-11-29",
-  "6511MR": "2026-11-29",
-  "6511MS": "2026-11-29",
-  "6511MT": "2026-11-29",
-  "6511MV": "2026-11-29",
-  "6511MX": "2026-11-29",
-  "6511MZ": "2026-11-29",
-  "6511NA": "2026-11-29",
-  "6511NB": "2026-11-29",
-  "6511NC": "2026-11-29",
-  "6511ND": "2026-11-29",
-  "6511NE": "2026-11-29",
-  "6511NG": "2026-11-29",
-  "6511NH": "2026-11-29",
-  "6511NJ": "2026-11-29",
-  "6511NK": "2026-11-29",
-  "6511NL": "2026-11-29",
-  "6511NM": "2026-11-29",
-  "6511NN": "2026-11-29",
-  "6511NP": "2026-11-29",
-  "6511NR": "2026-11-29",
-  "6511NS": "2026-11-29",
-  "6511NT": "2026-11-29",
-  "6511NV": "2026-11-29",
-  "6511NW": "2026-11-29",
-  "6511NX": "2026-11-29",
-  "6511NZ": "2026-11-29",
-  "6511PA": "2026-11-29",
-  "6511PB": "2026-11-29",
-  "6511PC": "2026-11-29",
-  "6511PD": "2026-11-29",
-  "6511PE": "2026-11-29",
-  "6511PG": "2026-11-29",
-  "6511PH": "2026-11-29",
-  "6511PJ": "2026-11-29",
-  "6511PK": "2026-11-29",
-  "6511PL": "2026-11-29",
-  "6511PM": "2026-11-29",
-  "6511PN": "2026-11-29",
-  "6511PP": "2026-11-29",
-  "6511PS": "2026-11-29",
-  "6511PT": "2026-11-29",
-  "6511PV": "2026-11-29",
-  "6511PW": "2026-11-29",
-  "6511PX": "2026-11-29",
-  "6511PZ": "2026-11-29",
-  "6511RA": "2026-11-29",
-  "6511RB": "2026-11-29",
-  "6511RC": "2026-11-29",
-  "6511RD": "2026-11-29",
-  "6511RE": "2026-11-29",
-  "6511RG": "2026-11-29",
-  "6511RH": "2026-11-29",
-  "6511RJ": "2026-11-29",
-  "6511RK": "2026-11-29",
-  "6511RL": "2026-11-29",
-  "6511RM": "2026-11-29",
-  "6511RN": "2026-11-29",
-  "6511RP": "2026-11-29",
-  "6511RR": "2026-11-29",
-  "6511RS": "2026-11-29",
-  "6511RT": "2026-11-29",
-  "6511RV": "2026-11-29",
-  "6511RW": "2026-11-29",
-  "6511RX": "2026-11-29",
-  "6511RZ": "2026-11-29",
-  "6511SB": "2026-11-29",
-  "6511SC": "2026-11-29",
-  "6511SE": "2026-11-29",
-  "6511SG": "2026-11-29",
-  "6511SH": "2026-11-29",
-  "6511SJ": "2026-11-29",
-  "6511SK": "2026-11-29",
-  "6511SL": "2026-11-29",
-  "6511SM": "2026-11-29",
-  "6511SN": "2026-11-29",
-  "6511SP": "2026-11-29",
-  "6511SR": "2026-11-29",
-  "6511ST": "2026-11-29",
-  "6511SV": "2026-11-29",
-  "6511SW": "2026-11-29",
-  "6511SX": "2026-11-29",
-  "6511SZ": "2026-11-29",
-  "6511TA": "2026-11-29",
-  "6511TB": "2026-11-29",
-  "6511TC": "2026-11-29",
-  "6511TD": "2026-11-29",
-  "6511TE": "2026-11-29",
-  "6511TG": "2026-11-29",
-  "6511TH": "2026-11-29",
-  "6511TJ": "2026-11-29",
-  "6511TK": "2026-11-29",
-  "6511TL": "2026-11-29",
-  "6511TM": "2026-11-29",
-  "6511TN": "2026-11-29",
-  "6511TP": "2026-11-29",
-  "6511TR": "2026-11-29",
-  "6511TS": "2026-11-29",
-  "6511TT": "2026-11-29",
-  "6511TV": "2026-11-29",
-  "6511TW": "2026-11-29",
-  "6511TX": "2026-11-29",
-  "6511TZ": "2026-11-29",
-  "6511VA": "2026-11-29",
-  "6511VB": "2026-11-29",
-  "6511VC": "2026-11-29",
-  "6511VD": "2026-11-29",
-  "6511VE": "2026-11-29",
-  "6511VG": "2026-11-29",
-  "6511VH": "2026-11-29",
-  "6511VJ": "2026-11-29",
-  "6511VK": "2026-11-29",
-  "6511VL": "2026-11-29",
-  "6511VM": "2026-11-29",
-  "6511VN": "2026-11-29",
-  "6511VP": "2026-11-29",
-  "6511VR": "2026-11-29",
-  "6511VS": "2026-11-29",
-  "6511VT": "2026-11-29",
-  "6511VW": "2026-11-29",
-  "6511VX": "2026-11-29",
-  "6511VZ": "2026-11-29",
-  "6511WB": "2026-11-29",
-  "6511WC": "2026-11-29",
-  "6511WD": "2026-11-29",
-  "6511WE": "2026-11-29",
-  "6511WG": "2026-11-29",
-  "6511WH": "2026-11-29",
-  "6511WJ": "2026-11-29",
-  "6511WK": "2026-11-29",
-  "6511WL": "2026-11-29",
-  "6511WN": "2026-11-29",
-  "6511WP": "2026-11-29",
-  "6511WR": "2026-11-29",
-  "6511WS": "2026-11-29",
-  "6511WT": "2026-11-29",
-  "6511WV": "2026-11-29",
-  "6511WX": "2026-11-29",
-  "6511WZ": "2026-11-29",
-  "6511XA": "2026-11-29",
-  "6511XB": "2026-11-29",
-  "6511XC": "2026-11-29",
-  "6511XD": "2026-11-29",
-  "6511XE": "2026-11-29",
-  "6511XG": "2026-11-29",
-  "6511XH": "2026-11-29",
-  "6511XJ": "2026-11-29",
-  "6511XK": "2026-11-29",
-  "6511XL": "2026-11-29",
-  "6511XM": "2026-11-29",
-  "6511XN": "2026-11-29",
-  "6511XP": "2026-11-29",
-  "6511XR": "2026-11-29",
-  "6511XV": "2026-11-29",
-  "6511XW": "2026-11-29",
-  "6511ZA": "2026-11-29",
-  "6511ZB": "2026-11-29",
-  "6511ZC": "2026-11-29",
-  "6511ZD": "2026-11-29",
-  "6511ZE": "2026-11-29",
-  "6511ZG": "2026-11-29",
-  "6511ZH": "2026-11-29",
-  "6511ZJ": "2026-11-29",
-  "6511ZK": "2026-11-29",
-  "6512AA": "2026-11-29",
-  "6512AB": "2026-11-29",
-  "6512AC": "2026-11-29",
-  "6512AD": "2026-11-29",
-  "6512AE": "2026-11-29",
-  "6512AG": "2026-11-29",
-  "6512AH": "2026-11-29",
-  "6512AJ": "2026-11-29",
-  "6512AK": "2026-11-29",
-  "6512AL": "2026-11-29",
-  "6512AM": "2026-11-29",
-  "6512AN": "2026-11-29",
-  "6512AP": "2026-11-29",
-  "6512AR": "2026-11-29",
-  "6512AS": "2026-11-29",
-  "6512AT": "2026-11-29",
-  "6512AV": "2026-11-29",
-  "6512AW": "2026-11-29",
-  "6512AX": "2026-11-29",
-  "6512AZ": "2026-11-29",
-  "6512BA": "2026-11-29",
-  "6512BB": "2026-11-29",
-  "6512BC": "2026-11-29",
-  "6512BD": "2026-11-29",
-  "6512BE": "2026-11-29",
-  "6512BG": "2026-11-29",
-  "6512BH": "2026-11-29",
-  "6512BJ": "2026-11-29",
-  "6512BK": "2026-11-29",
-  "6512BL": "2026-11-29",
-  "6512BM": "2026-11-29",
-  "6512BN": "2026-11-29",
-  "6512BP": "2026-11-29",
-  "6512BR": "2026-11-29",
-  "6512BS": "2026-11-29",
-  "6512BT": "2026-11-29",
-  "6512BZ": "2026-11-29",
-  "6512CA": "2026-11-29",
-  "6512CB": "2026-11-29",
-  "6512CC": "2026-11-29",
-  "6512CD": "2026-11-29",
-  "6512CE": "2026-11-29",
-  "6512CG": "2026-11-29",
-  "6512CH": "2026-11-29",
-  "6512CJ": "2026-11-29",
-  "6512CK": "2026-11-29",
-  "6512CL": "2026-11-29",
-  "6512CM": "2026-11-29",
-  "6512CN": "2026-11-29",
-  "6512CP": "2026-11-29",
-  "6512CR": "2026-11-29",
-  "6512CS": "2026-11-29",
-  "6512CT": "2026-11-29",
-  "6512CV": "2026-11-29",
-  "6512CW": "2026-11-29",
-  "6512CX": "2026-11-29",
-  "6512DA": "2026-11-29",
-  "6512DB": "2026-11-29",
-  "6512DC": "2026-11-29",
-  "6512DD": "2026-11-29",
-  "6512DE": "2026-11-29",
-  "6512DG": "2026-11-29",
-  "6512DH": "2026-11-29",
-  "6512DJ": "2026-11-29",
-  "6512DK": "2026-11-29",
-  "6512DL": "2026-11-29",
-  "6512DM": "2026-11-29",
-  "6512DN": "2026-11-29",
-  "6512DP": "2026-11-29",
-  "6512DR": "2026-11-29",
-  "6512DS": "2026-11-29",
-  "6512DT": "2026-11-29",
-  "6512DV": "2026-11-29",
-  "6512EA": "2026-11-29",
-  "6512EB": "2026-11-29",
-  "6512EC": "2026-11-29",
-  "6512ED": "2026-11-29",
-  "6512EE": "2026-11-29",
-  "6512EG": "2026-11-29",
-  "6512EH": "2026-11-29",
-  "6512EJ": "2026-11-29",
-  "6512EK": "2026-11-29",
-  "6512EL": "2026-11-29",
-  "6512EM": "2026-11-29",
-  "6512EN": "2026-11-29",
-  "6512EP": "2026-11-29",
-  "6512ER": "2026-11-29",
-  "6512ES": "2026-11-29",
-  "6512ET": "2026-11-29",
-  "6512EV": "2026-11-29",
-  "6512EW": "2026-11-29",
-  "6512EX": "2026-11-29",
-  "6512EZ": "2026-11-29",
-  "6512GA": "2026-11-29",
-  "6512GB": "2026-11-29",
-  "6512GC": "2026-11-29",
-  "6512GD": "2026-11-29",
-  "6512GE": "2026-11-29",
-  "6512GG": "2026-11-29",
-  "6512GH": "2026-11-29",
-  "6512GJ": "2026-11-29",
-  "6512GL": "2026-11-29",
-  "6512GM": "2026-11-29",
-  "6512GN": "2026-11-29",
-  "6512GP": "2026-11-29",
-  "6512GR": "2026-11-29",
-  "6512GS": "2026-11-29",
-  "6512GT": "2026-11-29",
-  "6512GV": "2026-11-29",
-  "6512GW": "2026-11-29",
-  "6512GX": "2026-11-29",
-  "6512GZ": "2026-11-29",
-  "6512HA": "2026-11-29",
-  "6512HB": "2026-11-29",
-  "6512HC": "2026-11-29",
-  "6512HD": "2026-11-29",
-  "6512HE": "2026-11-29",
-  "6512HG": "2026-11-29",
-  "6512HH": "2026-11-29",
-  "6512HJ": "2026-11-29",
-  "6512HK": "2026-11-29",
-  "6512HL": "2026-11-29",
-  "6512HM": "2026-11-29",
-  "6512HN": "2026-11-29",
-  "6512HR": "2026-11-29",
-  "6512HS": "2026-11-29",
-  "6512HT": "2026-11-29",
-  "6512HV": "2026-11-29",
-  "6512HW": "2026-11-29",
-  "6512HX": "2026-11-29",
-  "6512HZ": "2026-11-29",
-  "6512JA": "2026-11-29",
-  "6512JB": "2026-11-29",
-  "6512JC": "2026-11-29",
-  "6512JD": "2026-11-29",
-  "6512JE": "2026-11-29",
-  "6512JG": "2026-11-29",
-  "6512JH": "2026-11-29",
-  "6512JJ": "2026-11-29",
-  "6512JK": "2026-11-29",
-  "6512JL": "2026-11-29",
-  "6512JM": "2026-11-29",
-  "6512JN": "2026-11-29",
-  "6512JP": "2026-11-29",
-  "6512JR": "2026-11-29",
-  "6512JS": "2026-11-29",
-  "6512JT": "2026-11-29",
-  "6512JV": "2026-11-29",
-  "6512KA": "2026-11-29",
-  "6521AA": "2026-11-29",
-  "6521AB": "2026-11-29",
-  "6521AC": "2026-11-29",
-  "6521AD": "2026-11-29",
-  "6521AE": "2026-11-29",
-  "6521AG": "2026-11-29",
-  "6521AH": "2026-11-29",
-  "6521AJ": "2026-11-29",
-  "6521AK": "2026-11-29",
-  "6521AM": "2026-11-29",
-  "6521AN": "2026-11-29",
-  "6521AP": "2026-11-29",
-  "6521AR": "2026-11-29",
-  "6521AS": "2026-11-29",
-  "6521AT": "2026-11-29",
-  "6521AV": "2026-11-29",
-  "6521AW": "2026-11-29",
-  "6521AX": "2026-11-29",
-  "6521BA": "2026-11-29",
-  "6521BB": "2026-11-29",
-  "6521BC": "2026-11-29",
-  "6521BD": "2026-11-29",
-  "6521BE": "2026-11-29",
-  "6521BG": "2026-11-29",
-  "6521BH": "2026-11-29",
-  "6521BJ": "2026-11-29",
-  "6521BK": "2026-11-29",
-  "6521BL": "2026-11-29",
-  "6521BM": "2026-11-29",
-  "6521BN": "2026-11-29",
-  "6521BP": "2026-11-29",
-  "6521BR": "2026-11-29",
-  "6521BS": "2026-11-29",
-  "6521BT": "2026-11-29",
-  "6521BV": "2026-11-29",
-  "6521CA": "2026-11-29",
-  "6521CB": "2026-11-29",
-  "6521CC": "2026-11-29",
-  "6521CD": "2026-11-29",
-  "6521CE": "2026-11-29",
-  "6521CG": "2026-11-29",
-  "6521CH": "2026-11-29",
-  "6521CJ": "2026-11-29",
-  "6521CK": "2026-11-29",
-  "6521CL": "2026-11-29",
-  "6521CM": "2026-11-29",
-  "6521CN": "2026-11-29",
-  "6521CP": "2026-11-29",
-  "6521CR": "2026-11-29",
-  "6521CS": "2026-11-29",
-  "6521CT": "2026-11-29",
-  "6521CV": "2026-11-29",
-  "6521CW": "2026-11-29",
-  "6521CX": "2026-11-29",
-  "6521DA": "2026-11-29",
-  "6521DB": "2026-11-29",
-  "6521DC": "2026-11-29",
-  "6521DD": "2026-11-29",
-  "6521DE": "2026-11-29",
-  "6521DG": "2026-11-29",
-  "6521DH": "2026-11-29",
-  "6521DJ": "2026-11-29",
-  "6521DK": "2026-11-29",
-  "6521DL": "2026-11-29",
-  "6521DM": "2026-11-29",
-  "6521DN": "2026-11-29",
-  "6521DP": "2026-11-29",
-  "6521DR": "2026-11-29",
-  "6521DS": "2026-11-29",
-  "6521DT": "2026-11-29",
-  "6521DV": "2026-11-29",
-  "6521DW": "2026-11-29",
-  "6521EA": "2026-11-29",
-  "6521EB": "2026-11-29",
-  "6521EC": "2026-11-29",
-  "6521ED": "2026-11-29",
-  "6521EE": "2026-11-29",
-  "6521EG": "2026-11-29",
-  "6521EH": "2026-11-29",
-  "6521EJ": "2026-11-29",
-  "6521EK": "2026-11-29",
-  "6521EL": "2026-11-29",
-  "6521EM": "2026-11-29",
-  "6521EN": "2026-11-29",
-  "6521EP": "2026-11-29",
-  "6521GA": "2026-11-29",
-  "6521GB": "2026-11-29",
-  "6521GC": "2026-11-29",
-  "6521GD": "2026-11-29",
-  "6521GE": "2026-11-29",
-  "6521GG": "2026-11-29",
-  "6521GH": "2026-11-29",
-  "6521GJ": "2026-11-29",
-  "6521GK": "2026-11-29",
-  "6521GL": "2026-11-29",
-  "6521GM": "2026-11-29",
-  "6521GN": "2026-11-29",
-  "6521GP": "2026-11-29",
-  "6521GR": "2026-11-29",
-  "6521GS": "2026-11-29",
-  "6521GT": "2026-11-29",
-  "6521GW": "2026-11-29",
-  "6521HA": "2026-11-29",
-  "6521HB": "2026-11-29",
-  "6521HC": "2026-11-29",
-  "6521HD": "2026-11-29",
-  "6521HE": "2026-11-29",
-  "6521HG": "2026-11-29",
-  "6521HH": "2026-11-29",
-  "6521HJ": "2026-11-29",
-  "6521HK": "2026-11-29",
-  "6521HL": "2026-11-29",
-  "6521HM": "2026-11-29",
-  "6521HN": "2026-11-29",
-  "6521HP": "2026-11-29",
-  "6521HR": "2026-11-29",
-  "6521HS": "2026-11-29",
-  "6521HT": "2026-11-29",
-  "6521HV": "2026-11-29",
-  "6521HW": "2026-11-29",
-  "6521HX": "2026-11-29",
-  "6521JA": "2026-11-29",
-  "6521JB": "2026-11-29",
-  "6521JC": "2026-11-29",
-  "6521JD": "2026-11-29",
-  "6521JE": "2026-11-29",
-  "6521JG": "2026-11-29",
-  "6521JH": "2026-11-29",
-  "6521JJ": "2026-11-29",
-  "6521JK": "2026-11-29",
-  "6521JL": "2026-11-29",
-  "6521JM": "2026-11-29",
-  "6521JN": "2026-11-29",
-  "6521JP": "2026-11-29",
-  "6521JR": "2026-11-29",
-  "6521JS": "2026-11-29",
-  "6521JT": "2026-11-29",
-  "6521JV": "2026-11-29",
-  "6521JW": "2026-11-29",
-  "6521KA": "2026-11-29",
-  "6521KB": "2026-11-29",
-  "6521KC": "2026-11-29",
-  "6521KD": "2026-11-29",
-  "6521KE": "2026-11-29",
-  "6521KG": "2026-11-29",
-  "6521KH": "2026-11-29",
-  "6521KJ": "2026-11-29",
-  "6521KK": "2026-11-29",
-  "6521KL": "2026-11-29",
-  "6521KM": "2026-11-29",
-  "6521KN": "2026-11-29",
-  "6521KP": "2026-11-29",
-  "6521KR": "2026-11-29",
-  "6521KS": "2026-11-29",
-  "6521KT": "2026-11-29",
-  "6521KV": "2026-11-29",
-  "6521KW": "2026-11-29",
-  "6521KX": "2026-11-29",
-  "6521KZ": "2026-11-29",
-  "6521LA": "2026-11-29",
-  "6521LB": "2026-11-29",
-  "6521LC": "2026-11-29",
-  "6521LD": "2026-11-29",
-  "6521LE": "2026-11-29",
-  "6521LG": "2026-11-29",
-  "6521LH": "2026-11-29",
-  "6521LJ": "2026-11-29",
-  "6521LK": "2026-11-29",
-  "6521LL": "2026-11-29",
-  "6521LM": "2026-11-29",
-  "6521LN": "2026-11-29",
-  "6521LP": "2026-11-29",
-  "6521LR": "2026-11-29",
-  "6521LS": "2026-11-29",
-  "6521LT": "2026-11-29",
-  "6521LV": "2026-11-29",
-  "6521LW": "2026-11-29",
-  "6521LX": "2026-11-29",
-  "6521MA": "2026-11-29",
-  "6521MB": "2026-11-29",
-  "6521MC": "2026-11-29",
-  "6521MD": "2026-11-29",
-  "6521ME": "2026-11-29",
-  "6521MG": "2026-11-29",
-  "6521MH": "2026-11-29",
-  "6521MJ": "2026-11-29",
-  "6521MK": "2026-11-29",
-  "6521ML": "2026-11-29",
-  "6521MN": "2026-11-29",
-  "6521MP": "2026-11-29",
-  "6521MR": "2026-11-29",
-  "6521MS": "2026-11-29",
-  "6521MT": "2026-11-29",
-  "6521MV": "2026-11-29",
-  "6521MX": "2026-11-29",
-  "6521MZ": "2026-11-29",
-  "6521NA": "2026-11-29",
-  "6521NB": "2026-11-29",
-  "6521NC": "2026-11-29",
-  "6521ND": "2026-11-29",
-  "6521NH": "2026-11-29",
-  "6521NJ": "2026-11-29",
-  "6521NK": "2026-11-29",
-  "6521NL": "2026-11-29",
-  "6521NM": "2026-11-29",
-  "6521NP": "2026-11-29",
-  "6521NR": "2026-11-29",
-  "6521NS": "2026-11-29",
-  "6521NT": "2026-11-29",
-  "6521NV": "2026-11-29",
-  "6521NW": "2026-11-29",
-  "6522AA": "2026-11-29",
-  "6522AB": "2026-11-29",
-  "6522AC": "2026-11-29",
-  "6522AD": "2026-11-29",
-  "6522AE": "2026-11-29",
-  "6522AG": "2026-11-29",
-  "6522AH": "2026-11-29",
-  "6522AK": "2026-11-29",
-  "6522AL": "2026-11-29",
-  "6522AM": "2026-11-29",
-  "6522AN": "2026-11-29",
-  "6522AP": "2026-11-29",
-  "6522AR": "2026-11-29",
-  "6522AS": "2026-11-29",
-  "6522AT": "2026-11-29",
-  "6522AV": "2026-11-29",
-  "6522AW": "2026-11-29",
-  "6522AX": "2026-11-29",
-  "6522BA": "2026-11-29",
-  "6522BB": "2026-11-29",
-  "6522BC": "2026-11-29",
-  "6522BD": "2026-11-29",
-  "6522BE": "2026-11-29",
-  "6522BG": "2026-11-29",
-  "6522BJ": "2026-11-29",
-  "6522BK": "2026-11-29",
-  "6522BM": "2026-11-29",
-  "6522BN": "2026-11-29",
-  "6522BP": "2026-11-29",
-  "6522BR": "2026-11-29",
-  "6522BS": "2026-11-29",
-  "6522BT": "2026-11-29",
-  "6522BV": "2026-11-29",
-  "6522BW": "2026-11-29",
-  "6522BX": "2026-11-29",
-  "6522BZ": "2026-11-29",
-  "6522CA": "2026-11-29",
-  "6522CB": "2026-11-29",
-  "6522CC": "2026-11-29",
-  "6522CD": "2026-11-29",
-  "6522CH": "2026-11-29",
-  "6522CJ": "2026-11-29",
-  "6522CK": "2026-11-29",
-  "6522CN": "2026-11-29",
-  "6522CP": "2026-11-29",
-  "6522CR": "2026-11-29",
-  "6522CS": "2026-11-29",
-  "6522CT": "2026-11-29",
-  "6522CV": "2026-11-29",
-  "6522CW": "2026-11-29",
-  "6522CX": "2026-11-29",
-  "6522DA": "2026-11-29",
-  "6522DB": "2026-11-29",
-  "6522DC": "2026-11-29",
-  "6522DD": "2026-11-29",
-  "6522DE": "2026-11-29",
-  "6522DG": "2026-11-29",
-  "6522DH": "2026-11-29",
-  "6522DJ": "2026-11-29",
-  "6522DK": "2026-11-29",
-  "6522DL": "2026-11-29",
-  "6522DM": "2026-11-29",
-  "6522DN": "2026-11-29",
-  "6522DP": "2026-11-29",
-  "6522DR": "2026-11-29",
-  "6522DS": "2026-11-29",
-  "6522EB": "2026-11-29",
-  "6522EC": "2026-11-29",
-  "6522ED": "2026-11-29",
-  "6522EE": "2026-11-29",
-  "6522EG": "2026-11-29",
-  "6522EH": "2026-11-29",
-  "6522EK": "2026-11-29",
-  "6522EL": "2026-11-29",
-  "6522EM": "2026-11-29",
-  "6522EN": "2026-11-29",
-  "6522EP": "2026-11-29",
-  "6522ER": "2026-11-29",
-  "6522ES": "2026-11-29",
-  "6522ET": "2026-11-29",
-  "6522EV": "2026-11-29",
-  "6522EW": "2026-11-29",
-  "6522EX": "2026-11-29",
-  "6522GA": "2026-11-29",
-  "6522GB": "2026-11-29",
-  "6522GC": "2026-11-29",
-  "6522GD": "2026-11-29",
-  "6522GE": "2026-11-29",
-  "6522GG": "2026-11-29",
-  "6522GH": "2026-11-29",
-  "6522GJ": "2026-11-29",
-  "6522GK": "2026-11-29",
-  "6522GL": "2026-11-29",
-  "6522GM": "2026-11-29",
-  "6522GN": "2026-11-29",
-  "6522GP": "2026-11-29",
-  "6522GR": "2026-11-29",
-  "6522GS": "2026-11-29",
-  "6522GT": "2026-11-29",
-  "6522HA": "2026-11-29",
-  "6522HB": "2026-11-29",
-  "6522HC": "2026-11-29",
-  "6522HD": "2026-11-29",
-  "6522HE": "2026-11-29",
-  "6522HG": "2026-11-29",
-  "6522HH": "2026-11-29",
-  "6522HJ": "2026-11-29",
-  "6522HK": "2026-11-29",
-  "6522HL": "2026-11-29",
-  "6522HN": "2026-11-29",
-  "6522HW": "2026-11-29",
-  "6522HX": "2026-11-29",
-  "6522HZ": "2026-11-29",
-  "6522JP": "2026-11-29",
-  "6522JR": "2026-11-29",
-  "6522JS": "2026-11-29",
-  "6522JT": "2026-11-29",
-  "6522JX": "2026-11-29",
-  "6522KB": "2026-11-29",
-  "6522KC": "2026-11-29",
-  "6522KD": "2026-11-29",
-  "6522KN": "2026-11-29",
-  "6522LA": "2026-11-29",
-  "6522LB": "2026-11-29",
-  "6522LC": "2026-11-29",
-  "6522LE": "2026-11-29",
-  "6522LG": "2026-11-29",
-  "6522LH": "2026-11-29",
-  "6522LJ": "2026-11-29",
-  "6522LX": "2026-11-29",
-  "6522LZ": "2026-11-29",
-  "6522MA": "2026-11-29",
-  "6522MB": "2026-11-29",
-  "6522MC": "2026-11-29",
-  "6522MD": "2026-11-29",
-  "6522ME": "2026-11-29",
-  "6522MH": "2026-11-29",
-  "6522MJ": "2026-11-29",
-  "6522MK": "2026-11-29",
-  "6522ML": "2026-11-29",
-  "6523CA": "2026-11-29",
-  "6523KP": "2026-11-29",
-  "6523KR": "2026-11-29",
-  "6523LC": "2026-11-29",
-  "6523LD": "2026-11-29",
-  "6523LJ": "2026-11-29",
-  "6523LK": "2026-11-29",
-  "6523LL": "2026-11-29",
-  "6523NP": "2026-11-29",
-  "6523NR": "2026-11-29",
-  "6523NS": "2026-11-29",
-  "6523NT": "2026-11-29",
-  "6523NV": "2026-11-29",
-  "6523PC": "2026-11-29",
-  "6523PD": "2026-11-29",
-  "6523PE": "2026-11-29",
-  "6523PG": "2026-11-29",
-  "6523PH": "2026-11-29",
-  "6523PJ": "2026-11-29",
-  "6524AA": "2026-11-29",
-  "6524AB": "2026-11-29",
-  "6524AC": "2026-11-29",
-  "6524AD": "2026-11-29",
-  "6524AE": "2026-11-29",
-  "6524AG": "2026-11-29",
-  "6524AH": "2026-11-29",
-  "6524AJ": "2026-11-29",
-  "6524AK": "2026-11-29",
-  "6524AL": "2026-11-29",
-  "6524AM": "2026-11-29",
-  "6524AN": "2026-11-29",
-  "6524AP": "2026-11-29",
-  "6524AR": "2026-11-29",
-  "6524AS": "2026-11-29",
-  "6524AT": "2026-11-29",
-  "6524AV": "2026-11-29",
-  "6524BA": "2026-11-29",
-  "6524BB": "2026-11-29",
-  "6524BC": "2026-11-29",
-  "6524BD": "2026-11-29",
-  "6524BE": "2026-11-29",
-  "6524BH": "2026-11-29",
-  "6524BJ": "2026-11-29",
-  "6524BL": "2026-11-29",
-  "6524BM": "2026-11-29",
-  "6524BN": "2026-11-29",
-  "6524BP": "2026-11-29",
-  "6524BR": "2026-11-29",
-  "6524BS": "2026-11-29",
-  "6524BT": "2026-11-29",
-  "6524BV": "2026-11-29",
-  "6524BW": "2026-11-29",
-  "6524CA": "2026-11-29",
-  "6524CB": "2026-11-29",
-  "6524CC": "2026-11-29",
-  "6524CD": "2026-11-29",
-  "6524CE": "2026-11-29",
-  "6524CG": "2026-11-29",
-  "6524CH": "2026-11-29",
-  "6524CJ": "2026-11-29",
-  "6524CK": "2026-11-29",
-  "6524CL": "2026-11-29",
-  "6524CM": "2026-11-29",
-  "6524CN": "2026-11-29",
-  "6524CP": "2026-11-29",
-  "6524CR": "2026-11-29",
-  "6524CS": "2026-11-29",
-  "6524CT": "2026-11-29",
-  "6524CV": "2026-11-29",
-  "6524DA": "2026-11-29",
-  "6524DB": "2026-11-29",
-  "6524DC": "2026-11-29",
-  "6524DD": "2026-11-29",
-  "6524DE": "2026-11-29",
-  "6524DG": "2026-11-29",
-  "6524DH": "2026-11-29",
-  "6524DJ": "2026-11-29",
-  "6524DK": "2026-11-29",
-  "6524DL": "2026-11-29",
-  "6524DM": "2026-11-29",
-  "6524DN": "2026-11-29",
-  "6524EA": "2026-11-29",
-  "6524EB": "2026-11-29",
-  "6524EC": "2026-11-29",
-  "6524ED": "2026-11-29",
-  "6524EE": "2026-11-29",
-  "6524EG": "2026-11-29",
-  "6524EH": "2026-11-29",
-  "6524EJ": "2026-11-29",
-  "6524EK": "2026-11-29",
-  "6524EL": "2026-11-29",
-  "6524EM": "2026-11-29",
-  "6524EN": "2026-11-29",
-  "6524EP": "2026-11-29",
-  "6524ER": "2026-11-29",
-  "6524ES": "2026-11-29",
-  "6524ET": "2026-11-29",
-  "6524EV": "2026-11-29",
-  "6524EW": "2026-11-29",
-  "6524GA": "2026-11-29",
-  "6524GB": "2026-11-29",
-  "6524GC": "2026-11-29",
-  "6524GD": "2026-11-29",
-  "6524GE": "2026-11-29",
-  "6524GG": "2026-11-29",
-  "6524GH": "2026-11-29",
-  "6524GJ": "2026-11-29",
-  "6524GK": "2026-11-29",
-  "6524GL": "2026-11-29",
-  "6524GM": "2026-11-29",
-  "6524GN": "2026-11-29",
-  "6524GP": "2026-11-29",
-  "6524GR": "2026-11-29",
-  "6524GS": "2026-11-29",
-  "6524GT": "2026-11-29",
-  "6524HA": "2026-11-29",
-  "6524HB": "2026-11-29",
-  "6524HC": "2026-11-29",
-  "6524HD": "2026-11-29",
-  "6524HE": "2026-11-29",
-  "6524HG": "2026-11-29",
-  "6524HH": "2026-11-29",
-  "6524HJ": "2026-11-29",
-  "6524HK": "2026-11-29",
-  "6524HL": "2026-11-29",
-  "6524HM": "2026-11-29",
-  "6524HN": "2026-11-29",
-  "6524HP": "2026-11-29",
-  "6524HR": "2026-11-29",
-  "6524HS": "2026-11-29",
-  "6524HT": "2026-11-29",
-  "6524HV": "2026-11-29",
-  "6524HW": "2026-11-29",
-  "6524HX": "2026-11-29",
-  "6524JA": "2026-11-29",
-  "6524JB": "2026-11-29",
-  "6524JC": "2026-11-29",
-  "6524JD": "2026-11-29",
-  "6524JE": "2026-11-29",
-  "6524JG": "2026-11-29",
-  "6524JH": "2026-11-29",
-  "6524JJ": "2026-11-29",
-  "6524JK": "2026-11-29",
-  "6524JL": "2026-11-29",
-  "6524JM": "2026-11-29",
-  "6524JN": "2026-11-29",
-  "6524JP": "2026-11-29",
-  "6524JR": "2026-11-29",
-  "6524JS": "2026-11-29",
-  "6524JT": "2026-11-29",
-  "6524JV": "2026-11-29",
-  "6524JW": "2026-11-29",
-  "6524KA": "2026-11-29",
-  "6524KB": "2026-11-29",
-  "6524KC": "2026-11-29",
-  "6524KD": "2026-11-29",
-  "6524KE": "2026-11-29",
-  "6524KG": "2026-11-29",
-  "6524KH": "2026-11-29",
-  "6524KJ": "2026-11-29",
-  "6524KK": "2026-11-29",
-  "6524KL": "2026-11-29",
-  "6524KM": "2026-11-29",
-  "6524KN": "2026-11-29",
-  "6524KP": "2026-11-29",
-  "6524KR": "2026-11-29",
-  "6524KS": "2026-11-29",
-  "6524KT": "2026-11-29",
-  "6524KV": "2026-11-29",
-  "6524KX": "2026-11-29",
-  "6524KZ": "2026-11-29",
-  "6524LA": "2026-11-29",
-  "6524LB": "2026-11-29",
-  "6524LC": "2026-11-29",
-  "6524LD": "2026-11-29",
-  "6524LE": "2026-11-29",
-  "6524LG": "2026-11-29",
-  "6524LH": "2026-11-29",
-  "6524LJ": "2026-11-29",
-  "6524LK": "2026-11-29",
-  "6524LL": "2026-11-29",
-  "6524LM": "2026-11-29",
-  "6524LN": "2026-11-29",
-  "6524LP": "2026-11-29",
-  "6524LR": "2026-11-29",
-  "6524LS": "2026-11-29",
-  "6524LT": "2026-11-29",
-  "6524LV": "2026-11-29",
-  "6524LW": "2026-11-29",
-  "6524LX": "2026-11-29",
-  "6524LZ": "2026-11-29",
-  "6524MA": "2026-11-29",
-  "6524MB": "2026-11-29",
-  "6524MC": "2026-11-29",
-  "6524MD": "2026-11-29",
-  "6524ME": "2026-11-29",
-  "6524MG": "2026-11-29",
-  "6524MJ": "2026-11-29",
-  "6524MK": "2026-11-29",
-  "6524ML": "2026-11-29",
-  "6524MN": "2026-11-29",
-  "6524MP": "2026-11-29",
-  "6524MR": "2026-11-29",
-  "6524MS": "2026-11-29",
-  "6524MT": "2026-11-29",
-  "6524MZ": "2026-11-29",
-  "6524NA": "2026-11-29",
-  "6524NB": "2026-11-29",
-  "6524NC": "2026-11-29",
-  "6524ND": "2026-11-29",
-  "6524NE": "2026-11-29",
-  "6524NG": "2026-11-29",
-  "6524NH": "2026-11-29",
-  "6524NJ": "2026-11-29",
-  "6524NK": "2026-11-29",
-  "6524NL": "2026-11-29",
-  "6524NM": "2026-11-29",
-  "6524NN": "2026-11-29",
-  "6524NP": "2026-11-29",
-  "6524NR": "2026-11-29",
-  "6524NS": "2026-11-29",
-  "6524NT": "2026-11-29",
-  "6524NV": "2026-11-29",
-  "6524NW": "2026-11-29",
-  "6524NX": "2026-11-29",
-  "6524NZ": "2026-11-29",
-  "6524PA": "2026-11-29",
-  "6524PB": "2026-11-29",
-  "6524PC": "2026-11-29",
-  "6524PD": "2026-11-29",
-  "6524PE": "2026-11-29",
-  "6524PG": "2026-11-29",
-  "6524PJ": "2026-11-29",
-  "6524PK": "2026-11-29",
-  "6524PL": "2026-11-29",
-  "6524PM": "2026-11-29",
-  "6524PN": "2026-11-29",
-  "6524PP": "2026-11-29",
-  "6524PR": "2026-11-29",
-  "6524PT": "2026-11-29",
-  "6524PV": "2026-11-29",
-  "6524PW": "2026-11-29",
-  "6524PX": "2026-11-29",
-  "6524PZ": "2026-11-29",
-  "6524RA": "2026-11-29",
-  "6524RB": "2026-11-29",
-  "6524RC": "2026-11-29",
-  "6524RD": "2026-11-29",
-  "6524RE": "2026-11-29",
-  "6524RG": "2026-11-29",
-  "6524RH": "2026-11-29",
-  "6524RJ": "2026-11-29",
-  "6524RK": "2026-11-29",
-  "6524RL": "2026-11-29",
-  "6524RM": "2026-11-29",
-  "6524RN": "2026-11-29",
-  "6524RP": "2026-11-29",
-  "6524RR": "2026-11-29",
-  "6524RV": "2026-11-29",
-  "6524RW": "2026-11-29",
-  "6524RX": "2026-11-29",
-  "6524RZ": "2026-11-29",
-  "6524SB": "2026-11-29",
-  "6524SC": "2026-11-29",
-  "6524SE": "2026-11-29",
-  "6524SG": "2026-11-29",
-  "6524SH": "2026-11-29",
-  "6524SJ": "2026-11-29",
-  "6524SK": "2026-11-29",
-  "6524SL": "2026-11-29",
-  "6524SM": "2026-11-29",
-  "6524SN": "2026-11-29",
-  "6524SP": "2026-11-29",
-  "6524SR": "2026-11-29",
-  "6524ST": "2026-11-29",
-  "6524SV": "2026-11-29",
-  "6524SW": "2026-11-29",
-  "6524SX": "2026-11-29",
-  "6524SZ": "2026-11-29",
-  "6524TA": "2026-11-29",
-  "6524TB": "2026-11-29",
-  "6524TC": "2026-11-29",
-  "6524TD": "2026-11-29",
-  "6524TE": "2026-11-29",
-  "6524TG": "2026-11-29",
-  "6524TH": "2026-11-29",
-  "6524TJ": "2026-11-29",
-  "6524TK": "2026-11-29",
-  "6524TL": "2026-11-29",
-  "6524TM": "2026-11-29",
-  "6524TN": "2026-11-29",
-  "6524TP": "2026-11-29",
-  "6524TR": "2026-11-29",
-  "6524TV": "2026-11-29",
-  "6524TW": "2026-11-29",
-  "6524TX": "2026-11-29",
-  "6524TZ": "2026-11-29",
-  "6524VA": "2026-11-29",
-  "6524VB": "2026-11-29",
-  "6524VC": "2026-11-29",
-  "6524VD": "2026-11-29",
-  "6524VE": "2026-11-29",
-  "6524VG": "2026-11-29",
-  "6524VL": "2026-11-29",
-  "6524VM": "2026-11-29",
-  "6524VN": "2026-11-29",
-  "6524VP": "2026-11-29",
-  "6524VR": "2026-11-29",
-  "6524VS": "2026-11-29",
-  "6524VT": "2026-11-29",
-  "6524VV": "2026-11-29",
-  "6524VW": "2026-11-29",
-  "6524VX": "2026-11-29",
-  "6524VZ": "2026-11-29",
-  "6524WB": "2026-11-29",
-  "6524WC": "2026-11-29",
-  "6524WP": "2026-11-29",
-  "6524WR": "2026-11-29",
-  "6524WS": "2026-11-29",
-  "6524WT": "2026-11-29",
-  "6524WV": "2026-11-29",
-  "6524WX": "2026-11-29",
-  "6525AG": "2026-11-29",
-  "6525HB": "2026-11-29",
-  "6525HC": "2026-11-29",
-  "6525HD": "2026-11-29",
-  "6525HE": "2026-11-29",
-  "6525HG": "2026-11-29",
-  "6525ZH": "2026-11-29",
-  "6525ZJ": "2026-11-29",
-  "6525ZK": "2026-11-29",
-  "6525ZL": "2026-11-29",
-  "6525ZM": "2026-11-29",
-  "6525ZN": "2026-11-29",
-  "6531SB": "2026-11-29",
-  "6531SC": "2026-11-29",
-  "6531SE": "2026-11-29",
-  "6531SG": "2026-11-29",
-  "6531SH": "2026-11-29",
-  "6531SJ": "2026-11-29",
-  "6531SK": "2026-11-29",
-  "6531TA": "2026-11-29",
-  "6531TB": "2026-11-29",
-  "6531TC": "2026-11-29",
-  "6531TD": "2026-11-29",
-  "6531TE": "2026-11-29",
-  "6531TG": "2026-11-29",
-  "6531TK": "2026-11-29",
-  "6531TL": "2026-11-29",
-  "6531TM": "2026-11-29",
-  "6531TN": "2026-11-29",
-  "6531TP": "2026-11-29",
-  "6531TR": "2026-11-29",
-  "6531TS": "2026-11-29",
-  "6531TT": "2026-11-29",
-  "6531TV": "2026-11-29",
-  "6531TW": "2026-11-29",
-  "6531TX": "2026-11-29",
-  "6531VA": "2026-11-29",
-  "6531VB": "2026-11-29",
-  "6532AK": "2026-11-29",
-  "6532BC": "2026-11-29",
-  "6532BD": "2026-11-29",
-  "6532BE": "2026-11-29",
-  "6532BG": "2026-11-29",
-  "6532CA": "2026-11-29",
-  "6532CB": "2026-11-29",
-  "6532CC": "2026-11-29",
-  "6532CD": "2026-11-29",
-  "6532CE": "2026-11-29",
-  "6532CG": "2026-11-29",
-  "6532CH": "2026-11-29",
-  "6532CJ": "2026-11-29",
-  "6532CK": "2026-11-29",
-  "6532DA": "2026-11-29",
-  "6532DB": "2026-11-29",
-  "6532DC": "2026-11-29",
-  "6532DD": "2026-11-29",
-  "6532DE": "2026-11-29",
-  "6532DG": "2026-11-29",
-  "6532DH": "2026-11-29",
-  "6532DJ": "2026-11-29",
-  "6532DK": "2026-11-29",
-  "6532DL": "2026-11-29",
-  "6532DM": "2026-11-29",
-  "6532DN": "2026-11-29",
-  "6532DP": "2026-11-29",
-  "6532DR": "2026-11-29",
-  "6532DS": "2026-11-29",
-  "6532DT": "2026-11-29",
-  "6533AA": "2026-11-29",
-  "6533AB": "2026-11-29",
-  "6533AC": "2026-11-29",
-  "6533AD": "2026-11-29",
-  "6533AE": "2026-11-29",
-  "6533AG": "2026-11-29",
-  "6533AH": "2026-11-29",
-  "6533AJ": "2026-11-29",
-  "6533AK": "2026-11-29",
-  "6533AL": "2026-11-29",
-  "6533AM": "2026-11-29",
-  "6533AN": "2026-11-29",
-  "6533AP": "2026-11-29",
-  "6533AR": "2026-11-29",
-  "6533AS": "2026-11-29",
-  "6533AT": "2026-11-29",
-  "6533AV": "2026-11-29",
-  "6533AW": "2026-11-29",
-  "6533AX": "2026-11-29",
-  "6533BA": "2026-11-29",
-  "6533BB": "2026-11-29",
-  "6533BC": "2026-11-29",
-  "6533BD": "2026-11-29",
-  "6533BE": "2026-11-29",
-  "6533BG": "2026-11-29",
-  "6533BH": "2026-11-29",
-  "6533BJ": "2026-11-29",
-  "6533BK": "2026-11-29",
-  "6533BL": "2026-11-29",
-  "6533BM": "2026-11-29",
-  "6533BN": "2026-11-29",
-  "6533BP": "2026-11-29",
-  "6533BR": "2026-11-29",
-  "6533BS": "2026-11-29",
-  "6533BT": "2026-11-29",
-  "6533BV": "2026-11-29",
-  "6533BW": "2026-11-29",
-  "6533BX": "2026-11-29",
-  "6533CA": "2026-11-29",
-  "6533CB": "2026-11-29",
-  "6533CC": "2026-11-29",
-  "6533CD": "2026-11-29",
-  "6533CG": "2026-11-29",
-  "6533CH": "2026-11-29",
-  "6533CJ": "2026-11-29",
-  "6533CK": "2026-11-29",
-  "6533CL": "2026-11-29",
-  "6533CM": "2026-11-29",
-  "6533GM": "2026-11-29",
-  "6533GN": "2026-11-29",
-  "6533GP": "2026-11-29",
-  "6533ZA": "2026-11-29",
-  "6533ZB": "2026-11-29",
-  "6533ZM": "2026-11-29",
-  "6533ZN": "2026-11-29",
-  "6533ZP": "2026-11-29",
-  "6541AA": "2026-11-29",
-  "6541AB": "2026-11-29",
-  "6541AC": "2026-11-29",
-  "6541AD": "2026-11-29",
-  "6541AJ": "2026-11-29",
-  "6541AK": "2026-11-29",
-  "6541AL": "2026-11-29",
-  "6541AM": "2026-11-29",
-  "6541AN": "2026-11-29",
-  "6541AP": "2026-11-29",
-  "6541AR": "2026-11-29",
-  "6541AS": "2026-11-29",
-  "6541AT": "2026-11-29",
-  "6541BA": "2026-11-29",
-  "6541BB": "2026-11-29",
-  "6541BC": "2026-11-29",
-  "6541BD": "2026-11-29",
-  "6541BG": "2026-11-29",
-  "6541BH": "2026-11-29",
-  "6541BJ": "2026-11-29",
-  "6541BK": "2026-11-29",
-  "6541EA": "2026-11-29",
-  "6541EB": "2026-11-29",
-  "6541EC": "2026-11-29",
-  "6541ED": "2026-11-29",
-  "6541EE": "2026-11-29",
-  "6541EJ": "2026-11-29",
-  "6541EV": "2026-11-29",
-  "6541EW": "2026-11-29",
-  "6541EX": "2026-11-29",
-  "6541EZ": "2026-11-29",
-  "6541GE": "2026-11-29",
-  "6541GG": "2026-11-29",
-  "6541GH": "2026-11-29",
-  "6541GJ": "2026-11-29",
-  "6541GP": "2026-11-29",
-  "6541GR": "2026-11-29",
-  "6541GS": "2026-11-29",
-  "6541GT": "2026-11-29",
-  "6541GW": "2026-11-29",
-  "6541GX": "2026-11-29",
-  "6541GZ": "2026-11-29",
-  "6541LA": "2026-11-29",
-  "6541LB": "2026-11-29",
-  "6541LC": "2026-11-29",
-  "6541LD": "2026-11-29",
-  "6541LJ": "2026-11-29",
-  "6541LK": "2026-11-29",
-  "6541LL": "2026-11-29",
-  "6541LM": "2026-11-29",
-  "6541LN": "2026-11-29",
-  "6541LP": "2026-11-29",
-  "6541MA": "2026-11-29",
-  "6541MB": "2026-11-29",
-  "6541MD": "2026-11-29",
-  "6541ME": "2026-11-29",
-  "6541MH": "2026-11-29",
-  "6541NN": "2026-11-29",
-  "6541NP": "2026-11-29",
-  "6541NR": "2026-11-29",
-  "6541NS": "2026-11-29",
-  "6541NT": "2026-11-29",
-  "6541NV": "2026-11-29",
-  "6541NW": "2026-11-29",
-  "6541NX": "2026-11-29",
-  "6541NZ": "2026-11-29",
-  "6541PA": "2026-11-29",
-  "6541PC": "2026-11-29",
-  "6541PD": "2026-11-29",
-  "6541PE": "2026-11-29",
-  "6541PG": "2026-11-29",
-  "6541PH": "2026-11-29",
-  "6541PJ": "2026-11-29",
-  "6541PK": "2026-11-29",
-  "6541PL": "2026-11-29",
-  "6541PM": "2026-11-29",
-  "6541PN": "2026-11-29",
-  "6541PP": "2026-11-29",
-  "6541PR": "2026-11-29",
-  "6541PS": "2026-11-29",
-  "6541PT": "2026-11-29",
-  "6541PV": "2026-11-29",
-  "6541PW": "2026-11-29",
-  "6541PX": "2026-11-29",
-  "6541PZ": "2026-11-29",
-  "6541RA": "2026-11-29",
-  "6541RB": "2026-11-29",
-  "6541RC": "2026-11-29",
-  "6541RD": "2026-11-29",
-  "6541RE": "2026-11-29",
-  "6541RG": "2026-11-29",
-  "6541RH": "2026-11-29",
-  "6541RJ": "2026-11-29",
-  "6541RK": "2026-11-29",
-  "6541RL": "2026-11-29",
-  "6541RM": "2026-11-29",
-  "6541RN": "2026-11-29",
-  "6541RP": "2026-11-29",
-  "6541RR": "2026-11-29",
-  "6541RS": "2026-11-29",
-  "6541RT": "2026-11-29",
-  "6541RV": "2026-11-29",
-  "6541RW": "2026-11-29",
-  "6541RX": "2026-11-29",
-  "6541RZ": "2026-11-29",
-  "6541SB": "2026-11-29",
-  "6541SC": "2026-11-29",
-  "6541SE": "2026-11-29",
-  "6541SG": "2026-11-29",
-  "6541SH": "2026-11-29",
-  "6541SJ": "2026-11-29",
-  "6541SL": "2026-11-29",
-  "6541SM": "2026-11-29",
-  "6541SN": "2026-11-29",
-  "6541SP": "2026-11-29",
-  "6541SR": "2026-11-29",
-  "6541ST": "2026-11-29",
-  "6541SV": "2026-11-29",
-  "6541SW": "2026-11-29",
-  "6541SX": "2026-11-29",
-  "6541SZ": "2026-11-29",
-  "6541TA": "2026-11-29",
-  "6541TB": "2026-11-29",
-  "6541TC": "2026-11-29",
-  "6541TD": "2026-11-29",
-  "6541TE": "2026-11-29",
-  "6541TG": "2026-11-29",
-  "6541TH": "2026-11-29",
-  "6541TJ": "2026-11-29",
-  "6541TK": "2026-11-29",
-  "6541TL": "2026-11-29",
-  "6541TM": "2026-11-29",
-  "6541TN": "2026-11-29",
-  "6541TP": "2026-11-29",
-  "6541TR": "2026-11-29",
-  "6541TS": "2026-11-29",
-  "6541TT": "2026-11-29",
-  "6541TV": "2026-11-29",
-  "6541TW": "2026-11-29",
-  "6541TX": "2026-11-29",
-  "6541TZ": "2026-11-29",
-  "6541VA": "2026-11-29",
-  "6541VB": "2026-11-29",
-  "6541VC": "2026-11-29",
-  "6541VD": "2026-11-29",
-  "6541VE": "2026-11-29",
-  "6541VG": "2026-11-29",
-  "6541VH": "2026-11-29",
-  "6541VJ": "2026-11-29",
-  "6541VK": "2026-11-29",
-  "6541VL": "2026-11-29",
-  "6541VM": "2026-11-29",
-  "6541VN": "2026-11-29",
-  "6541VR": "2026-11-29",
-  "6541VS": "2026-11-29",
-  "6541VT": "2026-11-29",
-  "6541VV": "2026-11-29",
-  "6541VW": "2026-11-29",
-  "6541VX": "2026-11-29",
-  "6541VZ": "2026-11-29",
-  "6541WG": "2026-11-29",
-  "6541WH": "2026-11-29",
-  "6541WK": "2026-11-29",
-  "6541WL": "2026-11-29",
-  "6541WN": "2026-11-29",
-  "6541WP": "2026-11-29",
-  "6541WR": "2026-11-29",
-  "6541WS": "2026-11-29",
-  "6541WT": "2026-11-29",
-  "6541WV": "2026-11-29",
-  "6541WW": "2026-11-29",
-  "6541WX": "2026-11-29",
-  "6541WZ": "2026-11-29",
-  "6541XA": "2026-11-29",
-  "6541XB": "2026-11-29",
-  "6541XD": "2026-11-29",
-  "6541XE": "2026-11-29",
-  "6541XG": "2026-11-29",
-  "6541XH": "2026-11-29",
-  "6541XJ": "2026-11-29",
-  "6541XK": "2026-11-29",
-  "6541XL": "2026-11-29",
-  "6541XM": "2026-11-29",
-  "6541XN": "2026-11-29",
-  "6541XP": "2026-11-29",
-  "6541XR": "2026-11-29",
-  "6541XS": "2026-11-29",
-  "6541XT": "2026-11-29",
-  "6541XV": "2026-11-29",
-  "6541XW": "2026-11-29",
-  "6541XZ": "2026-11-29",
-  "6541ZA": "2026-11-29",
-  "6541ZB": "2026-11-29",
-  "6541ZD": "2026-11-29",
-  "6541ZE": "2026-11-29",
-  "6541ZG": "2026-11-29",
-  "6541ZH": "2026-11-29",
-  "6541ZJ": "2026-11-29",
-  "6541ZK": "2026-11-29",
-  "6541ZL": "2026-11-29",
-  "6541ZM": "2026-11-29",
-  "6541ZN": "2026-11-29",
-  "6541ZP": "2026-11-29",
-  "6541ZS": "2026-11-29",
-  "6541ZT": "2026-11-29",
-  "6541ZV": "2026-11-29",
-  "6541ZW": "2026-11-29",
-  "6541ZX": "2026-11-29",
-  "6541ZZ": "2026-11-29"
+  "6511AA": "2026-11-30",
+  "6511AB": "2026-11-30",
+  "6511AC": "2026-11-30",
+  "6511AD": "2026-11-30",
+  "6511AE": "2026-11-30",
+  "6511AG": "2026-11-30",
+  "6511AH": "2026-11-30",
+  "6511AJ": "2026-11-30",
+  "6511AK": "2026-11-30",
+  "6511AL": "2026-11-30",
+  "6511AM": "2026-11-30",
+  "6511AN": "2026-11-30",
+  "6511AP": "2026-11-30",
+  "6511AR": "2026-11-30",
+  "6511AS": "2026-11-30",
+  "6511AT": "2026-11-30",
+  "6511AV": "2026-11-30",
+  "6511AW": "2026-11-30",
+  "6511BA": "2026-11-30",
+  "6511BB": "2026-11-30",
+  "6511BC": "2026-11-30",
+  "6511BD": "2026-11-30",
+  "6511BE": "2026-11-30",
+  "6511BG": "2026-11-30",
+  "6511BH": "2026-11-30",
+  "6511BJ": "2026-11-30",
+  "6511BK": "2026-11-30",
+  "6511BL": "2026-11-30",
+  "6511BM": "2026-11-30",
+  "6511BN": "2026-11-30",
+  "6511BP": "2026-11-30",
+  "6511BR": "2026-11-30",
+  "6511BS": "2026-11-30",
+  "6511BT": "2026-11-30",
+  "6511BV": "2026-11-30",
+  "6511BW": "2026-11-30",
+  "6511CA": "2026-11-30",
+  "6511CB": "2026-11-30",
+  "6511CC": "2026-11-30",
+  "6511CD": "2026-11-30",
+  "6511CE": "2026-11-30",
+  "6511CG": "2026-11-30",
+  "6511CH": "2026-11-30",
+  "6511CJ": "2026-11-30",
+  "6511CK": "2026-11-30",
+  "6511CL": "2026-11-30",
+  "6511CM": "2026-11-30",
+  "6511CN": "2026-11-30",
+  "6511CP": "2026-11-30",
+  "6511CR": "2026-11-30",
+  "6511CS": "2026-11-30",
+  "6511CT": "2026-11-30",
+  "6511CV": "2026-11-30",
+  "6511CW": "2026-11-30",
+  "6511CX": "2026-11-30",
+  "6511CZ": "2026-11-30",
+  "6511DA": "2026-11-30",
+  "6511DB": "2026-11-30",
+  "6511DD": "2026-11-30",
+  "6511DE": "2026-11-30",
+  "6511DG": "2026-11-30",
+  "6511DH": "2026-11-30",
+  "6511DJ": "2026-11-30",
+  "6511DK": "2026-11-30",
+  "6511DM": "2026-11-30",
+  "6511DN": "2026-11-30",
+  "6511DP": "2026-11-30",
+  "6511DS": "2026-11-30",
+  "6511DT": "2026-11-30",
+  "6511DV": "2026-11-30",
+  "6511DW": "2026-11-30",
+  "6511DX": "2026-11-30",
+  "6511DZ": "2026-11-30",
+  "6511EA": "2026-11-30",
+  "6511EB": "2026-11-30",
+  "6511EC": "2026-11-30",
+  "6511ED": "2026-11-30",
+  "6511EE": "2026-11-30",
+  "6511EG": "2026-11-30",
+  "6511EH": "2026-11-30",
+  "6511EJ": "2026-11-30",
+  "6511EK": "2026-11-30",
+  "6511EL": "2026-11-30",
+  "6511EM": "2026-11-30",
+  "6511EN": "2026-11-30",
+  "6511EP": "2026-11-30",
+  "6511ER": "2026-11-30",
+  "6511ES": "2026-11-30",
+  "6511ET": "2026-11-30",
+  "6511EV": "2026-11-30",
+  "6511GA": "2026-11-30",
+  "6511GB": "2026-11-30",
+  "6511GC": "2026-11-30",
+  "6511GD": "2026-11-30",
+  "6511GE": "2026-11-30",
+  "6511GG": "2026-11-30",
+  "6511GH": "2026-11-30",
+  "6511GJ": "2026-11-30",
+  "6511GK": "2026-11-30",
+  "6511GL": "2026-11-30",
+  "6511GM": "2026-11-30",
+  "6511GN": "2026-11-30",
+  "6511GP": "2026-11-30",
+  "6511GR": "2026-11-30",
+  "6511GS": "2026-11-30",
+  "6511GT": "2026-11-30",
+  "6511GV": "2026-11-30",
+  "6511GW": "2026-11-30",
+  "6511GX": "2026-11-30",
+  "6511HA": "2026-11-30",
+  "6511HB": "2026-11-30",
+  "6511HC": "2026-11-30",
+  "6511HD": "2026-11-30",
+  "6511HE": "2026-11-30",
+  "6511HG": "2026-11-30",
+  "6511HH": "2026-11-30",
+  "6511HJ": "2026-11-30",
+  "6511HK": "2026-11-30",
+  "6511HL": "2026-11-30",
+  "6511HM": "2026-11-30",
+  "6511HN": "2026-11-30",
+  "6511HP": "2026-11-30",
+  "6511HR": "2026-11-30",
+  "6511HS": "2026-11-30",
+  "6511HV": "2026-11-30",
+  "6511HW": "2026-11-30",
+  "6511HX": "2026-11-30",
+  "6511HZ": "2026-11-30",
+  "6511JA": "2026-11-30",
+  "6511JB": "2026-11-30",
+  "6511JC": "2026-11-30",
+  "6511JD": "2026-11-30",
+  "6511JE": "2026-11-30",
+  "6511JG": "2026-11-30",
+  "6511JH": "2026-11-30",
+  "6511JJ": "2026-11-30",
+  "6511JK": "2026-11-30",
+  "6511JL": "2026-11-30",
+  "6511JM": "2026-11-30",
+  "6511JN": "2026-11-30",
+  "6511JP": "2026-11-30",
+  "6511JR": "2026-11-30",
+  "6511JT": "2026-11-30",
+  "6511JV": "2026-11-30",
+  "6511JW": "2026-11-30",
+  "6511JX": "2026-11-30",
+  "6511JZ": "2026-11-30",
+  "6511KA": "2026-11-30",
+  "6511KB": "2026-11-30",
+  "6511KC": "2026-11-30",
+  "6511KD": "2026-11-30",
+  "6511KE": "2026-11-30",
+  "6511KG": "2026-11-30",
+  "6511KH": "2026-11-30",
+  "6511KJ": "2026-11-30",
+  "6511KK": "2026-11-30",
+  "6511KL": "2026-11-30",
+  "6511KM": "2026-11-30",
+  "6511KN": "2026-11-30",
+  "6511KP": "2026-11-30",
+  "6511KR": "2026-11-30",
+  "6511KS": "2026-11-30",
+  "6511KT": "2026-11-30",
+  "6511KV": "2026-11-30",
+  "6511KW": "2026-11-30",
+  "6511LA": "2026-11-30",
+  "6511LB": "2026-11-30",
+  "6511LC": "2026-11-30",
+  "6511LD": "2026-11-30",
+  "6511LE": "2026-11-30",
+  "6511LG": "2026-11-30",
+  "6511LH": "2026-11-30",
+  "6511LJ": "2026-11-30",
+  "6511LK": "2026-11-30",
+  "6511LL": "2026-11-30",
+  "6511LM": "2026-11-30",
+  "6511LN": "2026-11-30",
+  "6511LP": "2026-11-30",
+  "6511LR": "2026-11-30",
+  "6511LS": "2026-11-30",
+  "6511LT": "2026-11-30",
+  "6511LV": "2026-11-30",
+  "6511LW": "2026-11-30",
+  "6511LX": "2026-11-30",
+  "6511LZ": "2026-11-30",
+  "6511MA": "2026-11-30",
+  "6511MB": "2026-11-30",
+  "6511MC": "2026-11-30",
+  "6511MD": "2026-11-30",
+  "6511ME": "2026-11-30",
+  "6511MG": "2026-11-30",
+  "6511MH": "2026-11-30",
+  "6511MJ": "2026-11-30",
+  "6511MK": "2026-11-30",
+  "6511ML": "2026-11-30",
+  "6511MN": "2026-11-30",
+  "6511MP": "2026-11-30",
+  "6511MR": "2026-11-30",
+  "6511MS": "2026-11-30",
+  "6511MT": "2026-11-30",
+  "6511MV": "2026-11-30",
+  "6511MX": "2026-11-30",
+  "6511MZ": "2026-11-30",
+  "6511NA": "2026-11-30",
+  "6511NB": "2026-11-30",
+  "6511NC": "2026-11-30",
+  "6511ND": "2026-11-30",
+  "6511NE": "2026-11-30",
+  "6511NG": "2026-11-30",
+  "6511NH": "2026-11-30",
+  "6511NJ": "2026-11-30",
+  "6511NK": "2026-11-30",
+  "6511NL": "2026-11-30",
+  "6511NM": "2026-11-30",
+  "6511NN": "2026-11-30",
+  "6511NP": "2026-11-30",
+  "6511NR": "2026-11-30",
+  "6511NS": "2026-11-30",
+  "6511NT": "2026-11-30",
+  "6511NV": "2026-11-30",
+  "6511NW": "2026-11-30",
+  "6511NX": "2026-11-30",
+  "6511NZ": "2026-11-30",
+  "6511PA": "2026-11-30",
+  "6511PB": "2026-11-30",
+  "6511PC": "2026-11-30",
+  "6511PD": "2026-11-30",
+  "6511PE": "2026-11-30",
+  "6511PG": "2026-11-30",
+  "6511PH": "2026-11-30",
+  "6511PJ": "2026-11-30",
+  "6511PK": "2026-11-30",
+  "6511PL": "2026-11-30",
+  "6511PM": "2026-11-30",
+  "6511PN": "2026-11-30",
+  "6511PP": "2026-11-30",
+  "6511PS": "2026-11-30",
+  "6511PT": "2026-11-30",
+  "6511PV": "2026-11-30",
+  "6511PW": "2026-11-30",
+  "6511PX": "2026-11-30",
+  "6511PZ": "2026-11-30",
+  "6511RA": "2026-11-30",
+  "6511RB": "2026-11-30",
+  "6511RC": "2026-11-30",
+  "6511RD": "2026-11-30",
+  "6511RE": "2026-11-30",
+  "6511RG": "2026-11-30",
+  "6511RH": "2026-11-30",
+  "6511RJ": "2026-11-30",
+  "6511RK": "2026-11-30",
+  "6511RL": "2026-11-30",
+  "6511RM": "2026-11-30",
+  "6511RN": "2026-11-30",
+  "6511RP": "2026-11-30",
+  "6511RR": "2026-11-30",
+  "6511RS": "2026-11-30",
+  "6511RT": "2026-11-30",
+  "6511RV": "2026-11-30",
+  "6511RW": "2026-11-30",
+  "6511RX": "2026-11-30",
+  "6511RZ": "2026-11-30",
+  "6511SB": "2026-11-30",
+  "6511SC": "2026-11-30",
+  "6511SE": "2026-11-30",
+  "6511SG": "2026-11-30",
+  "6511SH": "2026-11-30",
+  "6511SJ": "2026-11-30",
+  "6511SK": "2026-11-30",
+  "6511SL": "2026-11-30",
+  "6511SM": "2026-11-30",
+  "6511SN": "2026-11-30",
+  "6511SP": "2026-11-30",
+  "6511SR": "2026-11-30",
+  "6511ST": "2026-11-30",
+  "6511SV": "2026-11-30",
+  "6511SW": "2026-11-30",
+  "6511SX": "2026-11-30",
+  "6511SZ": "2026-11-30",
+  "6511TA": "2026-11-30",
+  "6511TB": "2026-11-30",
+  "6511TC": "2026-11-30",
+  "6511TD": "2026-11-30",
+  "6511TE": "2026-11-30",
+  "6511TG": "2026-11-30",
+  "6511TH": "2026-11-30",
+  "6511TJ": "2026-11-30",
+  "6511TK": "2026-11-30",
+  "6511TL": "2026-11-30",
+  "6511TM": "2026-11-30",
+  "6511TN": "2026-11-30",
+  "6511TP": "2026-11-30",
+  "6511TR": "2026-11-30",
+  "6511TS": "2026-11-30",
+  "6511TT": "2026-11-30",
+  "6511TV": "2026-11-30",
+  "6511TW": "2026-11-30",
+  "6511TX": "2026-11-30",
+  "6511TZ": "2026-11-30",
+  "6511VA": "2026-11-30",
+  "6511VB": "2026-11-30",
+  "6511VC": "2026-11-30",
+  "6511VD": "2026-11-30",
+  "6511VE": "2026-11-30",
+  "6511VG": "2026-11-30",
+  "6511VH": "2026-11-30",
+  "6511VJ": "2026-11-30",
+  "6511VK": "2026-11-30",
+  "6511VL": "2026-11-30",
+  "6511VM": "2026-11-30",
+  "6511VN": "2026-11-30",
+  "6511VP": "2026-11-30",
+  "6511VR": "2026-11-30",
+  "6511VS": "2026-11-30",
+  "6511VT": "2026-11-30",
+  "6511VW": "2026-11-30",
+  "6511VX": "2026-11-30",
+  "6511VZ": "2026-11-30",
+  "6511WB": "2026-11-30",
+  "6511WC": "2026-11-30",
+  "6511WD": "2026-11-30",
+  "6511WE": "2026-11-30",
+  "6511WG": "2026-11-30",
+  "6511WH": "2026-11-30",
+  "6511WJ": "2026-11-30",
+  "6511WK": "2026-11-30",
+  "6511WL": "2026-11-30",
+  "6511WN": "2026-11-30",
+  "6511WP": "2026-11-30",
+  "6511WR": "2026-11-30",
+  "6511WS": "2026-11-30",
+  "6511WT": "2026-11-30",
+  "6511WV": "2026-11-30",
+  "6511WX": "2026-11-30",
+  "6511WZ": "2026-11-30",
+  "6511XA": "2026-11-30",
+  "6511XB": "2026-11-30",
+  "6511XC": "2026-11-30",
+  "6511XD": "2026-11-30",
+  "6511XE": "2026-11-30",
+  "6511XG": "2026-11-30",
+  "6511XH": "2026-11-30",
+  "6511XJ": "2026-11-30",
+  "6511XK": "2026-11-30",
+  "6511XL": "2026-11-30",
+  "6511XM": "2026-11-30",
+  "6511XN": "2026-11-30",
+  "6511XP": "2026-11-30",
+  "6511XR": "2026-11-30",
+  "6511XV": "2026-11-30",
+  "6511XW": "2026-11-30",
+  "6511ZA": "2026-11-30",
+  "6511ZB": "2026-11-30",
+  "6511ZC": "2026-11-30",
+  "6511ZD": "2026-11-30",
+  "6511ZE": "2026-11-30",
+  "6511ZG": "2026-11-30",
+  "6511ZH": "2026-11-30",
+  "6511ZJ": "2026-11-30",
+  "6511ZK": "2026-11-30",
+  "6512AA": "2026-11-30",
+  "6512AB": "2026-11-30",
+  "6512AC": "2026-11-30",
+  "6512AD": "2026-11-30",
+  "6512AE": "2026-11-30",
+  "6512AG": "2026-11-30",
+  "6512AH": "2026-11-30",
+  "6512AJ": "2026-11-30",
+  "6512AK": "2026-11-30",
+  "6512AL": "2026-11-30",
+  "6512AM": "2026-11-30",
+  "6512AN": "2026-11-30",
+  "6512AP": "2026-11-30",
+  "6512AR": "2026-11-30",
+  "6512AS": "2026-11-30",
+  "6512AT": "2026-11-30",
+  "6512AV": "2026-11-30",
+  "6512AW": "2026-11-30",
+  "6512AX": "2026-11-30",
+  "6512AZ": "2026-11-30",
+  "6512BA": "2026-11-30",
+  "6512BB": "2026-11-30",
+  "6512BC": "2026-11-30",
+  "6512BD": "2026-11-30",
+  "6512BE": "2026-11-30",
+  "6512BG": "2026-11-30",
+  "6512BH": "2026-11-30",
+  "6512BJ": "2026-11-30",
+  "6512BK": "2026-11-30",
+  "6512BL": "2026-11-30",
+  "6512BM": "2026-11-30",
+  "6512BN": "2026-11-30",
+  "6512BP": "2026-11-30",
+  "6512BR": "2026-11-30",
+  "6512BS": "2026-11-30",
+  "6512BT": "2026-11-30",
+  "6512BZ": "2026-11-30",
+  "6512CA": "2026-11-30",
+  "6512CB": "2026-11-30",
+  "6512CC": "2026-11-30",
+  "6512CD": "2026-11-30",
+  "6512CE": "2026-11-30",
+  "6512CG": "2026-11-30",
+  "6512CH": "2026-11-30",
+  "6512CJ": "2026-11-30",
+  "6512CK": "2026-11-30",
+  "6512CL": "2026-11-30",
+  "6512CM": "2026-11-30",
+  "6512CN": "2026-11-30",
+  "6512CP": "2026-11-30",
+  "6512CR": "2026-11-30",
+  "6512CS": "2026-11-30",
+  "6512CT": "2026-11-30",
+  "6512CV": "2026-11-30",
+  "6512CW": "2026-11-30",
+  "6512CX": "2026-11-30",
+  "6512DA": "2026-11-30",
+  "6512DB": "2026-11-30",
+  "6512DC": "2026-11-30",
+  "6512DD": "2026-11-30",
+  "6512DE": "2026-11-30",
+  "6512DG": "2026-11-30",
+  "6512DH": "2026-11-30",
+  "6512DJ": "2026-11-30",
+  "6512DK": "2026-11-30",
+  "6512DL": "2026-11-30",
+  "6512DM": "2026-11-30",
+  "6512DN": "2026-11-30",
+  "6512DP": "2026-11-30",
+  "6512DR": "2026-11-30",
+  "6512DS": "2026-11-30",
+  "6512DT": "2026-11-30",
+  "6512DV": "2026-11-30",
+  "6512EA": "2026-11-30",
+  "6512EB": "2026-11-30",
+  "6512EC": "2026-11-30",
+  "6512ED": "2026-11-30",
+  "6512EE": "2026-11-30",
+  "6512EG": "2026-11-30",
+  "6512EH": "2026-11-30",
+  "6512EJ": "2026-11-30",
+  "6512EK": "2026-11-30",
+  "6512EL": "2026-11-30",
+  "6512EM": "2026-11-30",
+  "6512EN": "2026-11-30",
+  "6512EP": "2026-11-30",
+  "6512ER": "2026-11-30",
+  "6512ES": "2026-11-30",
+  "6512ET": "2026-11-30",
+  "6512EV": "2026-11-30",
+  "6512EW": "2026-11-30",
+  "6512EX": "2026-11-30",
+  "6512EZ": "2026-11-30",
+  "6512GA": "2026-11-30",
+  "6512GB": "2026-11-30",
+  "6512GC": "2026-11-30",
+  "6512GD": "2026-11-30",
+  "6512GE": "2026-11-30",
+  "6512GG": "2026-11-30",
+  "6512GH": "2026-11-30",
+  "6512GJ": "2026-11-30",
+  "6512GL": "2026-11-30",
+  "6512GM": "2026-11-30",
+  "6512GN": "2026-11-30",
+  "6512GP": "2026-11-30",
+  "6512GR": "2026-11-30",
+  "6512GS": "2026-11-30",
+  "6512GT": "2026-11-30",
+  "6512GV": "2026-11-30",
+  "6512GW": "2026-11-30",
+  "6512GX": "2026-11-30",
+  "6512GZ": "2026-11-30",
+  "6512HA": "2026-11-30",
+  "6512HB": "2026-11-30",
+  "6512HC": "2026-11-30",
+  "6512HD": "2026-11-30",
+  "6512HE": "2026-11-30",
+  "6512HG": "2026-11-30",
+  "6512HH": "2026-11-30",
+  "6512HJ": "2026-11-30",
+  "6512HK": "2026-11-30",
+  "6512HL": "2026-11-30",
+  "6512HM": "2026-11-30",
+  "6512HN": "2026-11-30",
+  "6512HR": "2026-11-30",
+  "6512HS": "2026-11-30",
+  "6512HT": "2026-11-30",
+  "6512HV": "2026-11-30",
+  "6512HW": "2026-11-30",
+  "6512HX": "2026-11-30",
+  "6512HZ": "2026-11-30",
+  "6512JA": "2026-11-30",
+  "6512JB": "2026-11-30",
+  "6512JC": "2026-11-30",
+  "6512JD": "2026-11-30",
+  "6512JE": "2026-11-30",
+  "6512JG": "2026-11-30",
+  "6512JH": "2026-11-30",
+  "6512JJ": "2026-11-30",
+  "6512JK": "2026-11-30",
+  "6512JL": "2026-11-30",
+  "6512JM": "2026-11-30",
+  "6512JN": "2026-11-30",
+  "6512JP": "2026-11-30",
+  "6512JR": "2026-11-30",
+  "6512JS": "2026-11-30",
+  "6512JT": "2026-11-30",
+  "6512JV": "2026-11-30",
+  "6512KA": "2026-11-30",
+  "6521AA": "2026-11-30",
+  "6521AB": "2026-11-30",
+  "6521AC": "2026-11-30",
+  "6521AD": "2026-11-30",
+  "6521AE": "2026-11-30",
+  "6521AG": "2026-11-30",
+  "6521AH": "2026-11-30",
+  "6521AJ": "2026-11-30",
+  "6521AK": "2026-11-30",
+  "6521AM": "2026-11-30",
+  "6521AN": "2026-11-30",
+  "6521AP": "2026-11-30",
+  "6521AR": "2026-11-30",
+  "6521AS": "2026-11-30",
+  "6521AT": "2026-11-30",
+  "6521AV": "2026-11-30",
+  "6521AW": "2026-11-30",
+  "6521AX": "2026-11-30",
+  "6521BA": "2026-11-30",
+  "6521BB": "2026-11-30",
+  "6521BC": "2026-11-30",
+  "6521BD": "2026-11-30",
+  "6521BE": "2026-11-30",
+  "6521BG": "2026-11-30",
+  "6521BH": "2026-11-30",
+  "6521BJ": "2026-11-30",
+  "6521BK": "2026-11-30",
+  "6521BL": "2026-11-30",
+  "6521BM": "2026-11-30",
+  "6521BN": "2026-11-30",
+  "6521BP": "2026-11-30",
+  "6521BR": "2026-11-30",
+  "6521BS": "2026-11-30",
+  "6521BT": "2026-11-30",
+  "6521BV": "2026-11-30",
+  "6521CA": "2026-11-30",
+  "6521CB": "2026-11-30",
+  "6521CC": "2026-11-30",
+  "6521CD": "2026-11-30",
+  "6521CE": "2026-11-30",
+  "6521CG": "2026-11-30",
+  "6521CH": "2026-11-30",
+  "6521CJ": "2026-11-30",
+  "6521CK": "2026-11-30",
+  "6521CL": "2026-11-30",
+  "6521CM": "2026-11-30",
+  "6521CN": "2026-11-30",
+  "6521CP": "2026-11-30",
+  "6521CR": "2026-11-30",
+  "6521CS": "2026-11-30",
+  "6521CT": "2026-11-30",
+  "6521CV": "2026-11-30",
+  "6521CW": "2026-11-30",
+  "6521CX": "2026-11-30",
+  "6521DA": "2026-11-30",
+  "6521DB": "2026-11-30",
+  "6521DC": "2026-11-30",
+  "6521DD": "2026-11-30",
+  "6521DE": "2026-11-30",
+  "6521DG": "2026-11-30",
+  "6521DH": "2026-11-30",
+  "6521DJ": "2026-11-30",
+  "6521DK": "2026-11-30",
+  "6521DL": "2026-11-30",
+  "6521DM": "2026-11-30",
+  "6521DN": "2026-11-30",
+  "6521DP": "2026-11-30",
+  "6521DR": "2026-11-30",
+  "6521DS": "2026-11-30",
+  "6521DT": "2026-11-30",
+  "6521DV": "2026-11-30",
+  "6521DW": "2026-11-30",
+  "6521EA": "2026-11-30",
+  "6521EB": "2026-11-30",
+  "6521EC": "2026-11-30",
+  "6521ED": "2026-11-30",
+  "6521EE": "2026-11-30",
+  "6521EG": "2026-11-30",
+  "6521EH": "2026-11-30",
+  "6521EJ": "2026-11-30",
+  "6521EK": "2026-11-30",
+  "6521EL": "2026-11-30",
+  "6521EM": "2026-11-30",
+  "6521EN": "2026-11-30",
+  "6521EP": "2026-11-30",
+  "6521GA": "2026-11-30",
+  "6521GB": "2026-11-30",
+  "6521GC": "2026-11-30",
+  "6521GD": "2026-11-30",
+  "6521GE": "2026-11-30",
+  "6521GG": "2026-11-30",
+  "6521GH": "2026-11-30",
+  "6521GJ": "2026-11-30",
+  "6521GK": "2026-11-30",
+  "6521GL": "2026-11-30",
+  "6521GM": "2026-11-30",
+  "6521GN": "2026-11-30",
+  "6521GP": "2026-11-30",
+  "6521GR": "2026-11-30",
+  "6521GS": "2026-11-30",
+  "6521GT": "2026-11-30",
+  "6521GW": "2026-11-30",
+  "6521HA": "2026-11-30",
+  "6521HB": "2026-11-30",
+  "6521HC": "2026-11-30",
+  "6521HD": "2026-11-30",
+  "6521HE": "2026-11-30",
+  "6521HG": "2026-11-30",
+  "6521HH": "2026-11-30",
+  "6521HJ": "2026-11-30",
+  "6521HK": "2026-11-30",
+  "6521HL": "2026-11-30",
+  "6521HM": "2026-11-30",
+  "6521HN": "2026-11-30",
+  "6521HP": "2026-11-30",
+  "6521HR": "2026-11-30",
+  "6521HS": "2026-11-30",
+  "6521HT": "2026-11-30",
+  "6521HV": "2026-11-30",
+  "6521HW": "2026-11-30",
+  "6521HX": "2026-11-30",
+  "6521JA": "2026-11-30",
+  "6521JB": "2026-11-30",
+  "6521JC": "2026-11-30",
+  "6521JD": "2026-11-30",
+  "6521JE": "2026-11-30",
+  "6521JG": "2026-11-30",
+  "6521JH": "2026-11-30",
+  "6521JJ": "2026-11-30",
+  "6521JK": "2026-11-30",
+  "6521JL": "2026-11-30",
+  "6521JM": "2026-11-30",
+  "6521JN": "2026-11-30",
+  "6521JP": "2026-11-30",
+  "6521JR": "2026-11-30",
+  "6521JS": "2026-11-30",
+  "6521JT": "2026-11-30",
+  "6521JV": "2026-11-30",
+  "6521JW": "2026-11-30",
+  "6521KA": "2026-11-30",
+  "6521KB": "2026-11-30",
+  "6521KC": "2026-11-30",
+  "6521KD": "2026-11-30",
+  "6521KE": "2026-11-30",
+  "6521KG": "2026-11-30",
+  "6521KH": "2026-11-30",
+  "6521KJ": "2026-11-30",
+  "6521KK": "2026-11-30",
+  "6521KL": "2026-11-30",
+  "6521KM": "2026-11-30",
+  "6521KN": "2026-11-30",
+  "6521KP": "2026-11-30",
+  "6521KR": "2026-11-30",
+  "6521KS": "2026-11-30",
+  "6521KT": "2026-11-30",
+  "6521KV": "2026-11-30",
+  "6521KW": "2026-11-30",
+  "6521KX": "2026-11-30",
+  "6521KZ": "2026-11-30",
+  "6521LA": "2026-11-30",
+  "6521LB": "2026-11-30",
+  "6521LC": "2026-11-30",
+  "6521LD": "2026-11-30",
+  "6521LE": "2026-11-30",
+  "6521LG": "2026-11-30",
+  "6521LH": "2026-11-30",
+  "6521LJ": "2026-11-30",
+  "6521LK": "2026-11-30",
+  "6521LL": "2026-11-30",
+  "6521LM": "2026-11-30",
+  "6521LN": "2026-11-30",
+  "6521LP": "2026-11-30",
+  "6521LR": "2026-11-30",
+  "6521LS": "2026-11-30",
+  "6521LT": "2026-11-30",
+  "6521LV": "2026-11-30",
+  "6521LW": "2026-11-30",
+  "6521LX": "2026-11-30",
+  "6521MA": "2026-11-30",
+  "6521MB": "2026-11-30",
+  "6521MC": "2026-11-30",
+  "6521MD": "2026-11-30",
+  "6521ME": "2026-11-30",
+  "6521MG": "2026-11-30",
+  "6521MH": "2026-11-30",
+  "6521MJ": "2026-11-30",
+  "6521MK": "2026-11-30",
+  "6521ML": "2026-11-30",
+  "6521MN": "2026-11-30",
+  "6521MP": "2026-11-30",
+  "6521MR": "2026-11-30",
+  "6521MS": "2026-11-30",
+  "6521MT": "2026-11-30",
+  "6521MV": "2026-11-30",
+  "6521MX": "2026-11-30",
+  "6521MZ": "2026-11-30",
+  "6521NA": "2026-11-30",
+  "6521NB": "2026-11-30",
+  "6521NC": "2026-11-30",
+  "6521ND": "2026-11-30",
+  "6521NH": "2026-11-30",
+  "6521NJ": "2026-11-30",
+  "6521NK": "2026-11-30",
+  "6521NL": "2026-11-30",
+  "6521NM": "2026-11-30",
+  "6521NP": "2026-11-30",
+  "6521NR": "2026-11-30",
+  "6521NS": "2026-11-30",
+  "6521NT": "2026-11-30",
+  "6521NV": "2026-11-30",
+  "6521NW": "2026-11-30",
+  "6522AA": "2026-11-30",
+  "6522AB": "2026-11-30",
+  "6522AC": "2026-11-30",
+  "6522AD": "2026-11-30",
+  "6522AE": "2026-11-30",
+  "6522AG": "2026-11-30",
+  "6522AH": "2026-11-30",
+  "6522AK": "2026-11-30",
+  "6522AL": "2026-11-30",
+  "6522AM": "2026-11-30",
+  "6522AN": "2026-11-30",
+  "6522AP": "2026-11-30",
+  "6522AR": "2026-11-30",
+  "6522AS": "2026-11-30",
+  "6522AT": "2026-11-30",
+  "6522AV": "2026-11-30",
+  "6522AW": "2026-11-30",
+  "6522AX": "2026-11-30",
+  "6522BA": "2026-11-30",
+  "6522BB": "2026-11-30",
+  "6522BC": "2026-11-30",
+  "6522BD": "2026-11-30",
+  "6522BE": "2026-11-30",
+  "6522BG": "2026-11-30",
+  "6522BJ": "2026-11-30",
+  "6522BK": "2026-11-30",
+  "6522BM": "2026-11-30",
+  "6522BN": "2026-11-30",
+  "6522BP": "2026-11-30",
+  "6522BR": "2026-11-30",
+  "6522BS": "2026-11-30",
+  "6522BT": "2026-11-30",
+  "6522BV": "2026-11-30",
+  "6522BW": "2026-11-30",
+  "6522BX": "2026-11-30",
+  "6522BZ": "2026-11-30",
+  "6522CA": "2026-11-30",
+  "6522CB": "2026-11-30",
+  "6522CC": "2026-11-30",
+  "6522CD": "2026-11-30",
+  "6522CH": "2026-11-30",
+  "6522CJ": "2026-11-30",
+  "6522CK": "2026-11-30",
+  "6522CN": "2026-11-30",
+  "6522CP": "2026-11-30",
+  "6522CR": "2026-11-30",
+  "6522CS": "2026-11-30",
+  "6522CT": "2026-11-30",
+  "6522CV": "2026-11-30",
+  "6522CW": "2026-11-30",
+  "6522CX": "2026-11-30",
+  "6522DA": "2026-11-30",
+  "6522DB": "2026-11-30",
+  "6522DC": "2026-11-30",
+  "6522DD": "2026-11-30",
+  "6522DE": "2026-11-30",
+  "6522DG": "2026-11-30",
+  "6522DH": "2026-11-30",
+  "6522DJ": "2026-11-30",
+  "6522DK": "2026-11-30",
+  "6522DL": "2026-11-30",
+  "6522DM": "2026-11-30",
+  "6522DN": "2026-11-30",
+  "6522DP": "2026-11-30",
+  "6522DR": "2026-11-30",
+  "6522DS": "2026-11-30",
+  "6522EB": "2026-11-30",
+  "6522EC": "2026-11-30",
+  "6522ED": "2026-11-30",
+  "6522EE": "2026-11-30",
+  "6522EG": "2026-11-30",
+  "6522EH": "2026-11-30",
+  "6522EK": "2026-11-30",
+  "6522EL": "2026-11-30",
+  "6522EM": "2026-11-30",
+  "6522EN": "2026-11-30",
+  "6522EP": "2026-11-30",
+  "6522ER": "2026-11-30",
+  "6522ES": "2026-11-30",
+  "6522ET": "2026-11-30",
+  "6522EV": "2026-11-30",
+  "6522EW": "2026-11-30",
+  "6522EX": "2026-11-30",
+  "6522GA": "2026-11-30",
+  "6522GB": "2026-11-30",
+  "6522GC": "2026-11-30",
+  "6522GD": "2026-11-30",
+  "6522GE": "2026-11-30",
+  "6522GG": "2026-11-30",
+  "6522GH": "2026-11-30",
+  "6522GJ": "2026-11-30",
+  "6522GK": "2026-11-30",
+  "6522GL": "2026-11-30",
+  "6522GM": "2026-11-30",
+  "6522GN": "2026-11-30",
+  "6522GP": "2026-11-30",
+  "6522GR": "2026-11-30",
+  "6522GS": "2026-11-30",
+  "6522GT": "2026-11-30",
+  "6522HA": "2026-11-30",
+  "6522HB": "2026-11-30",
+  "6522HC": "2026-11-30",
+  "6522HD": "2026-11-30",
+  "6522HE": "2026-11-30",
+  "6522HG": "2026-11-30",
+  "6522HH": "2026-11-30",
+  "6522HJ": "2026-11-30",
+  "6522HK": "2026-11-30",
+  "6522HL": "2026-11-30",
+  "6522HN": "2026-11-30",
+  "6522HW": "2026-11-30",
+  "6522HX": "2026-11-30",
+  "6522HZ": "2026-11-30",
+  "6522JP": "2026-11-30",
+  "6522JR": "2026-11-30",
+  "6522JS": "2026-11-30",
+  "6522JT": "2026-11-30",
+  "6522JX": "2026-11-30",
+  "6522KB": "2026-11-30",
+  "6522KC": "2026-11-30",
+  "6522KD": "2026-11-30",
+  "6522KN": "2026-11-30",
+  "6522LA": "2026-11-30",
+  "6522LB": "2026-11-30",
+  "6522LC": "2026-11-30",
+  "6522LE": "2026-11-30",
+  "6522LG": "2026-11-30",
+  "6522LH": "2026-11-30",
+  "6522LJ": "2026-11-30",
+  "6522LX": "2026-11-30",
+  "6522LZ": "2026-11-30",
+  "6522MA": "2026-11-30",
+  "6522MB": "2026-11-30",
+  "6522MC": "2026-11-30",
+  "6522MD": "2026-11-30",
+  "6522ME": "2026-11-30",
+  "6522MH": "2026-11-30",
+  "6522MJ": "2026-11-30",
+  "6522MK": "2026-11-30",
+  "6522ML": "2026-11-30",
+  "6523CA": "2026-11-30",
+  "6523KP": "2026-11-30",
+  "6523KR": "2026-11-30",
+  "6523LC": "2026-11-30",
+  "6523LD": "2026-11-30",
+  "6523LJ": "2026-11-30",
+  "6523LK": "2026-11-30",
+  "6523LL": "2026-11-30",
+  "6523NP": "2026-11-30",
+  "6523NR": "2026-11-30",
+  "6523NS": "2026-11-30",
+  "6523NT": "2026-11-30",
+  "6523NV": "2026-11-30",
+  "6523PC": "2026-11-30",
+  "6523PD": "2026-11-30",
+  "6523PE": "2026-11-30",
+  "6523PG": "2026-11-30",
+  "6523PH": "2026-11-30",
+  "6523PJ": "2026-11-30",
+  "6524AA": "2026-11-30",
+  "6524AB": "2026-11-30",
+  "6524AC": "2026-11-30",
+  "6524AD": "2026-11-30",
+  "6524AE": "2026-11-30",
+  "6524AG": "2026-11-30",
+  "6524AH": "2026-11-30",
+  "6524AJ": "2026-11-30",
+  "6524AK": "2026-11-30",
+  "6524AL": "2026-11-30",
+  "6524AM": "2026-11-30",
+  "6524AN": "2026-11-30",
+  "6524AP": "2026-11-30",
+  "6524AR": "2026-11-30",
+  "6524AS": "2026-11-30",
+  "6524AT": "2026-11-30",
+  "6524AV": "2026-11-30",
+  "6524BA": "2026-11-30",
+  "6524BB": "2026-11-30",
+  "6524BC": "2026-11-30",
+  "6524BD": "2026-11-30",
+  "6524BE": "2026-11-30",
+  "6524BH": "2026-11-30",
+  "6524BJ": "2026-11-30",
+  "6524BL": "2026-11-30",
+  "6524BM": "2026-11-30",
+  "6524BN": "2026-11-30",
+  "6524BP": "2026-11-30",
+  "6524BR": "2026-11-30",
+  "6524BS": "2026-11-30",
+  "6524BT": "2026-11-30",
+  "6524BV": "2026-11-30",
+  "6524BW": "2026-11-30",
+  "6524CA": "2026-11-30",
+  "6524CB": "2026-11-30",
+  "6524CC": "2026-11-30",
+  "6524CD": "2026-11-30",
+  "6524CE": "2026-11-30",
+  "6524CG": "2026-11-30",
+  "6524CH": "2026-11-30",
+  "6524CJ": "2026-11-30",
+  "6524CK": "2026-11-30",
+  "6524CL": "2026-11-30",
+  "6524CM": "2026-11-30",
+  "6524CN": "2026-11-30",
+  "6524CP": "2026-11-30",
+  "6524CR": "2026-11-30",
+  "6524CS": "2026-11-30",
+  "6524CT": "2026-11-30",
+  "6524CV": "2026-11-30",
+  "6524DA": "2026-11-30",
+  "6524DB": "2026-11-30",
+  "6524DC": "2026-11-30",
+  "6524DD": "2026-11-30",
+  "6524DE": "2026-11-30",
+  "6524DG": "2026-11-30",
+  "6524DH": "2026-11-30",
+  "6524DJ": "2026-11-30",
+  "6524DK": "2026-11-30",
+  "6524DL": "2026-11-30",
+  "6524DM": "2026-11-30",
+  "6524DN": "2026-11-30",
+  "6524EA": "2026-11-30",
+  "6524EB": "2026-11-30",
+  "6524EC": "2026-11-30",
+  "6524ED": "2026-11-30",
+  "6524EE": "2026-11-30",
+  "6524EG": "2026-11-30",
+  "6524EH": "2026-11-30",
+  "6524EJ": "2026-11-30",
+  "6524EK": "2026-11-30",
+  "6524EL": "2026-11-30",
+  "6524EM": "2026-11-30",
+  "6524EN": "2026-11-30",
+  "6524EP": "2026-11-30",
+  "6524ER": "2026-11-30",
+  "6524ES": "2026-11-30",
+  "6524ET": "2026-11-30",
+  "6524EV": "2026-11-30",
+  "6524EW": "2026-11-30",
+  "6524GA": "2026-11-30",
+  "6524GB": "2026-11-30",
+  "6524GC": "2026-11-30",
+  "6524GD": "2026-11-30",
+  "6524GE": "2026-11-30",
+  "6524GG": "2026-11-30",
+  "6524GH": "2026-11-30",
+  "6524GJ": "2026-11-30",
+  "6524GK": "2026-11-30",
+  "6524GL": "2026-11-30",
+  "6524GM": "2026-11-30",
+  "6524GN": "2026-11-30",
+  "6524GP": "2026-11-30",
+  "6524GR": "2026-11-30",
+  "6524GS": "2026-11-30",
+  "6524GT": "2026-11-30",
+  "6524HA": "2026-11-30",
+  "6524HB": "2026-11-30",
+  "6524HC": "2026-11-30",
+  "6524HD": "2026-11-30",
+  "6524HE": "2026-11-30",
+  "6524HG": "2026-11-30",
+  "6524HH": "2026-11-30",
+  "6524HJ": "2026-11-30",
+  "6524HK": "2026-11-30",
+  "6524HL": "2026-11-30",
+  "6524HM": "2026-11-30",
+  "6524HN": "2026-11-30",
+  "6524HP": "2026-11-30",
+  "6524HR": "2026-11-30",
+  "6524HS": "2026-11-30",
+  "6524HT": "2026-11-30",
+  "6524HV": "2026-11-30",
+  "6524HW": "2026-11-30",
+  "6524HX": "2026-11-30",
+  "6524JA": "2026-11-30",
+  "6524JB": "2026-11-30",
+  "6524JC": "2026-11-30",
+  "6524JD": "2026-11-30",
+  "6524JE": "2026-11-30",
+  "6524JG": "2026-11-30",
+  "6524JH": "2026-11-30",
+  "6524JJ": "2026-11-30",
+  "6524JK": "2026-11-30",
+  "6524JL": "2026-11-30",
+  "6524JM": "2026-11-30",
+  "6524JN": "2026-11-30",
+  "6524JP": "2026-11-30",
+  "6524JR": "2026-11-30",
+  "6524JS": "2026-11-30",
+  "6524JT": "2026-11-30",
+  "6524JV": "2026-11-30",
+  "6524JW": "2026-11-30",
+  "6524KA": "2026-11-30",
+  "6524KB": "2026-11-30",
+  "6524KC": "2026-11-30",
+  "6524KD": "2026-11-30",
+  "6524KE": "2026-11-30",
+  "6524KG": "2026-11-30",
+  "6524KH": "2026-11-30",
+  "6524KJ": "2026-11-30",
+  "6524KK": "2026-11-30",
+  "6524KL": "2026-11-30",
+  "6524KM": "2026-11-30",
+  "6524KN": "2026-11-30",
+  "6524KP": "2026-11-30",
+  "6524KR": "2026-11-30",
+  "6524KS": "2026-11-30",
+  "6524KT": "2026-11-30",
+  "6524KV": "2026-11-30",
+  "6524KX": "2026-11-30",
+  "6524KZ": "2026-11-30",
+  "6524LA": "2026-11-30",
+  "6524LB": "2026-11-30",
+  "6524LC": "2026-11-30",
+  "6524LD": "2026-11-30",
+  "6524LE": "2026-11-30",
+  "6524LG": "2026-11-30",
+  "6524LH": "2026-11-30",
+  "6524LJ": "2026-11-30",
+  "6524LK": "2026-11-30",
+  "6524LL": "2026-11-30",
+  "6524LM": "2026-11-30",
+  "6524LN": "2026-11-30",
+  "6524LP": "2026-11-30",
+  "6524LR": "2026-11-30",
+  "6524LS": "2026-11-30",
+  "6524LT": "2026-11-30",
+  "6524LV": "2026-11-30",
+  "6524LW": "2026-11-30",
+  "6524LX": "2026-11-30",
+  "6524LZ": "2026-11-30",
+  "6524MA": "2026-11-30",
+  "6524MB": "2026-11-30",
+  "6524MC": "2026-11-30",
+  "6524MD": "2026-11-30",
+  "6524ME": "2026-11-30",
+  "6524MG": "2026-11-30",
+  "6524MJ": "2026-11-30",
+  "6524MK": "2026-11-30",
+  "6524ML": "2026-11-30",
+  "6524MN": "2026-11-30",
+  "6524MP": "2026-11-30",
+  "6524MR": "2026-11-30",
+  "6524MS": "2026-11-30",
+  "6524MT": "2026-11-30",
+  "6524MZ": "2026-11-30",
+  "6524NA": "2026-11-30",
+  "6524NB": "2026-11-30",
+  "6524NC": "2026-11-30",
+  "6524ND": "2026-11-30",
+  "6524NE": "2026-11-30",
+  "6524NG": "2026-11-30",
+  "6524NH": "2026-11-30",
+  "6524NJ": "2026-11-30",
+  "6524NK": "2026-11-30",
+  "6524NL": "2026-11-30",
+  "6524NM": "2026-11-30",
+  "6524NN": "2026-11-30",
+  "6524NP": "2026-11-30",
+  "6524NR": "2026-11-30",
+  "6524NS": "2026-11-30",
+  "6524NT": "2026-11-30",
+  "6524NV": "2026-11-30",
+  "6524NW": "2026-11-30",
+  "6524NX": "2026-11-30",
+  "6524NZ": "2026-11-30",
+  "6524PA": "2026-11-30",
+  "6524PB": "2026-11-30",
+  "6524PC": "2026-11-30",
+  "6524PD": "2026-11-30",
+  "6524PE": "2026-11-30",
+  "6524PG": "2026-11-30",
+  "6524PJ": "2026-11-30",
+  "6524PK": "2026-11-30",
+  "6524PL": "2026-11-30",
+  "6524PM": "2026-11-30",
+  "6524PN": "2026-11-30",
+  "6524PP": "2026-11-30",
+  "6524PR": "2026-11-30",
+  "6524PT": "2026-11-30",
+  "6524PV": "2026-11-30",
+  "6524PW": "2026-11-30",
+  "6524PX": "2026-11-30",
+  "6524PZ": "2026-11-30",
+  "6524RA": "2026-11-30",
+  "6524RB": "2026-11-30",
+  "6524RC": "2026-11-30",
+  "6524RD": "2026-11-30",
+  "6524RE": "2026-11-30",
+  "6524RG": "2026-11-30",
+  "6524RH": "2026-11-30",
+  "6524RJ": "2026-11-30",
+  "6524RK": "2026-11-30",
+  "6524RL": "2026-11-30",
+  "6524RM": "2026-11-30",
+  "6524RN": "2026-11-30",
+  "6524RP": "2026-11-30",
+  "6524RR": "2026-11-30",
+  "6524RV": "2026-11-30",
+  "6524RW": "2026-11-30",
+  "6524RX": "2026-11-30",
+  "6524RZ": "2026-11-30",
+  "6524SB": "2026-11-30",
+  "6524SC": "2026-11-30",
+  "6524SE": "2026-11-30",
+  "6524SG": "2026-11-30",
+  "6524SH": "2026-11-30",
+  "6524SJ": "2026-11-30",
+  "6524SK": "2026-11-30",
+  "6524SL": "2026-11-30",
+  "6524SM": "2026-11-30",
+  "6524SN": "2026-11-30",
+  "6524SP": "2026-11-30",
+  "6524SR": "2026-11-30",
+  "6524ST": "2026-11-30",
+  "6524SV": "2026-11-30",
+  "6524SW": "2026-11-30",
+  "6524SX": "2026-11-30",
+  "6524SZ": "2026-11-30",
+  "6524TA": "2026-11-30",
+  "6524TB": "2026-11-30",
+  "6524TC": "2026-11-30",
+  "6524TD": "2026-11-30",
+  "6524TE": "2026-11-30",
+  "6524TG": "2026-11-30",
+  "6524TH": "2026-11-30",
+  "6524TJ": "2026-11-30",
+  "6524TK": "2026-11-30",
+  "6524TL": "2026-11-30",
+  "6524TM": "2026-11-30",
+  "6524TN": "2026-11-30",
+  "6524TP": "2026-11-30",
+  "6524TR": "2026-11-30",
+  "6524TV": "2026-11-30",
+  "6524TW": "2026-11-30",
+  "6524TX": "2026-11-30",
+  "6524TZ": "2026-11-30",
+  "6524VA": "2026-11-30",
+  "6524VB": "2026-11-30",
+  "6524VC": "2026-11-30",
+  "6524VD": "2026-11-30",
+  "6524VE": "2026-11-30",
+  "6524VG": "2026-11-30",
+  "6524VL": "2026-11-30",
+  "6524VM": "2026-11-30",
+  "6524VN": "2026-11-30",
+  "6524VP": "2026-11-30",
+  "6524VR": "2026-11-30",
+  "6524VS": "2026-11-30",
+  "6524VT": "2026-11-30",
+  "6524VV": "2026-11-30",
+  "6524VW": "2026-11-30",
+  "6524VX": "2026-11-30",
+  "6524VZ": "2026-11-30",
+  "6524WB": "2026-11-30",
+  "6524WC": "2026-11-30",
+  "6524WP": "2026-11-30",
+  "6524WR": "2026-11-30",
+  "6524WS": "2026-11-30",
+  "6524WT": "2026-11-30",
+  "6524WV": "2026-11-30",
+  "6524WX": "2026-11-30",
+  "6525AG": "2026-11-30",
+  "6525HB": "2026-11-30",
+  "6525HC": "2026-11-30",
+  "6525HD": "2026-11-30",
+  "6525HE": "2026-11-30",
+  "6525HG": "2026-11-30",
+  "6525ZH": "2026-11-30",
+  "6525ZJ": "2026-11-30",
+  "6525ZK": "2026-11-30",
+  "6525ZL": "2026-11-30",
+  "6525ZM": "2026-11-30",
+  "6525ZN": "2026-11-30",
+  "6531SB": "2026-11-30",
+  "6531SC": "2026-11-30",
+  "6531SE": "2026-11-30",
+  "6531SG": "2026-11-30",
+  "6531SH": "2026-11-30",
+  "6531SJ": "2026-11-30",
+  "6531SK": "2026-11-30",
+  "6531TA": "2026-11-30",
+  "6531TB": "2026-11-30",
+  "6531TC": "2026-11-30",
+  "6531TD": "2026-11-30",
+  "6531TE": "2026-11-30",
+  "6531TG": "2026-11-30",
+  "6531TK": "2026-11-30",
+  "6531TL": "2026-11-30",
+  "6531TM": "2026-11-30",
+  "6531TN": "2026-11-30",
+  "6531TP": "2026-11-30",
+  "6531TR": "2026-11-30",
+  "6531TS": "2026-11-30",
+  "6531TT": "2026-11-30",
+  "6531TV": "2026-11-30",
+  "6531TW": "2026-11-30",
+  "6531TX": "2026-11-30",
+  "6531VA": "2026-11-30",
+  "6531VB": "2026-11-30",
+  "6532AK": "2026-11-30",
+  "6532BC": "2026-11-30",
+  "6532BD": "2026-11-30",
+  "6532BE": "2026-11-30",
+  "6532BG": "2026-11-30",
+  "6532CA": "2026-11-30",
+  "6532CB": "2026-11-30",
+  "6532CC": "2026-11-30",
+  "6532CD": "2026-11-30",
+  "6532CE": "2026-11-30",
+  "6532CG": "2026-11-30",
+  "6532CH": "2026-11-30",
+  "6532CJ": "2026-11-30",
+  "6532CK": "2026-11-30",
+  "6532DA": "2026-11-30",
+  "6532DB": "2026-11-30",
+  "6532DC": "2026-11-30",
+  "6532DD": "2026-11-30",
+  "6532DE": "2026-11-30",
+  "6532DG": "2026-11-30",
+  "6532DH": "2026-11-30",
+  "6532DJ": "2026-11-30",
+  "6532DK": "2026-11-30",
+  "6532DL": "2026-11-30",
+  "6532DM": "2026-11-30",
+  "6532DN": "2026-11-30",
+  "6532DP": "2026-11-30",
+  "6532DR": "2026-11-30",
+  "6532DS": "2026-11-30",
+  "6532DT": "2026-11-30",
+  "6533AA": "2026-11-30",
+  "6533AB": "2026-11-30",
+  "6533AC": "2026-11-30",
+  "6533AD": "2026-11-30",
+  "6533AE": "2026-11-30",
+  "6533AG": "2026-11-30",
+  "6533AH": "2026-11-30",
+  "6533AJ": "2026-11-30",
+  "6533AK": "2026-11-30",
+  "6533AL": "2026-11-30",
+  "6533AM": "2026-11-30",
+  "6533AN": "2026-11-30",
+  "6533AP": "2026-11-30",
+  "6533AR": "2026-11-30",
+  "6533AS": "2026-11-30",
+  "6533AT": "2026-11-30",
+  "6533AV": "2026-11-30",
+  "6533AW": "2026-11-30",
+  "6533AX": "2026-11-30",
+  "6533BA": "2026-11-30",
+  "6533BB": "2026-11-30",
+  "6533BC": "2026-11-30",
+  "6533BD": "2026-11-30",
+  "6533BE": "2026-11-30",
+  "6533BG": "2026-11-30",
+  "6533BH": "2026-11-30",
+  "6533BJ": "2026-11-30",
+  "6533BK": "2026-11-30",
+  "6533BL": "2026-11-30",
+  "6533BM": "2026-11-30",
+  "6533BN": "2026-11-30",
+  "6533BP": "2026-11-30",
+  "6533BR": "2026-11-30",
+  "6533BS": "2026-11-30",
+  "6533BT": "2026-11-30",
+  "6533BV": "2026-11-30",
+  "6533BW": "2026-11-30",
+  "6533BX": "2026-11-30",
+  "6533CA": "2026-11-30",
+  "6533CB": "2026-11-30",
+  "6533CC": "2026-11-30",
+  "6533CD": "2026-11-30",
+  "6533CG": "2026-11-30",
+  "6533CH": "2026-11-30",
+  "6533CJ": "2026-11-30",
+  "6533CK": "2026-11-30",
+  "6533CL": "2026-11-30",
+  "6533CM": "2026-11-30",
+  "6533GM": "2026-11-30",
+  "6533GN": "2026-11-30",
+  "6533GP": "2026-11-30",
+  "6533ZA": "2026-11-30",
+  "6533ZB": "2026-11-30",
+  "6533ZM": "2026-11-30",
+  "6533ZN": "2026-11-30",
+  "6533ZP": "2026-11-30",
+  "6541AA": "2026-11-30",
+  "6541AB": "2026-11-30",
+  "6541AC": "2026-11-30",
+  "6541AD": "2026-11-30",
+  "6541AJ": "2026-11-30",
+  "6541AK": "2026-11-30",
+  "6541AL": "2026-11-30",
+  "6541AM": "2026-11-30",
+  "6541AN": "2026-11-30",
+  "6541AP": "2026-11-30",
+  "6541AR": "2026-11-30",
+  "6541AS": "2026-11-30",
+  "6541AT": "2026-11-30",
+  "6541BA": "2026-11-30",
+  "6541BB": "2026-11-30",
+  "6541BC": "2026-11-30",
+  "6541BD": "2026-11-30",
+  "6541BG": "2026-11-30",
+  "6541BH": "2026-11-30",
+  "6541BJ": "2026-11-30",
+  "6541BK": "2026-11-30",
+  "6541EA": "2026-11-30",
+  "6541EB": "2026-11-30",
+  "6541EC": "2026-11-30",
+  "6541ED": "2026-11-30",
+  "6541EE": "2026-11-30",
+  "6541EJ": "2026-11-30",
+  "6541EV": "2026-11-30",
+  "6541EW": "2026-11-30",
+  "6541EX": "2026-11-30",
+  "6541EZ": "2026-11-30",
+  "6541GE": "2026-11-30",
+  "6541GG": "2026-11-30",
+  "6541GH": "2026-11-30",
+  "6541GJ": "2026-11-30",
+  "6541GP": "2026-11-30",
+  "6541GR": "2026-11-30",
+  "6541GS": "2026-11-30",
+  "6541GT": "2026-11-30",
+  "6541GW": "2026-11-30",
+  "6541GX": "2026-11-30",
+  "6541GZ": "2026-11-30",
+  "6541LA": "2026-11-30",
+  "6541LB": "2026-11-30",
+  "6541LC": "2026-11-30",
+  "6541LD": "2026-11-30",
+  "6541LJ": "2026-11-30",
+  "6541LK": "2026-11-30",
+  "6541LL": "2026-11-30",
+  "6541LM": "2026-11-30",
+  "6541LN": "2026-11-30",
+  "6541LP": "2026-11-30",
+  "6541MA": "2026-11-30",
+  "6541MB": "2026-11-30",
+  "6541MD": "2026-11-30",
+  "6541ME": "2026-11-30",
+  "6541MH": "2026-11-30",
+  "6541NN": "2026-11-30",
+  "6541NP": "2026-11-30",
+  "6541NR": "2026-11-30",
+  "6541NS": "2026-11-30",
+  "6541NT": "2026-11-30",
+  "6541NV": "2026-11-30",
+  "6541NW": "2026-11-30",
+  "6541NX": "2026-11-30",
+  "6541NZ": "2026-11-30",
+  "6541PA": "2026-11-30",
+  "6541PC": "2026-11-30",
+  "6541PD": "2026-11-30",
+  "6541PE": "2026-11-30",
+  "6541PG": "2026-11-30",
+  "6541PH": "2026-11-30",
+  "6541PJ": "2026-11-30",
+  "6541PK": "2026-11-30",
+  "6541PL": "2026-11-30",
+  "6541PM": "2026-11-30",
+  "6541PN": "2026-11-30",
+  "6541PP": "2026-11-30",
+  "6541PR": "2026-11-30",
+  "6541PS": "2026-11-30",
+  "6541PT": "2026-11-30",
+  "6541PV": "2026-11-30",
+  "6541PW": "2026-11-30",
+  "6541PX": "2026-11-30",
+  "6541PZ": "2026-11-30",
+  "6541RA": "2026-11-30",
+  "6541RB": "2026-11-30",
+  "6541RC": "2026-11-30",
+  "6541RD": "2026-11-30",
+  "6541RE": "2026-11-30",
+  "6541RG": "2026-11-30",
+  "6541RH": "2026-11-30",
+  "6541RJ": "2026-11-30",
+  "6541RK": "2026-11-30",
+  "6541RL": "2026-11-30",
+  "6541RM": "2026-11-30",
+  "6541RN": "2026-11-30",
+  "6541RP": "2026-11-30",
+  "6541RR": "2026-11-30",
+  "6541RS": "2026-11-30",
+  "6541RT": "2026-11-30",
+  "6541RV": "2026-11-30",
+  "6541RW": "2026-11-30",
+  "6541RX": "2026-11-30",
+  "6541RZ": "2026-11-30",
+  "6541SB": "2026-11-30",
+  "6541SC": "2026-11-30",
+  "6541SE": "2026-11-30",
+  "6541SG": "2026-11-30",
+  "6541SH": "2026-11-30",
+  "6541SJ": "2026-11-30",
+  "6541SL": "2026-11-30",
+  "6541SM": "2026-11-30",
+  "6541SN": "2026-11-30",
+  "6541SP": "2026-11-30",
+  "6541SR": "2026-11-30",
+  "6541ST": "2026-11-30",
+  "6541SV": "2026-11-30",
+  "6541SW": "2026-11-30",
+  "6541SX": "2026-11-30",
+  "6541SZ": "2026-11-30",
+  "6541TA": "2026-11-30",
+  "6541TB": "2026-11-30",
+  "6541TC": "2026-11-30",
+  "6541TD": "2026-11-30",
+  "6541TE": "2026-11-30",
+  "6541TG": "2026-11-30",
+  "6541TH": "2026-11-30",
+  "6541TJ": "2026-11-30",
+  "6541TK": "2026-11-30",
+  "6541TL": "2026-11-30",
+  "6541TM": "2026-11-30",
+  "6541TN": "2026-11-30",
+  "6541TP": "2026-11-30",
+  "6541TR": "2026-11-30",
+  "6541TS": "2026-11-30",
+  "6541TT": "2026-11-30",
+  "6541TV": "2026-11-30",
+  "6541TW": "2026-11-30",
+  "6541TX": "2026-11-30",
+  "6541TZ": "2026-11-30",
+  "6541VA": "2026-11-30",
+  "6541VB": "2026-11-30",
+  "6541VC": "2026-11-30",
+  "6541VD": "2026-11-30",
+  "6541VE": "2026-11-30",
+  "6541VG": "2026-11-30",
+  "6541VH": "2026-11-30",
+  "6541VJ": "2026-11-30",
+  "6541VK": "2026-11-30",
+  "6541VL": "2026-11-30",
+  "6541VM": "2026-11-30",
+  "6541VN": "2026-11-30",
+  "6541VR": "2026-11-30",
+  "6541VS": "2026-11-30",
+  "6541VT": "2026-11-30",
+  "6541VV": "2026-11-30",
+  "6541VW": "2026-11-30",
+  "6541VX": "2026-11-30",
+  "6541VZ": "2026-11-30",
+  "6541WG": "2026-11-30",
+  "6541WH": "2026-11-30",
+  "6541WK": "2026-11-30",
+  "6541WL": "2026-11-30",
+  "6541WN": "2026-11-30",
+  "6541WP": "2026-11-30",
+  "6541WR": "2026-11-30",
+  "6541WS": "2026-11-30",
+  "6541WT": "2026-11-30",
+  "6541WV": "2026-11-30",
+  "6541WW": "2026-11-30",
+  "6541WX": "2026-11-30",
+  "6541WZ": "2026-11-30",
+  "6541XA": "2026-11-30",
+  "6541XB": "2026-11-30",
+  "6541XD": "2026-11-30",
+  "6541XE": "2026-11-30",
+  "6541XG": "2026-11-30",
+  "6541XH": "2026-11-30",
+  "6541XJ": "2026-11-30",
+  "6541XK": "2026-11-30",
+  "6541XL": "2026-11-30",
+  "6541XM": "2026-11-30",
+  "6541XN": "2026-11-30",
+  "6541XP": "2026-11-30",
+  "6541XR": "2026-11-30",
+  "6541XS": "2026-11-30",
+  "6541XT": "2026-11-30",
+  "6541XV": "2026-11-30",
+  "6541XW": "2026-11-30",
+  "6541XZ": "2026-11-30",
+  "6541ZA": "2026-11-30",
+  "6541ZB": "2026-11-30",
+  "6541ZD": "2026-11-30",
+  "6541ZE": "2026-11-30",
+  "6541ZG": "2026-11-30",
+  "6541ZH": "2026-11-30",
+  "6541ZJ": "2026-11-30",
+  "6541ZK": "2026-11-30",
+  "6541ZL": "2026-11-30",
+  "6541ZM": "2026-11-30",
+  "6541ZN": "2026-11-30",
+  "6541ZP": "2026-11-30",
+  "6541ZS": "2026-11-30",
+  "6541ZT": "2026-11-30",
+  "6541ZV": "2026-11-30",
+  "6541ZW": "2026-11-30",
+  "6541ZX": "2026-11-30",
+  "6541ZZ": "2026-11-30"
  },
  "voortgang": {
   "open_panden": {},

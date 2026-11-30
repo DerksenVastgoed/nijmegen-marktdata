@@ -1,5 +1,5 @@
 {
- "datum": "2026-11-29",
+ "datum": "2026-11-30",
  "ronde": {
   "bag": {
    "adressen_bijgewerkt": 0,
@@ -7,7 +7,7 @@
    "adressen_onveranderd": 24461,
    "adressen_verwijderd": 0,
    "buiten_de_ring": 133630,
-   "datum": "2026-11-29",
+   "datum": "2026-11-30",
    "fouten": 0,
    "historie_overgeslagen": 2572,
    "laatste_fout": "",
@@ -38,13 +38,13 @@
    "postcodes_nijmegen": 1517,
    "postcodes_totaal": 1517,
    "punt_behouden": 0,
-   "ronde_cyclus_begonnen": "2026-11-29",
+   "ronde_cyclus_begonnen": "2026-11-30",
    "ronde_cyclus_runs": 1,
    "ronde_hervat": false,
    "ronde_objecten": 165406,
    "ronde_paginas": 171,
    "ronde_ronde_af": true,
-   "ronde_seconden": 219.3,
+   "ronde_seconden": 295.2,
    "ronde_tegels": 16,
    "ronde_tegels_deze_run": 16,
    "ronde_tegels_gedeeld": 0,
@@ -65,10 +65,10 @@
    "zonder_punt": 0,
    "zonder_vbo": 0
   },
-  "bijgewerkt": "2026-11-29",
+  "bijgewerkt": "2026-11-30",
   "labels": {
    "aanroepen_per_minuut": 0.0,
-   "datum": "2026-11-29",
+   "datum": "2026-11-30",
    "fouten": 0,
    "geen_label_bekend": 0,
    "gevraagd": 0,
@@ -89,9 +89,9 @@
    "seconden": 0.0
   },
   "panden": {
-   "cyclus_begonnen": "2026-11-29",
+   "cyclus_begonnen": "2026-11-30",
    "cyclus_runs": 1,
-   "datum": "2026-11-29",
+   "datum": "2026-11-30",
    "fout": "",
    "hervat": false,
    "met_bouwjaar": 187665,
@@ -100,8 +100,8 @@
    "omzettingen": 187665,
    "paginas": 196,
    "pandstatussen": {
-    "Bouw gestart": 634,
-    "Bouwvergunning verleend": 1609,
+    "Bouw gestart": 635,
+    "Bouwvergunning verleend": 1608,
     "Niet gerealiseerd pand": 1086,
     "Pand buiten gebruik": 5,
     "Pand gesloopt": 16392,
@@ -112,7 +112,7 @@
     "Verbouwing pand": 442
    },
    "ronde_af": true,
-   "seconden": 242.8,
+   "seconden": 319.7,
    "tegels": 16,
    "tegels_deze_run": 16,
    "tegels_gedeeld": 0,
