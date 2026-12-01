@@ -144352,9 +144352,22 @@
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000044041",
    "opgehaald": "2026-11-28"
+  },
+  "0268100000029266": {
+   "b3_opp_buitenmuur": 144.31,
+   "b3_opp_dak_plat": 59.62,
+   "b3_opp_dak_schuin": 41.46,
+   "b3_opp_grond": 89.78,
+   "b3_bouwlagen": 5,
+   "b3_h_maaiveld": 27.017000198364258,
+   "b3_dak_type": "slanted",
+   "b3_volume_lod13": 823.278564453125,
+   "b3_kwaliteitsindicator": true,
+   "identificatie": "NL.IMBAG.Pand.0268100000029266",
+   "opgehaald": "2026-12-01"
   }
  },
- "bijgewerkt": "2026-11-28",
+ "bijgewerkt": "2026-12-01",
  "bron": "3D BAG, TU Delft en 3DGI, op basis van de BAG en het AHN; CC BY 4.0",
  "mislukt": {
   "0268100000106134": 1,
