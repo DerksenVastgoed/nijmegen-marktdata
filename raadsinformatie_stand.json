@@ -551,9 +551,9 @@
    "ff897113-38e2-456b-8f58-e289575a472a",
    "ff8eef2e-ecf1-4540-9124-b6b751406e1d"
   ],
-  "laatste_poging": "2026-11-30T16:05Z",
+  "laatste_poging": "2026-12-01T23:05Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-11-30T16:05Z"
+  "opgehaald": "2026-12-01T23:05Z"
  },
  "initiatiefvoorstellen": {
   "aantal_op_portaal": 34,
@@ -593,9 +593,9 @@
    "e286700c-0aee-4dbf-9ad2-046fe2c49b3a",
    "f745896d-0852-439d-aa09-f85179314c1b"
   ],
-  "laatste_poging": "2026-11-30T16:05Z",
+  "laatste_poging": "2026-12-01T23:05Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-11-30T16:05Z"
+  "opgehaald": "2026-12-01T23:05Z"
  },
  "moties": {
   "aantal_op_portaal": 1625,
@@ -2227,12 +2227,12 @@
    "ff922f50-7f5e-4d84-88ba-a960cd77e8f1",
    "ffdb35d5-00d7-49b9-b497-9539b9a7a3ab"
   ],
-  "laatste_poging": "2026-11-30T16:05Z",
+  "laatste_poging": "2026-12-01T23:05Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-11-30T16:05Z"
+  "opgehaald": "2026-12-01T23:05Z"
  },
  "schriftelijke_vragen": {
-  "aantal_op_portaal": 901,
+  "aantal_op_portaal": 902,
   "gezien": [
    "007712ee-7bb3-4801-b6bc-523e74ed059f",
    "00baa082-547f-4dea-a2b9-a2a606727720",
@@ -2323,6 +2323,7 @@
    "15191286-1f4c-4fe2-af85-dda379ea2320",
    "156e085f-4121-4c1a-9554-0985a8cae00a",
    "159e2f44-0a02-42ca-92c5-f29d20b276bd",
+   "15b543ec-7bba-435c-887b-7c9f900060c4",
    "15f49ab0-e8ad-4f48-8686-b58b6872dfbf",
    "16d09efc-0445-408b-8a82-d0cb565dac46",
    "172c2986-9a88-437e-b95d-66081a896e11",
@@ -3027,6 +3028,7 @@
    "e221dca5-b7eb-47f0-a911-c50ac12b02ea",
    "e29605be-45d8-4f2c-b78e-5ba187be4bea",
    "e33881d7-73e3-4d18-9037-c666d1cb8ead",
+   "e3c0f45e-2bad-41fb-8dd0-2717b149a793",
    "e421dd4f-0255-4ecc-8341-315eae91a157",
    "e4c297f9-0211-4aab-b9d3-4a1c6b45133c",
    "e4d42665-e5e6-4474-a72d-c3f9bb32479e",
@@ -3102,6 +3104,7 @@
    "f6647e83-5ef4-4ad5-a08c-df807233637f",
    "f6708e7d-b70b-4742-a925-ee77c50e7979",
    "f6929531-22b3-4016-b184-f48bdb6436e9",
+   "f6a8a6bd-5231-4f7c-a0df-fd57c2efab25",
    "f6d3d380-d44a-4ba6-97b2-a102122daaa0",
    "f6f42bf8-6b9a-467e-ad0a-7019bee7fc28",
    "f6f75f37-85ab-4255-a8b4-bfb872ffe5a2",
@@ -3136,12 +3139,12 @@
    "ffa269d2-e961-4dac-a4ad-04262aa8701b",
    "ffd5b1f3-8464-48be-9d7c-b31dfb8fb6ff"
   ],
-  "laatste_poging": "2026-11-30T16:05Z",
+  "laatste_poging": "2026-12-01T23:05Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-11-30T16:05Z"
+  "opgehaald": "2026-12-01T23:05Z"
  },
  "termijnagenda": {
-  "aantal_op_portaal": 900,
+  "aantal_op_portaal": 896,
   "gezien": [
    "0018fe68-d8a2-4683-9cde-28089e3a67ab",
    "00579f4f-c644-453b-bf6d-b0ef43c907e6",
@@ -3711,6 +3714,7 @@
    "98c44989-715b-4d09-8a2f-019f19acc48a",
    "9997e094-96ce-41d5-8cd7-779a72270e8f",
    "9a3b0be8-ff0f-48f3-86a6-c44c0d180c3b",
+   "9a5f78f2-85f0-4e0b-9c89-eeb20b202ab9",
    "9ad90c9d-3b38-45db-b5e7-da1e953c81cd",
    "9b4691e6-5f0e-4967-be38-885b053c8f5f",
    "9b9e1cb4-b7c4-4c6d-bccf-b55d85c896dc",
@@ -4051,9 +4055,9 @@
    "ff6210c6-36c4-4238-bad5-cc0904fd83b8",
    "ffaafeca-4d7d-48ca-9c2b-389ab7b0243c"
   ],
-  "laatste_poging": "2026-11-30T16:05Z",
+  "laatste_poging": "2026-12-01T23:05Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-11-30T16:05Z"
+  "opgehaald": "2026-12-01T23:05Z"
  },
  "toezeggingen": {
   "aantal_op_portaal": 1834,
@@ -4620,6 +4624,7 @@
    "512ea636-ec7f-4532-b690-fce07582fe91",
    "51313b4a-8064-4b7c-94c3-25cbb974ef0b",
    "51840b71-ae71-4aa7-8f49-a424b58e43ff",
+   "51851bc5-e5f9-47ba-a9de-cde987bdbee4",
    "5195a215-379b-4524-87f4-3f0d3a683708",
    "51a46917-ed46-486f-957f-d7bdc1058f36",
    "51f45bb6-7862-4da5-ae97-f357c3ba0f78",
@@ -5896,9 +5901,9 @@
    "ffcd8031-fc12-4087-a98b-639c8fe3b50e",
    "ffd4b4a3-dffe-4d92-89e0-048a27587f42"
   ],
-  "laatste_poging": "2026-11-30T16:05Z",
+  "laatste_poging": "2026-12-01T23:05Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-11-30T16:05Z"
+  "opgehaald": "2026-12-01T23:05Z"
  },
  "zoeken": {
   "huisvestingsverordening": {
@@ -5936,9 +5941,9 @@
     "https://nijmegen.bestuurlijkeinformatie.nl/Agenda/Index/54e5d949-4876-4978-bbb3-57b700fba345#21837380-36d7-4ddc-a733-d67a30ba4fab",
     "https://nijmegen.bestuurlijkeinformatie.nl/Agenda/Index/54e5d949-4876-4978-bbb3-57b700fba345#3092a464-98ab-49f7-bd34-eac7fe1eb64d"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-30T16:05Z"
+   "opgehaald": "2026-12-01T23:05Z"
   },
   "kamerverhuur": {
    "gezien": [
@@ -5973,14 +5978,15 @@
     "f44bd0d5-f1fc-4618-9725-014cbbda4508",
     "ff611639-511c-46b7-8d1c-9449087919af"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-30T16:05Z"
+   "opgehaald": "2026-12-01T23:05Z"
   },
   "middenhuur": {
    "gezien": [
     "0cf66a51-9d5a-48e4-a12e-786e2d103b38",
     "103b4866-13e7-4448-9c7c-97ac4e441e6a",
+    "18f14d4c-cf73-449a-b1ef-f27391962fb6",
     "1e3d7e69-9dc6-4e3f-839a-d91946a78330",
     "1ebfaf25-a27c-45ae-9c7f-089bf584f3ee",
     "21920058-0ead-4c83-929b-c1448c2b0684",
@@ -6011,9 +6017,9 @@
     "f595ded0-4440-47a5-b92b-efd7b1cd9ca8",
     "f9ea446e-3674-4d72-9f60-ca3944a212ab"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-30T16:05Z"
+   "opgehaald": "2026-12-01T23:05Z"
   },
   "onzelfstandig*": {
    "gezien": [
@@ -6049,9 +6055,9 @@
     "f44bd0d5-f1fc-4618-9725-014cbbda4508",
     "ff611639-511c-46b7-8d1c-9449087919af"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-30T16:05Z"
+   "opgehaald": "2026-12-01T23:05Z"
   },
   "opkoopbescherming": {
    "gezien": [
@@ -6086,9 +6092,9 @@
     "efea92d0-6c07-4fd6-bc11-d0e9a6121251",
     "f44bd0d5-f1fc-4618-9725-014cbbda4508"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-30T16:05Z"
+   "opgehaald": "2026-12-01T23:05Z"
   },
   "optoppen": {
    "gezien": [
@@ -6123,12 +6129,11 @@
     "f678f086-8acb-475e-96f0-1945c55e022a",
     "fa8d223a-8960-44f9-8893-cf20e1bb07ca"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-30T16:05Z"
+   "opgehaald": "2026-12-01T23:05Z"
   },
   "plint*": {
-   "fout": "Response ended prematurely",
    "gezien": [
     "06fb63ea-835e-409e-bdaa-63a651b9e60c",
     "09696c57-f290-4855-8eb7-e5d72a3745ac",
@@ -6141,6 +6146,7 @@
     "6dac50fc-b0fb-4d1f-a4da-f9441c0cc5ed",
     "7b8fbdf5-538f-47f9-9e61-b54fb0456482",
     "88d01759-a942-4852-a97a-94bafe89fe68",
+    "8d37a48d-09f5-4d25-8aec-581fa092d54b",
     "958e99ae-78b2-42c4-b6ca-b0d5ad27685d",
     "97a8c25d-c61f-4c60-8fd2-fcd22020002e",
     "987c3650-a426-4663-9d38-a6a2b421b520",
@@ -6161,9 +6167,9 @@
     "f44bd0d5-f1fc-4618-9725-014cbbda4508",
     "ff611639-511c-46b7-8d1c-9449087919af"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-29T13:43Z"
+   "opgehaald": "2026-12-01T23:05Z"
   },
   "short stay": {
    "gezien": [
@@ -6198,9 +6204,9 @@
     "edf18495-c1ae-4b68-9a38-cc711def7aff",
     "f76b50dc-b73e-4912-9fac-ca961ab41048"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-30T16:05Z"
+   "opgehaald": "2026-12-01T23:05Z"
   },
   "verkamer*": {
    "gezien": [
@@ -6236,9 +6242,9 @@
     "e32bab60-b90f-45f8-af97-dce24779a2b9",
     "eb7fa1ef-60aa-42aa-a877-6d8bc161535f"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-30T16:05Z"
+   "opgehaald": "2026-12-01T23:05Z"
   },
   "woningsplitsing": {
    "gezien": [
@@ -6273,9 +6279,9 @@
     "e4549580-2d98-4f20-9846-707747556d13",
     "ec28e311-398e-4d95-8dfb-58e6f38274b7"
    ],
-   "laatste_poging": "2026-11-30T16:05Z",
+   "laatste_poging": "2026-12-01T23:05Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-11-30T16:05Z"
+   "opgehaald": "2026-12-01T23:05Z"
   }
  },
  "zoeken_titels": [
