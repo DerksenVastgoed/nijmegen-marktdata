@@ -5021,6 +5021,18 @@
   "buurt": "Stadscentrum",
   "straat": "In De Betouwstraat"
  },
+ "indebetouwstraat19": {
+  "adres": "In de Betouwstraat 19",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   }
+  ],
+  "buurt": "Stadscentrum",
+  "straat": "In de Betouwstraat"
+ },
  "indebetouwstraat36": {
   "adres": "In de Betouwstraat 36",
   "bronnen": [
@@ -10564,6 +10576,18 @@
   ],
   "buurt": "Bottendaal",
   "straat": "van der Kempstraat"
+ },
+ "vandulckenstraat29": {
+  "adres": "van Dulckenstraat 29",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   }
+  ],
+  "buurt": "Bottendaal",
+  "straat": "van Dulckenstraat"
  },
  "vandulckenstraat39": {
   "adres": "van Dulckenstraat 39",
