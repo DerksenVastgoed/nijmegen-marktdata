@@ -3054,6 +3054,18 @@
   "buurt": "Hunnerberg",
   "straat": "Graadt van Roggenstraat"
  },
+ "graafsedwarsstraat60": {
+  "adres": "Graafsedwarsstraat 60",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   }
+  ],
+  "buurt": "Bottendaal",
+  "straat": "Graafsedwarsstraat"
+ },
  "graafsedwarsstraat71": {
   "adres": "de Graafsedwarsstraat 71",
   "bronnen": [

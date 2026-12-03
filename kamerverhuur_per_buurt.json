@@ -3,7 +3,7 @@
   "2023": 13,
   "2024": 1,
   "2025": 102,
-  "2026": 109
+  "2026": 110
  },
  "per_buurt": {
   "'t Acker": {
@@ -43,10 +43,10 @@
    "totaal": 46
   },
   "Bottendaal": {
-   "alleen_melding_of_besluit": 16,
+   "alleen_melding_of_besluit": 17,
    "alleen_vergunning": 62,
    "beide": 3,
-   "totaal": 81
+   "totaal": 82
   },
   "Brakkenstein": {
    "alleen_melding_of_besluit": 3,
