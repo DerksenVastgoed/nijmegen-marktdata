@@ -1,13 +1,13 @@
 {
- "vastgelegd": 1400,
- "met_zaaknummer": 533,
+ "vastgelegd": 1403,
+ "met_zaaknummer": 536,
  "uitkomsten": {
-  "geen uitspraak": 783,
+  "geen uitspraak": 785,
   "onbekend": 495,
-  "verleend": 122
+  "verleend": 123
  },
  "nu_ter_inzage": 79,
- "datum": "2026-12-02",
+ "datum": "2026-12-03",
  "doorlooptijden": [
   {
    "zaaknummer": "Z2026-00004767",
@@ -338,6 +338,12 @@
    "dagen": 380,
    "uitkomst": "verleend",
    "dagen_tov_verwacht": 324
+  },
+  {
+   "zaaknummer": "Z2025-00005853",
+   "dagen": 613,
+   "uitkomst": "verleend",
+   "dagen_tov_verwacht": 515
   }
  ],
  "mislukt": {}
