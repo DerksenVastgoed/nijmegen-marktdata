@@ -1,10 +1,10 @@
 # Planregels
 
-- links in bestemmingen.json: 71
-- deze ronde opgehaald: 16
+- links in bestemmingen.json: 237
+- deze ronde opgehaald: 160
 - mislukt: 0
 - nog te doen (tijd op): 0
-- artikelen in planregels.json: 77
+- artikelen in planregels.json: 237
 
 ## Titels
 
@@ -24,54 +24,192 @@
 - (geen titel): 12149776 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0000.BZKovi20Novi-3000/t_NL.IMRO.0000.BZKovi20Novi-3000.pdf`
 - Nationaal Water Programma: 792287 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0000.IMsv22NWP3PNZ-3000/d_NL.IMRO.0000.IMsv22NWP3PNZ-3000.html`
 - Programma Noordzee 2022-2027: 564655 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0000.IMsv22PNZNWP3-3000/d_NL.IMRO.0000.IMsv22PNZNWP3-3000.html`
+- Artikel 23 Leiding - Hoogspanningsverbinding: 4164 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_2.23.html`
+- Artikel 26 Waarde - Archeologie 3: 7035 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_2.26.html`
+- Artikel 30 Waterstaat - Waterstaatkundige functie: 4217 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_2.30.html`
+- Artikel 5 Bedrijf - Electriciteitscentrale: 5029 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_2.5.html`
+- Artikel 8 Bedrijventerrein - 1: 8290 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_2.8.html`
+- Artikel 9 Bedrijventerrein - 2: 9373 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_2.9.html`
+- Artikel 34 Algemene aanduidingsregels: 5157 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_3.34.html`
+- Nijmegen Kanaalhavens: 371 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/r_NL.IMRO.0268.BP10000-VG02_index.html`
+- Nijmegen Kanaalhavens: 478 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP10000-VG02/t_NL.IMRO.0268.BP10000-VG02_index.html`
+- Artikel 11 Kantoor: 2821 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.11.html`
+- Artikel 13 Maatschappelijk - Religie: 3745 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.13.html`
+- Artikel 17 Verkeer: 4014 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.17.html`
 - Nijmegen Oost: 5780 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.19.html`
 - Nijmegen Oost: 7337 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.21.html`
 - Nijmegen Oost: 4585 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.22.html`
 - Nijmegen Oost: 6216 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.3.html`
+- Artikel 4 Bedrijf - Nutsvoorziening: 4816 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.4.html`
+- Artikel 6 Detailhandel: 3415 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.6.html`
+- Artikel 7 Gemengd: 5340 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.7.html`
 - Nijmegen Oost: 7703 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.8.html`
 - Nijmegen Oost: 7526 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_2.9.html`
 - Nijmegen Oost: 1137 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_3.26.html`
 - Nijmegen Oost: 352 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/r_NL.IMRO.0268.BP13000-VG01_index.html`
 - Nijmegen Oost: 431 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13000-VG01/t_NL.IMRO.0268.BP13000-VG01_index.html`
+- Artikel 1 Begrippen: 60465 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13001-VG02/r_NL.IMRO.0268.BP13001-VG02.html`
+- Nijmegen Oost - 1 (Ubbergseveldweg-Kopseweg): 60909 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13001-VG02/t_NL.IMRO.0268.BP13001-VG02.html`
+- Artikel 1 Begrippen: 50161 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13003-VG02/r_NL.IMRO.0268.BP13003-VG02.html`
+- Nijmegen Oost - 3 (Opusgebouw): 82857 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13003-VG02/t_NL.IMRO.0268.BP13003-VG02.html`
+- Artikel 1 Begrippen: 53067 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13004-VG01/r_NL.IMRO.0268.BP13004-VG01.html`
+- Nijmegen Oost - 4 (Hugo de Grootstraat 41, Basisschool de Buut): 76141 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13004-VG01/t_NL.IMRO.0268.BP13004-VG01.html`
+- Artikel 1 Begrippen: 54181 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13009-VG01/r_NL.IMRO.0268.BP13009-VG01.html`
+- Nijmegen Oost - 9 (Tooropstraat 117-123): 88540 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13009-VG01/t_NL.IMRO.0268.BP13009-VG01.html`
+- Artikel 1 Begrippen: 48755 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13010-VG01/r_NL.IMRO.0268.BP13010-VG01.html`
+- Artikel 3.37. Bereikbaarheid bouwwerk voor hulpdiensten:: 60009 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13010-VG01/t_NL.IMRO.0268.BP13010-VG01.html`
+- Artikel 1 Begrippen: 73240 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13012-VG01/r_NL.IMRO.0268.BP13012-VG01.html`
+- Nijmegen Oost - 12 (Berg en Dalseweg 293 -295): 118706 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP13012-VG01/t_NL.IMRO.0268.BP13012-VG01.html`
+- Artikel 3 Gemengd - 1: 3457 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP2006-OH01/r_NL.IMRO.0268.BP2006-OH01_2.3.html`
+- Artikel 11 Milieuzone - Grondwaterbeschermingsgebied: 2655 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP2006-OH01/r_NL.IMRO.0268.BP2006-OH01_3.11.html`
+- Nijmegen Midden - 6 (St. Annastraat 376): 388 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP2006-OH01/r_NL.IMRO.0268.BP2006-OH01_index.html`
+- Nijmegen Midden - 6 (St. Annastraat 376): 27613 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP2006-OH01/t_NL.IMRO.0268.BP2006-OH01_index.html`
+- Artikel 4 Gemengd: 3123 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3006-OH01/r_NL.IMRO.0268.BP3006-OH01_2.4.html`
+- Artikel 7 Wonen: 4724 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3006-OH01/r_NL.IMRO.0268.BP3006-OH01_2.7.html`
+- Artikel 8 Waarde - Archeologie: 7382 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3006-OH01/r_NL.IMRO.0268.BP3006-OH01_2.8.html`
+- Artikel 16 Milieuzone - Grondwaterbeschermingsgebied: 2704 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3006-OH01/r_NL.IMRO.0268.BP3006-OH01_3.16.html`
+- Nijmegen Oud West - 6 (Omgeving Sperwerstraat en Voorstadslaan): 434 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3006-OH01/r_NL.IMRO.0268.BP3006-OH01_index.html`
+- Nijmegen Oud West - 6 (Omgeving Sperwerstraat en Voorstadslaan): 39556 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3006-OH01/t_NL.IMRO.0268.BP3006-OH01_index.html`
+- Artikel 3 Gemengd - 1: 4077 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3011-OH01/r_NL.IMRO.0268.BP3011-OH01_2.3.html`
+- Artikel 4 Maatschappelijk: 3210 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3011-OH01/r_NL.IMRO.0268.BP3011-OH01_2.4.html`
+- Artikel 5 Waarde - Archeologie 3: 8433 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3011-OH01/r_NL.IMRO.0268.BP3011-OH01_2.5.html`
+- Nijmegen Oud West - 11 (Voorzieningenhart Waterkwartier - De Biezen): 467 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3011-OH01/r_NL.IMRO.0268.BP3011-OH01_index.html`
+- Nijmegen Oud West - 11 (Voorzieningenhart Waterkwartier - De Biezen): 514 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP3011-OH01/t_NL.IMRO.0268.BP3011-OH01_index.html`
+- Artikel 1 Begrippen: 113394 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37000-VG01/r_NL.IMRO.0268.BP37000-VG01.html`
+- Nijmegen Mercuriuspark: 228855 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37000-VG01/t_NL.IMRO.0268.BP37000-VG01.html`
+- Nijmegen NYMA: 42411 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37500-VG01/b_NL.IMRO.0268.BP37500-VG01_rb.html`
+- Nijmegen NYMA: 1587 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37500-VG01/b_NL.IMRO.0268.BP37500-VG01_tb.html`
+- Artikel 1 Begrippen: 90060 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37500-VG01/r_NL.IMRO.0268.BP37500-VG01.html`
+- Nijmegen NYMA: 252468 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP37500-VG01/t_NL.IMRO.0268.BP37500-VG01.html`
+- Artikel 1 Begrippen: 103092 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP41W60-VG01/r_NL.IMRO.0268.BP41W60-VG01.html`
+- Artikel 3.3.1 van de regels is toegevoegd. Hierin is geregeld dat ondergeschikte detailhandel mogelijk is, mits de betreffende detailhandelsactiviteit een directe relatie heeft met de hoofdactiviteit maar daaraan ondergeschikt is en dat ondergeschikte detailhandel voor groothandelsbedrijven niet mogelijk is voor de zogenaamde foodcategorieën.: 73182 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP41W60-VG01/t_NL.IMRO.0268.BP41W60-VG01.html`
+- Artikel 3 Gemengd: 5398 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP49W25-OH01/r_NL.IMRO.0268.BP49W25-OH01_2.3.html`
+- Artikel 4 Waarde - Archeologie 3: 8046 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP49W25-OH01/r_NL.IMRO.0268.BP49W25-OH01_2.4.html`
+- Nijmegen-Oost 25 (Tooropstraat 139-141-143): 395 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP49W25-OH01/r_NL.IMRO.0268.BP49W25-OH01_index.html`
+- Nijmegen-Oost 25 (Tooropstraat 139-141-143): 497 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP49W25-OH01/t_NL.IMRO.0268.BP49W25-OH01_index.html`
 - Nijmegen Centrum - Binnenstad: 11483 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.10.html`
 - Nijmegen Centrum - Binnenstad: 10381 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.11.html`
 - Nijmegen Centrum - Binnenstad: 10475 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.12.html`
+- Artikel 13 Gemengd - 6: 6920 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.13.html`
+- Artikel 14 Gemengd - 7: 8256 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.14.html`
+- Artikel 15 Groen: 3509 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.15.html`
+- Artikel 16 Horeca: 3871 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.16.html`
+- Artikel 17 Kantoor: 3573 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.17.html`
+- Artikel 18 Maatschappelijk: 4554 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.18.html`
+- Artikel 20 Verkeer: 5684 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.20.html`
 - Nijmegen Centrum - Binnenstad: 7067 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.22.html`
+- Artikel 23 Leiding - Riool: 3114 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.23.html`
 - Nijmegen Centrum - Binnenstad: 7050 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.25.html`
 - Nijmegen Centrum - Binnenstad: 4561 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.26.html`
 - Nijmegen Centrum - Binnenstad: 4582 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.27.html`
 - Nijmegen Centrum - Binnenstad: 2108 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.28.html`
+- Artikel 4 Centrum: 4827 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.4.html`
+- Artikel 5 Cultuur en Ontspanning: 4898 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.5.html`
+- Artikel 7 Detailhandel: 4131 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.7.html`
 - Nijmegen Centrum - Binnenstad: 5881 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.8.html`
 - Nijmegen Centrum - Binnenstad: 8399 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_2.9.html`
 - Nijmegen Centrum - Binnenstad: 3444 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_3.33.html`
 - Nijmegen Centrum - Binnenstad: 386 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/r_NL.IMRO.0268.BP5000-VG01_index.html`
 - Nijmegen Centrum - Binnenstad: 516 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5000-VG01/t_NL.IMRO.0268.BP5000-VG01_index.html`
+- Artikel 1 Begrippen: 104565 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5003-VG01/r_NL.IMRO.0268.BP5003-VG01.html`
+- Nijmegen Centrum - Binnenstad - 3 (Stratemakerstoren): 123593 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5003-VG01/t_NL.IMRO.0268.BP5003-VG01.html`
+- Artikel 1 Begrippen: 60258 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5007-VG01/r_NL.IMRO.0268.BP5007-VG01.html`
+- Nijmegen Centrum - Binnenstad - 7 (Oranjesingel 72): 65270 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5007-VG01/t_NL.IMRO.0268.BP5007-VG01.html`
+- Artikel 1 Begrippen: 70184 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5008-VG01/r_NL.IMRO.0268.BP5008-VG01.html`
+- Nijmegen Centrum - Binnenstad - 8: 76429 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5008-VG01/t_NL.IMRO.0268.BP5008-VG01.html`
+- Nijmegen Centrum - Binnenstad - 15 (optopping appartementen, voormalig VenD pand): 1773 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5015-VG01/b_NL.IMRO.0268.BP5015-VG01_tb.html`
+- Artikel 1 Begrippen: 80016 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5015-VG01/r_NL.IMRO.0268.BP5015-VG01.html`
+- Artikel 6.2.1 Bro noemt de bouwplannen waarvoor de gemeenteraad op grond van artikel 6.12 lid 1 Wro een exploitatieplan moet vaststellen. Een van de categorieën is de bouw van een of meer woningen. Met de bouw van zes woningen is het project is dan ook zo'n bouwplan.: 163258 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5015-VG01/t_NL.IMRO.0268.BP5015-VG01.html`
+- Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage): 1706 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG01/b_NL.IMRO.0268.BP5016-VG01_tb.html`
+- Artikel 1 Begrippen: 87094 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG01/r_NL.IMRO.0268.BP5016-VG01.html`
+- Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage): 163204 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG01/t_NL.IMRO.0268.BP5016-VG01.html`
+- Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage): 1768 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG02/b_NL.IMRO.0268.BP5016-VG02_tb.html`
+- Artikel 1 Begrippen: 87607 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG02/r_NL.IMRO.0268.BP5016-VG02.html`
+- Nijmegen Centrum - Binnenstad - 16 (Molenpoortpassage): 196663 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5016-VG02/t_NL.IMRO.0268.BP5016-VG02.html`
+- Artikel 11 Groen: 3443 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.11.html`
+- Artikel 12 Horeca: 3633 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.12.html`
+- Artikel 13 Kantoor: 3807 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.13.html`
+- Artikel 14 Maatschappelijk: 4213 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.14.html`
+- Artikel 16 Verkeer: 6450 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.16.html`
 - Nijmegen Centrum - Stationsomgeving: 6400 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.17.html`
+- Artikel 19 Waarde - Archeologie 2: 7414 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.19.html`
 - Nijmegen Centrum - Stationsomgeving: 7062 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.20.html`
 - Nijmegen Centrum - Stationsomgeving: 4565 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.21.html`
+- Artikel 22 Waarde - Cultuurhistorie 2: 4586 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.22.html`
+- Artikel 4 Cultuur en Ontspanning: 4097 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.4.html`
+- Artikel 5 Detailhandel: 3893 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.5.html`
+- Artikel 6 Gemengd - 1: 5540 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.6.html`
 - Nijmegen Centrum - Stationsomgeving: 7153 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.7.html`
+- Artikel 8 Gemengd - 4: 8829 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.8.html`
+- Artikel 9 Gemengd - 8: 5876 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_2.9.html`
 - Nijmegen Centrum - Stationsomgeving: 4358 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_3.27.html`
 - Nijmegen Centrum - Stationsomgeving: 398 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/r_NL.IMRO.0268.BP5500-VG01_index.html`
 - Nijmegen Centrum - Stationsomgeving: 484 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5500-VG01/t_NL.IMRO.0268.BP5500-VG01_index.html`
+- Artikel 1 Begrippen: 128162 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5501-VG01/r_NL.IMRO.0268.BP5501-VG01.html`
+- Nijmegen Centrum - Stationsomgeving - 1 (Stationsplein 12-23): 147497 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP5501-VG01/t_NL.IMRO.0268.BP5501-VG01.html`
+- Artikel 3 Gemengd - 1: 4549 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP63W14-OH01/r_NL.IMRO.0268.BP63W14-OH01_2.3.html`
+- Heyendaal 1977 - 14 (Groenewoudseweg nabij nr. 313): 434 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP63W14-OH01/r_NL.IMRO.0268.BP63W14-OH01_index.html`
+- Heyendaal 1977 - 14 (Groenewoudseweg nabij nr. 313): 443 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP63W14-OH01/t_NL.IMRO.0268.BP63W14-OH01_index.html`
+- Artikel 10 Maatschappelijk: 3966 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.10.html`
+- Artikel 11 Recreatie: 2539 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.11.html`
+- Artikel 14 Verkeer: 2692 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.14.html`
 - Nijmegen Bottendaal Galgenveld: 5052 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.16.html`
 - Nijmegen Bottendaal Galgenveld: 8241 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.17.html`
 - Nijmegen Bottendaal Galgenveld: 7639 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.18.html`
 - Nijmegen Bottendaal Galgenveld: 4574 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.19.html`
+- Artikel 3 Bedrijf: 4147 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.3.html`
 - Nijmegen Bottendaal Galgenveld: 4186 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.5.html`
 - Nijmegen Bottendaal Galgenveld: 10097 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.6.html`
+- Artikel 8 Horeca: 3601 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.8.html`
+- Artikel 9 Kantoor: 2882 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_2.9.html`
 - Nijmegen Bottendaal Galgenveld: 3021 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_3.23.html`
 - Nijmegen Bottendaal Galgenveld: 404 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/r_NL.IMRO.0268.BP7000-VG02_index.html`
 - Nijmegen Bottendaal Galgenveld: 652 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7000-VG02/t_NL.IMRO.0268.BP7000-VG02_index.html`
+- Artikel 5 Wonen: 2618 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7001-VG01/r_NL.IMRO.0268.BP7001-VG01_2.5.html`
+- Nijmegen Bottendaal Galgenveld - 1 (Studentenkerk professor van Weliestraat): 457 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7001-VG01/r_NL.IMRO.0268.BP7001-VG01_index.html`
+- Nijmegen Bottendaal Galgenveld - 1 (Studentenkerk professor van Weliestraat): 520 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7001-VG01/t_NL.IMRO.0268.BP7001-VG01_index.html`
+- Artikel 1 Begrippen: 64155 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7004-VG01/r_NL.IMRO.0268.BP7004-VG01.html`
+- Nijmegen Bottendaal Galgenveld - 4 (hoek Groesbeekseweg-Heyendaalseweg): 87642 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7004-VG01/t_NL.IMRO.0268.BP7004-VG01.html`
+- Artikel 1 Begrippen: 59704 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7005-VG01/r_NL.IMRO.0268.BP7005-VG01.html`
+- Nijmegen Bottendaal Galgenveld - 5 (Groesbeekseweg 146): 79453 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7005-VG01/t_NL.IMRO.0268.BP7005-VG01.html`
+- Artikel 1 Begrippen: 53352 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7006-VG01/r_NL.IMRO.0268.BP7006-VG01.html`
+- Nijmegen Bottendaal Galgenveld - 6 (Molukkenstraat): 108214 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7006-VG01/t_NL.IMRO.0268.BP7006-VG01.html`
+- Artikel 1 Begrippen: 46389 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7007-VG01/r_NL.IMRO.0268.BP7007-VG01.html`
+- Nijmegen Bottendaal Galgenveld - 7 (Van Slichtenhorststraat 91-93): 110779 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP7007-VG01/t_NL.IMRO.0268.BP7007-VG01.html`
+- Artikel 1 Begrippen: 121359 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8002-VG01/r_NL.IMRO.0268.BP8002-VG01.html`
+- Nijmegen Waalfront - 2 (Brugkwartier): 288092 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8002-VG01/t_NL.IMRO.0268.BP8002-VG01.html`
+- Nijmegen Waalfront - 3 (Dijkkwartier): 441 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8003-VG01/b_NL.IMRO.0268.BP8003-VG01_rb.html`
+- Nijmegen Waalfront - 3 (Dijkkwartier): 1198 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8003-VG01/b_NL.IMRO.0268.BP8003-VG01_tb.html`
+- Artikel 1 Begrippen: 51383 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8003-VG01/r_NL.IMRO.0268.BP8003-VG01.html`
+- Nijmegen Waalfront - 3 (Dijkkwartier): 142675 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8003-VG01/t_NL.IMRO.0268.BP8003-VG01.html`
+- Artikel 1 Begrippen: 18646 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8004-VG01/r_NL.IMRO.0268.BP8004-VG01.html`
+- Nijmegen Waalfront - 4 (parkwonen Fort Krayenhoff): 129003 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8004-VG01/t_NL.IMRO.0268.BP8004-VG01.html`
+- Nijmegen Waalfront - 5 (Ulpia en Fabrica): 26698 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8005-VG01/b_NL.IMRO.0268.BP8005-VG01_rb.html`
+- Nijmegen Waalfront - 5 (Ulpia en Fabrica): 1846 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8005-VG01/b_NL.IMRO.0268.BP8005-VG01_tb.html`
+- Artikel 1 Begrippen: 106191 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8005-VG01/r_NL.IMRO.0268.BP8005-VG01.html`
+- Artikel 2.14, lid 2: Een bestemmingsplan maakt de vestiging van een supermarkt alleen mogelijk binnen: 246258 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP8005-VG01/t_NL.IMRO.0268.BP8005-VG01.html`
+- Artikel 10 Horeca: 3538 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.10.html`
+- Artikel 11 Maatschappelijk: 4312 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.11.html`
+- Artikel 12 Maatschappelijk - Begraafplaats: 3967 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.12.html`
 - Nijmegen Groenewoud Kwakkenberg: 5698 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.17.html`
+- Artikel 18 Wonen - 1: 7193 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.18.html`
 - Nijmegen Groenewoud Kwakkenberg: 6764 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.21.html`
+- Artikel 22 Waarde - Archeologie 3: 6581 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.22.html`
+- Artikel 23 Waarde - Natuur en Landschap: 4712 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.23.html`
+- Artikel 3 Bedrijf: 4766 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.3.html`
+- Artikel 7 Gemengd: 8264 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_2.7.html`
 - Nijmegen Groenewoud Kwakkenberg: 390 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/r_NL.IMRO.0268.BP9000-VG02_index.html`
 - Nijmegen Groenewoud Kwakkenberg: 424 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BP9000-VG02/t_NL.IMRO.0268.BP9000-VG02_index.html`
 - Nijmegen Zuid 2017: 191338 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa1000-VG01/r_NL.IMRO.0268.BPa1000-VG01.html`
 - Nijmegen Zuid 2017: 276336 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa1000-VG01/t_NL.IMRO.0268.BPa1000-VG01.html`
 - Nijmegen Midden 2015: 182684 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa2000-VG01/r_NL.IMRO.0268.BPa2000-VG01.html`
 - Nijmegen Midden 2015: 309519 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa2000-VG01/t_NL.IMRO.0268.BPa2000-VG01.html`
+- Artikel 1 Begrippen: 68698 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa2002-VG01/r_NL.IMRO.0268.BPa2002-VG01.html`
+- Nijmegen Midden 2015 - 2 (Veldstraat 4): 85739 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa2002-VG01/t_NL.IMRO.0268.BPa2002-VG01.html`
 - Nijmegen Oud West 2015: 184654 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa3000-VG01/r_NL.IMRO.0268.BPa3000-VG01.html`
 - Nijmegen Oud West 2015: 307350 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa3000-VG01/t_NL.IMRO.0268.BPa3000-VG01.html`
+- Artikel 1 Begrippen: 120175 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa3006-VG01/r_NL.IMRO.0268.BPa3006-VG01.html`
+- Nijmegen Oud West 2015 - 6 (Batava Boterfabriek): 122739 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.BPa3006-VG01/t_NL.IMRO.0268.BPa3006-VG01.html`
 - Facetbestemmingsplan Archeologie 2023: 64296 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.FBPArcheologie2023-VG01/r_NL.IMRO.0268.FBPArcheologie2023-VG01.html`
 - Facetbestemmingsplan Archeologie 2023: 69145 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.FBPArcheologie2023-VG01/t_NL.IMRO.0268.FBPArcheologie2023-VG01.html`
 - Facetbestemmingsplan Kamerverhuur: 8690 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.FBPKamerverhuur-VG01/r_NL.IMRO.0268.FBPKamerverhuur-VG01.html`
@@ -80,8 +218,30 @@
 - Facetbestemmingsplan Molenbiotoop: 44537 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.FBPMolenbiotoop-VG01/t_NL.IMRO.0268.FBPMolenbiotoop-VG01.html`
 - Facetbestemmingsplan Parkeren: 6262 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.FBPParkeren-VG01/r_NL.IMRO.0268.FBPParkeren-VG01.html`
 - Facetbestemmingsplan Parkeren: 11171 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.0268.FBPParkeren-VG01/t_NL.IMRO.0268.FBPParkeren-VG01.html`
+- (geen titel): 5017251 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/t_NL.IMRO.02680000428-0001.pdf`
+- Stadsbrug: 365 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/v_NL.IMRO.02680000428-0001.html`
+- Artikel 3 Bedrijf (B): 5550 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/v_NL.IMRO.02680000428-0001_art03.html`
+- Artikel 6 Gemengd (GD): 6376 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/v_NL.IMRO.02680000428-0001_art06.html`
+- Artikel 12 Hoogspanningsleiding (dubbelbestemming): 1990 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/v_NL.IMRO.02680000428-0001_art12.html`
+- (geen titel): 1361901 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.02680000428-/vb_NL.IMRO.02680000428-0001.pdf`
 - (geen titel): 3451943 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/t_NL.IMRO.026800008000-.pdf`
 - Nijmegen Waalfront: 6734 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-.html`
 - Nijmegen Waalfront: 3166 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art05.html`
+- Artikel 7. Gemengd - Bakens (GD-B): 3276 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art07.html`
+- Artikel 8. Gemengd - Dijkhoven (GD-D): 3839 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art08.html`
+- Artikel 9. Gemengd - Fortlandschap (GD-Fl): 4012 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art09.html`
+- Artikel 10. Gemengd - Handelskade (GD-H): 5231 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art10.html`
+- Artikel 12. Artikel 12. Gemengd - Quartier Romain (GD-Q): 4912 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art12.html`
+- Artikel 13. Gemengd - Waalhaeve (GD-W): 2771 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art13.html`
+- Artikel 14. Groen - Park - bakens (G-Pb): 2173 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art14.html`
+- Artikel 15. Groen - Park - eiland (G-Pe): 2759 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art15.html`
+- Artikel 16. Groen - Park - fort (G-Pf): 1868 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art16.html`
+- Artikel 18. Groen (G): 1380 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art18.html`
+- Artikel 19. Verkeer (V): 2125 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art19.html`
+- Artikel 20. Verkeer - spoorweg (V-S): 2736 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art20.html`
+- Artikel 22. Water - kering (WA-K) dubbelbestemming: 2618 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art22.html`
+- Artikel 23. Water - rivierzone WA-R) dubbelbestemming: 3048 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art23.html`
+- Artikel 24. Maatschappelijk - Grondwaterbeschermingsgebied (M-Gwb) dubbelbestemming: 4189 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art24.html`
 - Nijmegen Waalfront: 2355 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art25.html`
+- Artikel 28. Straalpad: 1734 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/v_NL.IMRO.026800008000-_art28.html`
 - (geen titel): 584464 tekens, `https://ruimtelijkeplannen.nl/documents/NL.IMRO.026800008000-/vb_NL.IMRO.026800008000-.pdf`
