@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-04T08:21:55+00:00",
+ "opgehaald": "2026-12-04T21:36:31+00:00",
  "vanaf": "2026-11-04",
  "bron": "https://repository.overheid.nl/sru",
  "records": [
@@ -8,6 +8,18 @@
    "datum": "2026-12-04",
    "type": "verkeersbesluit of -mededeling",
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-565463.html"
+  },
+  {
+   "titel": "Vergunning verleend - evenementenvergunning - Nijmeegse Winterweken incl Winterburg - 10 december 2026 tot en met 3 januari 2027 - Centrumstraten van Nijmegen inclusief Kronenburgerpark te Nijmegen",
+   "datum": "2026-12-04",
+   "type": "andere beschikking",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566417.html"
+  },
+  {
+   "titel": "Vergunning verleend - evenementenvergunning - Debbie's Winterfest  - 11 en 12 december 2026 - Waalplein te Nijmegen",
+   "datum": "2026-12-04",
+   "type": "andere beschikking",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566478.html"
   },
   {
    "titel": "Melding voor het verwijderen van asbest (particulier) op de locatie Pastoor Nevestraat 14 te Nijmegen zaaknummer Z26MA.2605",
@@ -34,6 +46,12 @@
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-564880.html"
   },
   {
+   "titel": "Kennisgeving termijnverlenging Z2026-00003678, De Hoefkamp 1136, 1138, 1140, 1142, 1160, 1164, Nijmegen",
+   "datum": "2026-12-04",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566595.html"
+  },
+  {
    "titel": "Intrekking verzoek voor het kappen van bomen, aan naast de Oude Dukenburgseweg, Nijmegen",
    "datum": "2026-12-04",
    "type": "omgevingsvergunning",
@@ -58,6 +76,12 @@
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-565259.html"
   },
   {
+   "titel": "Besluit voor het gedeeltelijk onderkelderen van een bestaande woning, aan Pater Brugmanstraat 88, 6522ER Nijmegen",
+   "datum": "2026-12-04",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566500.html"
+  },
+  {
    "titel": "Besluit voor Het aanleggen van middenspanningskabels voor het netverzwaringstraject, aan Bijsterhuizen, Wijchenseweg, Mulderskamp, Woeziksestraat, Nijmegen/Wijchen",
    "datum": "2026-12-04",
    "type": "omgevingsvergunning",
@@ -76,10 +100,34 @@
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-565177.html"
   },
   {
+   "titel": "Aanvraag omgevingsvergunning voor het plaatsen van twee voordeuren aan Grote Markt 17, 6511KA Nijmegen",
+   "datum": "2026-12-04",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566559.html"
+  },
+  {
    "titel": "Aanvraag omgevingsvergunning voor het legaliseren van het gebruik van twee panden t.b.v. zorgwonen, aan Zwanenveld 3019 en 3021, 6538ZV Nijmegen",
    "datum": "2026-12-04",
    "type": "omgevingsvergunning",
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-564566.html"
+  },
+  {
+   "titel": "Aanvraag bouwobjectenvergunning voor 'Plaatsen bouwobjecten tegenover Parkweg 1 te Nijmegen van 11-01-27 t/m 14-05-27'",
+   "datum": "2026-12-04",
+   "type": "andere vergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566894.html"
+  },
+  {
+   "titel": "Aanvraag bouwobjectenvergunning voor 'Plaatsen bouwobjecten aan van Herveltplaats 5 te Nijmegen van 19-12-26 t/m 18-06-27'",
+   "datum": "2026-12-04",
+   "type": "andere vergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566918.html"
+  },
+  {
+   "titel": "Aanvraag bouwobjectenvergunning voor 'Plaatsen bouwobjecten aan de Heyendaalseweg 103 te Nijmegen van 11-01-27 t/m 19-04-27'",
+   "datum": "2026-12-04",
+   "type": "andere vergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-566906.html"
   },
   {
    "titel": "Vergunning verleend - wijziging leidinggevende alcoholvergunning Café Eten en Drinken Nijmegen - Groesbeeksedwarsweg 305 te Nijmegen",
