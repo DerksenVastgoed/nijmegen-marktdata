@@ -861,7 +861,7 @@
  },
  "CVDR752069_1": {
   "bron": "gemeente",
-  "geldig_tot": "",
+  "geldig_tot": "2027-01-01",
   "geldig_vanaf": "2026-01-01",
   "gewijzigd": "2026-01-01",
   "term": "rioolheffing",
@@ -871,7 +871,7 @@
  },
  "CVDR752071_1": {
   "bron": "gemeente",
-  "geldig_tot": "",
+  "geldig_tot": "2027-01-01",
   "geldig_vanaf": "2026-01-01",
   "gewijzigd": "2026-01-01",
   "term": "afvalstoffenheffing",
@@ -891,7 +891,7 @@
  },
  "CVDR752072_2": {
   "bron": "gemeente",
-  "geldig_tot": "",
+  "geldig_tot": "2027-01-01",
   "geldig_vanaf": "2026-03-11",
   "gewijzigd": "2026-03-11",
   "term": "leges",
@@ -901,7 +901,7 @@
  },
  "CVDR752073_1": {
   "bron": "gemeente",
-  "geldig_tot": "",
+  "geldig_tot": "2027-01-01",
   "geldig_vanaf": "2026-01-01",
   "gewijzigd": "2026-01-01",
   "term": "onroerende",
