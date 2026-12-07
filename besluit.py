@@ -99,6 +99,66 @@ RE_VERWACHT = re.compile(
 ANDERS = ("weigerde", "geweigerd", "wijzen wij af", "afgewezen",
           "buiten behandeling", "ingetrokken", "van rechtswege")
 
+# DE STATUS IN DE TITEL, VAN VOOR DE NIEUWE OMGEVINGSWET.
+#
+# Tot in 2023 schreef Nijmegen de afloop achter in de titel: "Adagiostraat 63
+# Nijmegen: plaatsen van een dakkapel - omgevingsvergunning - Geen vergunning
+# nodig". Dat is het eigen statusveld van de gemeente, en het weegt dus
+# zwaarder dan een woord in de lopende tekst.
+#
+# WAAROM (7 december 2026). Van de 790 publicaties met zo'n titel stonden er
+# 480 op "onbekend", allemaal door het woord "geweigerd" in de vaste tekst,
+# terwijl de titel er 224 "Vergunning verleend" en 14 "Vergunning geweigerd"
+# noemde. Zo telden wij geen enkele weigering, terwijl de titel er veertien
+# gaf. De lijst hieronder is afgelezen van alle 790 titels in het archief op 7
+# december; een status die er niet in staat, verandert niets.
+#
+# Een fase (aanvraag ontvangen, termijn verlengd) is geen afloop: daar is nog
+# niets besloten, dus geen uitkomst, ook geen "onbekend".
+STATUS_TITEL = {
+    "vergunning verleend": "verleend",
+    "van rechtswege verleend": "verleend",
+    "vergunning geweigerd": "geweigerd",
+    "aanvraag buiten behandeling gesteld": "buiten behandeling",
+    "geen vergunning nodig": "geen vergunning nodig",
+    "maatwerkvoorschriften gesteld": "maatwerkvoorschriften gesteld",
+    "aanvraag ontvangen": "",
+    "melding ontvangen": "",
+    "beslistermijn verlengd": "",
+    "ontwerpbesluit genomen": "",
+    "aanvraag maatwerkvoorschriften ontvangen": "",
+}
+
+
+def status_uit_titel(titel):
+    """
+    (status, uitkomst) uit het laatste deel van een oude titel, of None als
+    de titel geen bekende status heeft. uitkomst is leeg bij een fase.
+    """
+    if " - " not in (titel or ""):
+        return None
+    staart = titel.rsplit(" - ", 1)[-1].strip()
+    if staart.lower() not in STATUS_TITEL:
+        return None
+    return staart, STATUS_TITEL[staart.lower()]
+
+
+def met_titel(velden, titel):
+    """
+    De velden uit de tekst, bijgesteld met de status uit de titel als die er
+    is. Een nieuw woordenboek; de velden uit de tekst blijven zoals ze waren
+    als de titel niets zegt.
+    """
+    v = dict(velden)
+    st = status_uit_titel(titel)
+    if st is None:
+        return v
+    v["status_titel"] = st[0]
+    v["uitkomst"] = st[1]
+    v["uitkomst_reden"] = "titel" if st[1] else ""
+    return v
+
+
 MAANDEN = {"januari": 1, "februari": 2, "maart": 3, "april": 4, "mei": 5,
            "juni": 6, "juli": 7, "augustus": 8, "september": 9,
            "oktober": 10, "november": 11, "december": 12}
@@ -537,6 +597,28 @@ def proef():
           "splitsen van een woning naar twee zelfstandige appartementen")
     check("de kern van een besluittitel", kern_van(_b["titel"]),
           "splitsen van de woning in 2 zelfstandige appartementen")
+
+    # STATUS IN DE TITEL. Echte titels uit het archief: de status wint van
+    # "onbekend" uit de tekst, een fase wist "onbekend", en een nieuwe titel
+    # zonder status laat de tekst ongemoeid.
+    _onb = {"uitkomst": "onbekend", "signalen": "geweigerd"}
+    check("de titel noemt de vergunning verleend",
+          met_titel(_onb, "Ahornstraat 7 Nijmegen: plaatsen van een dakkapel "
+                    "- omgevingsvergunning - Vergunning verleend")["uitkomst"],
+          "verleend")
+    check("de titel noemt de vergunning geweigerd",
+          met_titel(_onb, "x - omgevingsvergunning - Vergunning geweigerd")
+          ["uitkomst"], "geweigerd")
+    check("een fase in de titel laat onbekend staan",
+          met_titel(_onb, "Adagiostraat 63 Nijmegen: plaatsen van een dakkapel "
+                    "- omgevingsvergunning - Aanvraag ontvangen")["uitkomst"], "")
+    check("een titel zonder status verandert de uitkomst",
+          met_titel({"uitkomst": "verleend"}, "Besluit voor geschakelde "
+                    "woning: realiseren dakopbouw, aan Aldenhaagstraat 32, "
+                    "6535MZ Nijmegen")["uitkomst"], "verleend")
+    check("een onbekende staart telt als status",
+          status_uit_titel("x - NIET REGULIER, aan Berg en Dalseweg 40, "
+                           "6521JJ Nijmegen"), None)
 
     print(f"Proef besluit: {len(fouten)} fouten", file=sys.stderr)
     for f in fouten:

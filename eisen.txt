@@ -862,3 +862,16 @@ waarom: 7 december 2026. De brief wil laten zien hoeveel meter er boven
   want nog_doen keek alleen of er een meting was.
 proef: bag3d:een meting met oude velden wordt niet opnieuw gevraagd; bag3d:bij samenvoegen wint een oude meting van een nieuwe; bag3d:het hoogste en laagste dakpunt worden niet opgehaald
 soort: gegevens
+---
+eis: Staat de afloop in de titel van een publicatie ("- Vergunning
+  verleend", "- Vergunning geweigerd"), dan is dat de uitkomst, en niet een
+  woord uit de lopende tekst. Een fase in de titel ("- Aanvraag ontvangen")
+  is geen uitkomst, ook geen "onbekend". Elke ronde past dit toe op alles wat
+  al vastligt, zonder iets op te halen.
+waarom: 7 december 2026. Van de 790 publicaties met een status in de titel
+  stonden er 480 op "onbekend" door het woord "geweigerd" in de vaste tekst.
+  De titels noemden 224 keer "Vergunning verleend" en 14 keer "Vergunning
+  geweigerd"; wij telden nul weigeringen. Na de wijziging: 351 verleend, 14
+  geweigerd, 15 onbekend.
+proef: besluit:de titel noemt de vergunning verleend; besluit:de titel noemt de vergunning geweigerd; besluit:een fase in de titel laat onbekend staan; besluit:een titel zonder status verandert de uitkomst
+soort: gegevens
