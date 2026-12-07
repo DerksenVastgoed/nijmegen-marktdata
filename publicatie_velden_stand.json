@@ -2,9 +2,13 @@
  "vastgelegd": 1408,
  "met_zaaknummer": 541,
  "uitkomsten": {
-  "geen uitspraak": 787,
-  "onbekend": 495,
-  "verleend": 126
+  "geen uitspraak": 982,
+  "verleend": 351,
+  "geen vergunning nodig": 32,
+  "onbekend": 15,
+  "geweigerd": 14,
+  "buiten behandeling": 13,
+  "maatwerkvoorschriften gesteld": 1
  },
  "nu_ter_inzage": 78,
  "datum": "2026-12-07",
