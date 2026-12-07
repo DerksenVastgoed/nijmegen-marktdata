@@ -121886,9 +121886,10 @@
    "b3_volume_lod13": 573.2973022460938,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000083470",
+   "b3_h_dak_max": 41.8489990234375,
+   "b3_h_dak_min": 39.17300033569336,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 1
+   "velden_versie": 3
   },
   "0268100000083332": {
    "b3_opp_buitenmuur": 76.12,
@@ -122262,9 +122263,10 @@
    "b3_volume_lod13": 357.61944580078125,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000011028",
+   "b3_h_dak_max": 19.32200050354004,
+   "b3_h_dak_min": 14.39900016784668,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 1
+   "velden_versie": 3
   },
   "0268100000002671": {
    "b3_opp_buitenmuur": 215.41,
@@ -122295,9 +122297,10 @@
    "b3_volume_lod13": 701.8583984375,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000045634",
+   "b3_h_dak_max": 44.0260009765625,
+   "b3_h_dak_min": 36.70199966430664,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 1
+   "velden_versie": 3
   },
   "0268100000021064": {
    "b3_opp_buitenmuur": 66.02,
@@ -122311,9 +122314,10 @@
    "b3_volume_lod13": 334.269775390625,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000021064",
+   "b3_h_dak_max": 18.347999572753906,
+   "b3_h_dak_min": 15.682000160217285,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 1
+   "velden_versie": 3
   },
   "0268100000031643": {
    "b3_opp_buitenmuur": 148.45,
@@ -125258,9 +125262,10 @@
    "b3_volume_lod13": 1135.2562255859375,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000021143",
+   "b3_h_dak_max": 40.66699981689453,
+   "b3_h_dak_min": 36.57600021362305,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 1
+   "velden_versie": 3
   },
   "0268100000010772": {
    "b3_opp_buitenmuur": 79.77,
@@ -128734,9 +128739,10 @@
    "b3_volume_lod13": 877.7444458007812,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000021147",
+   "b3_h_dak_max": 36.39899826049805,
+   "b3_h_dak_min": 32.88399887084961,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 1
+   "velden_versie": 3
   },
   "0268100000035590": {
    "b3_opp_buitenmuur": 147.38,
@@ -147890,9 +147896,10 @@
    "b3_volume_lod13": 391.4341125488281,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000045608",
+   "b3_h_dak_max": 34.856998443603516,
+   "b3_h_dak_min": 31.371999740600586,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 2
+   "velden_versie": 3
   },
   "0268100000045606": {
    "b3_opp_buitenmuur": 64.81,
@@ -167970,9 +167977,10 @@
    "b3_volume_lod13": 768.5421142578125,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000018873",
+   "b3_h_dak_max": 51.433998107910156,
+   "b3_h_dak_min": 45.4010009765625,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 1
+   "velden_versie": 3
   },
   "0268100000018779": {
    "b3_opp_buitenmuur": 223.17,
@@ -170402,9 +170410,10 @@
    "b3_volume_lod13": 673.4550170898438,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000011492",
+   "b3_h_dak_max": 28.339000701904297,
+   "b3_h_dak_min": 25.2450008392334,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 1
+   "velden_versie": 3
   },
   "0268100000012433": {
    "b3_opp_buitenmuur": 275.26,
@@ -170417,9 +170426,10 @@
    "b3_volume_lod13": 692.0299682617188,
    "b3_kwaliteitsindicator": true,
    "identificatie": "NL.IMBAG.Pand.0268100000012433",
+   "b3_h_dak_max": 28.31999969482422,
+   "b3_h_dak_min": 25.32200050354004,
    "opgehaald": "2026-12-07",
-   "velden_versie": 2,
-   "herhaal_pogingen": 1
+   "velden_versie": 3
   },
   "0268100000012752": {
    "b3_opp_buitenmuur": 203.79,
