@@ -38,7 +38,7 @@ PER_RONDE = int(os.environ.get("BAG3D_PER_RONDE") or 300)
 VELDEN = ("b3_opp_buitenmuur", "b3_opp_dak_plat", "b3_opp_dak_schuin",
           "b3_opp_grond", "b3_bouwlagen", "b3_h_nok", "b3_h_maaiveld",
           "b3_dak_type", "b3_volume_lod13", "b3_kwaliteitsindicator",
-          "identificatie", "bouwjaar", "b3_h_max", "b3_h_min")
+          "identificatie", "bouwjaar", "b3_h_dak_max", "b3_h_dak_min")
 
 # VELDEN_VERSIE. Telt op als er een veld bij VELDEN komt; een pand dat met een
 # lagere versie is opgehaald, wordt een keer opnieuw gevraagd.
@@ -46,7 +46,15 @@ VELDEN = ("b3_opp_buitenmuur", "b3_opp_dak_plat", "b3_opp_dak_schuin",
 # het dak in NAP. b3_h_nok is er alleen bij een nok: van de 10.723 panden met
 # een maaiveld had op 7 december 36% geen nok, waaronder alle platte daken
 # (695). Zonder hoogste dakpunt is de hoogte van zo'n pand niet te meten.
-VELDEN_VERSIE = 2
+#
+# 3 (7 december 2026): de veldnamen van versie 2 waren fout. De documentatie
+# (docs.3dbag.nl, schema/attributes) noemt b3_h_max en b3_h_min, maar de API
+# geeft ze als b3_h_dak_max en b3_h_dak_min, in de attributes van het
+# Building-object (nagekeken op pand 0268100000025366). De inhaalronde van 7
+# december vroeg alle 10.723 panden opnieuw op en kreeg geen enkele
+# dakhoogte terug: _velden_uit zocht een naam die er niet is, en een veld dat
+# ontbreekt is geen fout. De proef hieronder houdt nu een echt antwoord vast.
+VELDEN_VERSIE = 3
 
 
 def lees(pad=UIT_PAD):
@@ -318,8 +326,20 @@ def proef():
         afw.append("bij samenvoegen wint een oude meting van een nieuwe")
     if _rang(dict(oud, herhaal_pogingen=2)) <= _rang(dict(oud, herhaal_pogingen=1)):
         afw.append("de teller van herhaalpogingen gaat verloren bij samenvoegen")
-    if "b3_h_max" not in VELDEN or "b3_h_min" not in VELDEN:
-        afw.append("het hoogste en laagste dakpunt worden niet opgehaald")
+    # Een echt antwoord van de API (7 december 2026, pand 0268100000025366),
+    # ingekort tot de vorm: de dakhoogtes staan in de attributes van het
+    # Building-object, het BuildingPart heeft geen attributes.
+    _echt = {"feature": {"CityObjects": {
+        "NL.IMBAG.Pand.0268100000025366": {"type": "Building", "attributes": {
+            "b3_h_dak_max": 35.93860626220703, "b3_h_dak_min": 31.167150497436523,
+            "b3_h_dak_50p": 31.46235466003418, "b3_h_maaiveld": 10.0,
+            "b3_opp_buitenmuur": 1.0}},
+        "NL.IMBAG.Pand.0268100000025366-0": {"type": "BuildingPart",
+                                             "geometry": []}}}}
+    _v = _velden_uit(_echt)
+    if "b3_h_dak_max" not in _v or "b3_h_dak_min" not in _v:
+        afw.append("het hoogste en laagste dakpunt worden niet opgehaald: "
+                   f"{sorted(_v)}")
 
     for r in afw:
         print("AFWIJKING: " + r, file=sys.stderr)
