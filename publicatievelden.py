@@ -200,6 +200,41 @@ def haal_tekst(gmb):
                   + (f_meta or "bestaat")), ""
 
 
+def titels_uit_archief(pad=bijlagen.ARCHIEF):
+    """
+    {gmb: volledige titel} uit het archief. bijlagen.uit_archief kapt de
+    titel af op 70 tekens, en de status staat juist aan het eind.
+    """
+    try:
+        with open(pad, encoding="utf-8") as f:
+            archief = json.load(f)
+    except Exception:
+        return {}
+    uit = {}
+    for lijst in (archief or {}).values():
+        for r in lijst or []:
+            m = bijlagen.GMB.search((r or {}).get("url") or "")
+            if m:
+                uit.setdefault(m.group(1).lower(), r.get("titel") or "")
+    return uit
+
+
+def titels_toepassen(bekend, titels):
+    """
+    De status uit de titel op elke vastgelegde publicatie, zonder iets op te
+    halen. Elke ronde opnieuw, zodat publicaties van voor 7 december 2026 ook
+    bijgesteld worden; met_titel geeft bij dezelfde invoer hetzelfde, dus
+    herhalen verandert niets.
+    """
+    n = 0
+    for gmb, v in bekend.items():
+        nieuw = besluit.met_titel(v, titels.get(gmb, ""))
+        if nieuw != v:
+            bekend[gmb] = nieuw
+            n += 1
+    return n
+
+
 def ronde(minuten=10, maximaal=0, pad=PAD, tempo=0.4, stand_pad=STAND):
     """Een ronde: ophalen wat nog niet bekend is, binnen een tijdbudget."""
     bekend = lees(pad)
@@ -235,6 +270,10 @@ def ronde(minuten=10, maximaal=0, pad=PAD, tempo=0.4, stand_pad=STAND):
         bekend[r["gmb"]] = v
         gedaan += 1
         time.sleep(tempo)
+    bijgesteld = titels_toepassen(bekend, titels_uit_archief())
+    if bijgesteld:
+        print(f"Status uit de titel: {bijgesteld} publicaties bijgesteld.",
+              file=sys.stderr)
     m = mislukkingen(vorige, fouten, gelukt, dt.date.today().isoformat())
     # Wat niet meer te doen is (inmiddels bekend), hoort er niet meer in.
     m = {g: v for g, v in m.items() if g not in bekend}
