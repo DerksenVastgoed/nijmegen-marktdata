@@ -876,3 +876,15 @@ waarom: 7 december 2026. Van de 790 publicaties met een status in de titel
   geweigerd, 15 onbekend.
 proef: besluit:de titel noemt de vergunning verleend; besluit:de titel noemt de vergunning geweigerd; besluit:een fase in de titel laat onbekend staan; besluit:een titel zonder status verandert de uitkomst
 soort: gegevens
+---
+eis: Elk veld in bag3d.VELDEN komt voor in minstens een pand dat met de
+  huidige VELDEN_VERSIE is opgehaald. Zo niet, dan heet het veld
+  waarschijnlijk anders in de API. Is er nog geen pand van die versie, dan
+  is er niet gemeten.
+waarom: 7 december 2026. Twee keer heette een veld anders dan in de API:
+  b3_h_max (een volledige inhaalronde voor niets) en bouwjaar (sinds de
+  start, in 0 van de 10.740 panden). Een veld dat de API niet kent,
+  ontbreekt stil. Met deze toets was b3_h_max na de eerste inhaalrun rood
+  geweest.
+proef: bag3d:velden die in geen enkel pand van versie; bag3d:zonder pand van deze versie heet het toch gemeten
+soort: gegevens

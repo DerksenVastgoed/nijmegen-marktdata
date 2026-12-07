@@ -38,7 +38,11 @@ PER_RONDE = int(os.environ.get("BAG3D_PER_RONDE") or 300)
 VELDEN = ("b3_opp_buitenmuur", "b3_opp_dak_plat", "b3_opp_dak_schuin",
           "b3_opp_grond", "b3_bouwlagen", "b3_h_nok", "b3_h_maaiveld",
           "b3_dak_type", "b3_volume_lod13", "b3_kwaliteitsindicator",
-          "identificatie", "bouwjaar", "b3_h_dak_max", "b3_h_dak_min")
+          "identificatie", "b3_h_dak_max", "b3_h_dak_min")
+# "bouwjaar" stond hier tot 7 december 2026 en is er uit: de API noemt het
+# oorspronkelijkbouwjaar, dus het kwam in 0 van de 10.740 panden voor. Niets
+# las het; het bouwjaar komt uit de BAG zelf (voorraad.json, 24.496 van de
+# 24.496 adressen). Weghalen kost geen nieuwe ophaalronde.
 
 # VELDEN_VERSIE. Telt op als er een veld bij VELDEN komt; een pand dat met een
 # lagere versie is opgehaald, wordt een keer opnieuw gevraagd.
@@ -147,6 +151,27 @@ def _velden_uit(antwoord):
 
 
 MAX_POGINGEN = 3
+
+
+def ontbrekende_velden(panden, versie=None):
+    """
+    De velden uit VELDEN die in geen enkel pand van de huidige versie
+    voorkomen. Leeg als alles er is; None als er nog geen pand met deze
+    versie is (niet gemeten, niet "alles in orde").
+
+    WAAROM (7 december 2026). Twee keer heette een veld in VELDEN anders dan
+    in de API: b3_h_max (een hele inhaalronde voor niets) en bouwjaar (twee
+    maanden, onopgemerkt). Een veld dat de API niet kent, ontbreekt stil.
+    Een veld dat in geen enkel van duizenden panden voorkomt, heet bijna
+    zeker anders; een veld dat alleen bij sommige panden hoort (de nok)
+    komt in minstens een voor.
+    """
+    versie = VELDEN_VERSIE if versie is None else versie
+    nu = [p for p in (panden or {}).values()
+          if int(p.get("velden_versie") or 1) == versie]
+    if not nu:
+        return None
+    return [v for v in VELDEN if not any(v in p for p in nu)]
 
 
 def te_doen(opgeslagen, pand_ids, versie_nu):
@@ -313,6 +338,20 @@ def proef():
             afw.append("lees_samen mist een pand uit een van de twee bestanden")
         if set(lees_samen(pa, os.path.join(t, "weg.json"))["panden"]) != {"p1", "p2"}:
             afw.append("lees_samen valt om op een bestand dat er niet is")
+    # ONTBREKENDE VELDEN, op de echte gegevens: na een ronde met de huidige
+    # versie moet elk veld in minstens een pand staan.
+    try:
+        with open(UIT_PAD, encoding="utf-8") as fh:
+            _echte = (json.load(fh) or {}).get("panden") or {}
+    except Exception:
+        _echte = {}
+    _ont = ontbrekende_velden(_echte)
+    if _ont:
+        afw.append(f"velden die in geen enkel pand van versie {VELDEN_VERSIE} "
+                   f"voorkomen, heten waarschijnlijk anders in de API: {_ont}")
+    if ontbrekende_velden({"a": {"velden_versie": 1}}, 99) is not None:
+        afw.append("zonder pand van deze versie heet het toch gemeten")
+
     # VELDEN_VERSIE: een oude meting wordt een keer opnieuw gevraagd, een
     # nieuwe niet, en na drie mislukte herhalingen niet meer.
     oud = {"b3_opp_buitenmuur": 10, "opgehaald": "2026-10-01"}
