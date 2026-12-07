@@ -551,9 +551,9 @@
    "ff897113-38e2-456b-8f58-e289575a472a",
    "ff8eef2e-ecf1-4540-9124-b6b751406e1d"
   ],
-  "laatste_poging": "2026-12-06T13:54Z",
+  "laatste_poging": "2026-12-07T16:09Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-06T13:54Z"
+  "opgehaald": "2026-12-07T16:09Z"
  },
  "initiatiefvoorstellen": {
   "aantal_op_portaal": 35,
@@ -594,9 +594,9 @@
    "e286700c-0aee-4dbf-9ad2-046fe2c49b3a",
    "f745896d-0852-439d-aa09-f85179314c1b"
   ],
-  "laatste_poging": "2026-12-06T13:54Z",
+  "laatste_poging": "2026-12-07T16:09Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-06T13:54Z"
+  "opgehaald": "2026-12-07T16:09Z"
  },
  "moties": {
   "aantal_op_portaal": 1625,
@@ -2237,9 +2237,9 @@
    "ff922f50-7f5e-4d84-88ba-a960cd77e8f1",
    "ffdb35d5-00d7-49b9-b497-9539b9a7a3ab"
   ],
-  "laatste_poging": "2026-12-06T13:54Z",
+  "laatste_poging": "2026-12-07T16:09Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-06T13:54Z"
+  "opgehaald": "2026-12-07T16:09Z"
  },
  "schriftelijke_vragen": {
   "aantal_op_portaal": 903,
@@ -3150,12 +3150,12 @@
    "ffa269d2-e961-4dac-a4ad-04262aa8701b",
    "ffd5b1f3-8464-48be-9d7c-b31dfb8fb6ff"
   ],
-  "laatste_poging": "2026-12-06T13:54Z",
+  "laatste_poging": "2026-12-07T16:09Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-06T13:54Z"
+  "opgehaald": "2026-12-07T16:09Z"
  },
  "termijnagenda": {
-  "aantal_op_portaal": 901,
+  "aantal_op_portaal": 900,
   "gezien": [
    "0018fe68-d8a2-4683-9cde-28089e3a67ab",
    "00579f4f-c644-453b-bf6d-b0ef43c907e6",
@@ -3338,6 +3338,7 @@
    "305b0a1b-07b6-4c6f-9d57-13625e215179",
    "307c1656-452e-4b35-9dc3-cecf8468f8ca",
    "30a1ec8f-c275-46c6-87d3-5b267d3ca08e",
+   "31044d59-d91f-4fd6-b114-86875412754f",
    "31450842-6982-4580-8e34-cbc8cfcd3f5c",
    "31df9d17-9363-4a3c-8ec2-202370214dfd",
    "31e0d602-ab24-4c4a-9b26-29366d006611",
@@ -3365,6 +3366,7 @@
    "37bf9a74-8948-4837-83af-70f66b496857",
    "3870328c-d426-4ae7-9cb3-236bf056144f",
    "387ea3c5-5372-464b-aa77-c55ea947b00b",
+   "387f49db-a2be-4134-8b5d-617038d2e6ca",
    "3955e773-8bde-4c60-afc3-78e6c6fb80c9",
    "398189b4-26e2-4794-98f9-b80d6890fd20",
    "399b7772-65bb-4ece-906c-b579b74974a8",
@@ -3968,10 +3970,12 @@
    "de43df15-c354-43b4-ae2b-397dcdb164ad",
    "de6a0b83-e65b-46d5-8640-68885887c38f",
    "deba7c15-7b39-4630-8563-c654df68629b",
+   "ded34024-ef49-4370-800b-caf6de813284",
    "df3f86a5-5f97-4b79-aa10-a599986864d1",
    "df7a08e2-c71b-4a56-b13e-e9264944556b",
    "dfdaf8c9-7990-4682-886c-e67b72af5a78",
    "e0022dc8-51ca-4956-ae52-4de64d2d77c4",
+   "e026cb53-009a-4d4a-a444-ea64049abcd1",
    "e04141f7-cca9-4eb0-876f-716aa505a7b8",
    "e0a3ba4b-17f7-462b-ad99-c2ee95192b5f",
    "e0ae577e-fe29-4c0e-8eaf-f94fd4a984de",
@@ -4026,6 +4030,7 @@
    "ee07e0f2-f87d-4583-afba-47f42f77b28e",
    "ee37c091-44f1-4af3-9d85-d6ec544afe02",
    "ee4fc34b-8142-4a5b-ab42-db8d3d272cb6",
+   "eec6633f-d4af-411e-a66b-8e60c35aec7a",
    "ef031efd-bff5-40d0-b91e-9168f9fa3c2b",
    "f020fb1a-5417-4fd8-b176-1659183fb09a",
    "f021539a-db76-4aeb-aecf-95edfb2f180a",
@@ -4077,9 +4082,9 @@
    "ff6210c6-36c4-4238-bad5-cc0904fd83b8",
    "ffaafeca-4d7d-48ca-9c2b-389ab7b0243c"
   ],
-  "laatste_poging": "2026-12-06T13:54Z",
+  "laatste_poging": "2026-12-07T16:09Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-06T13:54Z"
+  "opgehaald": "2026-12-07T16:09Z"
  },
  "toezeggingen": {
   "aantal_op_portaal": 1840,
@@ -5930,12 +5935,13 @@
    "ffcd8031-fc12-4087-a98b-639c8fe3b50e",
    "ffd4b4a3-dffe-4d92-89e0-048a27587f42"
   ],
-  "laatste_poging": "2026-12-06T13:54Z",
+  "laatste_poging": "2026-12-07T16:09Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-06T13:54Z"
+  "opgehaald": "2026-12-07T16:09Z"
  },
  "zoeken": {
   "huisvestingsverordening": {
+   "fout": "HTTP 429 bij 'huisvestingsverordening' pagina 1",
    "gezien": [
     "0e38c62f-0c0b-4ec8-b7d0-3404af564b9d",
     "10085a39-c672-464e-8ba5-ed9fb1c29fb7",
@@ -5971,11 +5977,12 @@
     "https://nijmegen.bestuurlijkeinformatie.nl/Agenda/Index/54e5d949-4876-4978-bbb3-57b700fba345#21837380-36d7-4ddc-a733-d67a30ba4fab",
     "https://nijmegen.bestuurlijkeinformatie.nl/Agenda/Index/54e5d949-4876-4978-bbb3-57b700fba345#3092a464-98ab-49f7-bd34-eac7fe1eb64d"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
    "opgehaald": "2026-12-06T13:54Z"
   },
   "kamerverhuur": {
+   "fout": "HTTP 429 bij 'kamerverhuur' pagina 1",
    "gezien": [
     "0189075a-de8d-4f11-ace0-a21b9df9b4eb",
     "06fb63ea-835e-409e-bdaa-63a651b9e60c",
@@ -6009,7 +6016,7 @@
     "f44bd0d5-f1fc-4618-9725-014cbbda4508",
     "ff611639-511c-46b7-8d1c-9449087919af"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
    "opgehaald": "2026-12-06T13:54Z"
   },
@@ -6048,9 +6055,9 @@
     "f595ded0-4440-47a5-b92b-efd7b1cd9ca8",
     "f9ea446e-3674-4d72-9f60-ca3944a212ab"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-07T16:09Z"
   },
   "onzelfstandig*": {
    "gezien": [
@@ -6088,9 +6095,9 @@
     "f44bd0d5-f1fc-4618-9725-014cbbda4508",
     "ff611639-511c-46b7-8d1c-9449087919af"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-07T16:09Z"
   },
   "opkoopbescherming": {
    "gezien": [
@@ -6126,11 +6133,12 @@
     "efea92d0-6c07-4fd6-bc11-d0e9a6121251",
     "f44bd0d5-f1fc-4618-9725-014cbbda4508"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-07T16:09Z"
   },
   "optoppen": {
+   "fout": "HTTP 429 bij 'optoppen' pagina 1",
    "gezien": [
     "00c83ebd-370b-4afb-abba-6a0de0e5e49a",
     "10fd1d4b-e7a7-4d07-8e3b-89b5eeb9feb6",
@@ -6171,7 +6179,7 @@
     "f678f086-8acb-475e-96f0-1945c55e022a",
     "fa8d223a-8960-44f9-8893-cf20e1bb07ca"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
    "opgehaald": "2026-12-06T13:54Z"
   },
@@ -6212,11 +6220,12 @@
     "f44bd0d5-f1fc-4618-9725-014cbbda4508",
     "ff611639-511c-46b7-8d1c-9449087919af"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-07T16:09Z"
   },
   "short stay": {
+   "fout": "HTTP 429 bij 'short stay' pagina 2",
    "gezien": [
     "0189075a-de8d-4f11-ace0-a21b9df9b4eb",
     "16644c58-8c1d-4c88-8b00-8df2370870da",
@@ -6249,7 +6258,7 @@
     "edf18495-c1ae-4b68-9a38-cc711def7aff",
     "f76b50dc-b73e-4912-9fac-ca961ab41048"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
    "opgehaald": "2026-12-06T13:54Z"
   },
@@ -6288,11 +6297,12 @@
     "e32bab60-b90f-45f8-af97-dce24779a2b9",
     "eb7fa1ef-60aa-42aa-a877-6d8bc161535f"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-07T16:09Z"
   },
   "woningsplitsing": {
+   "fout": "HTTP 429 bij 'woningsplitsing' pagina 2",
    "gezien": [
     "098e8580-61b9-4059-b2d6-19c8514d4893",
     "0e38c62f-0c0b-4ec8-b7d0-3404af564b9d",
@@ -6325,7 +6335,7 @@
     "e4549580-2d98-4f20-9846-707747556d13",
     "ec28e311-398e-4d95-8dfb-58e6f38274b7"
    ],
-   "laatste_poging": "2026-12-06T13:54Z",
+   "laatste_poging": "2026-12-07T16:09Z",
    "nulmeting": "2026-11-24T21:13Z",
    "opgehaald": "2026-12-06T13:54Z"
   }
