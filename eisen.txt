@@ -850,3 +850,15 @@ waarom: 28 november. Mark wil de visie gebruiken bij de selectie van
   deze openbare repo.
 proef: omgevingsvisie:intensivering in Oud-West; omgevingsvisie:buurtzinnen van Oost; omgevingsvisie:labeldoel
 soort: gegevens
+---
+eis: De 3D BAG levert per pand het hoogste en laagste dakpunt (b3_h_max,
+  b3_h_min), niet alleen de nok. Komt er een veld bij, dan gaat
+  VELDEN_VERSIE omhoog en wordt elk pand een keer opnieuw gevraagd; een
+  mislukte herhaling wist de oude meting niet.
+waarom: 7 december 2026. De brief wil laten zien hoeveel meter er boven
+  een pand zit tot de maximum bouwhoogte uit het plan. b3_h_nok ontbrak bij
+  36% van de 10.723 gemeten panden, waaronder alle 695 platte daken. Zonder
+  versie bleef een al gemeten pand voor altijd zonder het nieuwe veld,
+  want nog_doen keek alleen of er een meting was.
+proef: bag3d:een meting met oude velden wordt niet opnieuw gevraagd; bag3d:bij samenvoegen wint een oude meting van een nieuwe; bag3d:het hoogste en laagste dakpunt worden niet opgehaald
+soort: gegevens

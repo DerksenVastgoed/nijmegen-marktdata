@@ -38,7 +38,15 @@ PER_RONDE = int(os.environ.get("BAG3D_PER_RONDE") or 300)
 VELDEN = ("b3_opp_buitenmuur", "b3_opp_dak_plat", "b3_opp_dak_schuin",
           "b3_opp_grond", "b3_bouwlagen", "b3_h_nok", "b3_h_maaiveld",
           "b3_dak_type", "b3_volume_lod13", "b3_kwaliteitsindicator",
-          "identificatie", "bouwjaar")
+          "identificatie", "bouwjaar", "b3_h_max", "b3_h_min")
+
+# VELDEN_VERSIE. Telt op als er een veld bij VELDEN komt; een pand dat met een
+# lagere versie is opgehaald, wordt een keer opnieuw gevraagd.
+# 2 (7 december 2026): b3_h_max en b3_h_min, het hoogste en laagste punt van
+# het dak in NAP. b3_h_nok is er alleen bij een nok: van de 10.723 panden met
+# een maaiveld had op 7 december 36% geen nok, waaronder alle platte daken
+# (695). Zonder hoogste dakpunt is de hoogte van zo'n pand niet te meten.
+VELDEN_VERSIE = 2
 
 
 def lees(pad=UIT_PAD):
@@ -157,7 +165,13 @@ def te_doen(opgeslagen, pand_ids, versie_nu):
         p = panden.get(pand_id)
         if p is None:
             return True
-        if p.get("b3_opp_buitenmuur") or p.get("leeg"):
+        if p.get("b3_opp_buitenmuur"):
+            # Gemeten, maar met minder velden dan nu: een keer opnieuw, met
+            # dezelfde rem van drie pogingen. De oude meting blijft staan tot
+            # er een nieuwe is.
+            return (int(p.get("velden_versie") or 1) < VELDEN_VERSIE
+                    and int(p.get("herhaal_pogingen") or 0) < MAX_POGINGEN)
+        if p.get("leeg"):
             return False
         return int(p.get("pogingen") or 0) < MAX_POGINGEN
 
@@ -219,7 +233,8 @@ def _rang(p):
     """
     p = p or {}
     if p.get("b3_opp_buitenmuur"):
-        return (2, p.get("opgehaald") or "")
+        return (2, int(p.get("velden_versie") or 1), p.get("opgehaald") or "",
+                int(p.get("herhaal_pogingen") or 0))
     if p.get("leeg"):
         return (1, str(p.get("pogingen") or 0))
     return (0, str(p.get("pogingen") or 0))
@@ -290,6 +305,22 @@ def proef():
             afw.append("lees_samen mist een pand uit een van de twee bestanden")
         if set(lees_samen(pa, os.path.join(t, "weg.json"))["panden"]) != {"p1", "p2"}:
             afw.append("lees_samen valt om op een bestand dat er niet is")
+    # VELDEN_VERSIE: een oude meting wordt een keer opnieuw gevraagd, een
+    # nieuwe niet, en na drie mislukte herhalingen niet meer.
+    oud = {"b3_opp_buitenmuur": 10, "opgehaald": "2026-10-01"}
+    nieuw = dict(oud, velden_versie=VELDEN_VERSIE, b3_h_max=60.0)
+    op = {"panden": {"o": oud, "n": nieuw,
+                     "x": dict(oud, herhaal_pogingen=MAX_POGINGEN)}}
+    if te_doen(op, ["o", "n", "x"], "")[0] != ["o"]:
+        afw.append("een meting met oude velden wordt niet opnieuw gevraagd: "
+                   f"{te_doen(op, ['o', 'n', 'x'], '')[0]}")
+    if _rang(nieuw) <= _rang(dict(oud, herhaal_pogingen=1)):
+        afw.append("bij samenvoegen wint een oude meting van een nieuwe")
+    if _rang(dict(oud, herhaal_pogingen=2)) <= _rang(dict(oud, herhaal_pogingen=1)):
+        afw.append("de teller van herhaalpogingen gaat verloren bij samenvoegen")
+    if "b3_h_max" not in VELDEN or "b3_h_min" not in VELDEN:
+        afw.append("het hoogste en laagste dakpunt worden niet opgehaald")
+
     for r in afw:
         print("AFWIJKING: " + r, file=sys.stderr)
     print(f"Proef 3D BAG: {len(afw)} afwijkingen", file=sys.stderr)
@@ -384,10 +415,19 @@ def main():
                   file=sys.stderr)
             break
         bekeken += 1
+        eerder = (opgeslagen.get("panden") or {}).get(pand_id) or {}
         try:
             antwoord = _haal(pand_id)
         except Exception as e:
             fout += 1
+            if eerder.get("b3_opp_buitenmuur"):
+                # Een herhaling die mislukt, wist de oude meting niet.
+                eerder["herhaal_pogingen"] = int(eerder.get("herhaal_pogingen") or 0) + 1
+                if fout > 20:
+                    print("Te veel fouten; de bron lijkt onbereikbaar of veranderd",
+                          file=sys.stderr)
+                    break
+                continue
             # De poging onthouden, zodat dit pand niet eeuwig terugkomt.
             eerder = opgeslagen.setdefault("panden", {}).get(pand_id) or {}
             pogingen = int(eerder.get("pogingen") or 0) + 1
@@ -406,11 +446,18 @@ def main():
                 break
             continue
         velden = _velden_uit(antwoord) if antwoord else {}
+        if not velden and eerder.get("b3_opp_buitenmuur"):
+            # De bron kent het pand niet meer; de oude meting blijft, en hij
+            # wordt niet nog eens gevraagd.
+            eerder["herhaal_pogingen"] = MAX_POGINGEN
+            leeg += 1
+            continue
         if not velden:
             leeg += 1
             opgeslagen.setdefault("panden", {})[pand_id] = {"leeg": True}
             continue
         velden["opgehaald"] = dt.date.today().isoformat()
+        velden["velden_versie"] = VELDEN_VERSIE
         opgeslagen.setdefault("panden", {})[pand_id] = velden
         gedaan += 1
 
