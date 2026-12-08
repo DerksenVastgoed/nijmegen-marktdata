@@ -6055,6 +6055,18 @@
   "buurt": "Stadscentrum",
   "straat": "Lange Hezelstraat"
  },
+ "langehezelstraat19": {
+  "adres": "Lange Hezelstraat 19",
+  "bronnen": [
+   {
+    "bron": "besluit",
+    "jaar": "2026",
+    "soort": "besluit kamerverhuur"
+   }
+  ],
+  "buurt": "Stadscentrum",
+  "straat": "Lange Hezelstraat"
+ },
  "langehezelstraat24": {
   "adres": "Lange Hezelstraat 24",
   "bronnen": [
@@ -7990,6 +8002,11 @@
  "planetenstraat30": {
   "adres": "Planetenstraat 30",
   "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   },
    {
     "bron": "melding",
     "jaar": "2026",
