@@ -551,9 +551,9 @@
    "ff897113-38e2-456b-8f58-e289575a472a",
    "ff8eef2e-ecf1-4540-9124-b6b751406e1d"
   ],
-  "laatste_poging": "2026-12-07T16:09Z",
+  "laatste_poging": "2026-12-08T15:51Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-07T16:09Z"
+  "opgehaald": "2026-12-08T15:51Z"
  },
  "initiatiefvoorstellen": {
   "aantal_op_portaal": 35,
@@ -594,9 +594,9 @@
    "e286700c-0aee-4dbf-9ad2-046fe2c49b3a",
    "f745896d-0852-439d-aa09-f85179314c1b"
   ],
-  "laatste_poging": "2026-12-07T16:09Z",
+  "laatste_poging": "2026-12-08T15:51Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-07T16:09Z"
+  "opgehaald": "2026-12-08T15:51Z"
  },
  "moties": {
   "aantal_op_portaal": 1625,
@@ -654,6 +654,7 @@
    "064a4bf8-a97c-4311-aaf6-5d0f1ab39ebb",
    "065c0e4a-4d21-48c0-b3f1-c7988e12e4fa",
    "0661b2a0-cb62-4343-9646-bb7663cb592e",
+   "067e5694-f1bd-4b48-b423-98163c7ab4cd",
    "06911ad7-b565-42e0-a3de-a2713141f33e",
    "06c2f9ec-c2bd-44ad-a789-f3ea3cf13faf",
    "0705ed9d-0caa-4e44-9f20-9d7675c7fd55",
@@ -747,6 +748,7 @@
    "16a3123c-fc75-4ebd-9497-a41e09de03a2",
    "16c3e7e5-6756-40ca-9b14-f06e503c894a",
    "16c59207-1370-474e-aeb4-d46bb0434d86",
+   "16e1b585-5eeb-45f3-a74e-ac68bbea7095",
    "17556730-13ea-4c29-9ec1-ba53892b5704",
    "177c5840-e538-4351-979d-79b76e72bb27",
    "178e7e1f-3bd4-4b26-8c82-79dae323736a",
@@ -784,6 +786,7 @@
    "1c587999-3bf1-4348-9693-7a7f6215d0cb",
    "1c6488cb-a7b6-44a9-83ba-f3714f8cd3ff",
    "1c9a973b-1196-4df1-9b3d-fae83feeb018",
+   "1c9ac2f6-0be6-42c7-b0b0-cd3643417677",
    "1cb492e2-4d77-4032-b883-e2416bd3585a",
    "1cc8f120-6fa8-4a0d-b6cc-91c0bbb724e2",
    "1d107780-8291-4ed5-894d-147f35704809",
@@ -807,6 +810,7 @@
    "20b2095d-bcf8-45c4-a2a5-15751174ccca",
    "20cc5de0-1b9c-43f0-8fe4-d5376c23383c",
    "20fec18b-2684-4d64-b4dc-3a7f5e281710",
+   "213b6828-8cac-46b6-a695-7c7dfac4504c",
    "2193fba7-dab6-4f5d-8532-471aa176e8b6",
    "21a85c0c-6094-4d20-b566-17f5a8155052",
    "2208c73f-b164-4e23-bd2b-9cfc368a4674",
@@ -875,6 +879,7 @@
    "2a26b1f6-ea05-4c6f-9566-62672b7ec5ee",
    "2a2b8129-f21b-4317-b39b-5d3ffb1d2f42",
    "2a3aaac5-6a0d-441b-b45f-fecc2fe7e4cf",
+   "2a4bbb67-eca9-4142-8e90-384930c1f4eb",
    "2b2d2049-27fa-48a4-9097-aa29b09e2b2c",
    "2b325aae-03f5-462a-97c9-1afcbb51297a",
    "2b4ce843-208a-46dd-bc71-66ae4a676e48",
@@ -1007,6 +1012,7 @@
    "3da00872-a60e-4b48-8889-68a67ec334d7",
    "3db74a66-5c4b-4d69-97d5-50ac581634df",
    "3dcea816-21a7-48bb-868c-cfe5f68fc85c",
+   "3e01e74b-4972-4f73-b980-39b12314de1d",
    "3e3340a1-4260-475b-9e9c-dbadf2d7dfc6",
    "3e4a8158-1ddc-45f8-9a5e-f4f740730da3",
    "3e5f8476-030d-4060-922a-973458e0f5fa",
@@ -1080,6 +1086,7 @@
    "480b90ec-cb82-45c5-baf1-322e9b6b46f2",
    "48902359-1fa4-4098-8bb2-5e03f3334bff",
    "4891c8ce-ae6a-4337-929c-2c863a6d1fc5",
+   "48a9b45d-3898-47ed-b32d-0b2fa4950681",
    "48ac581d-4d1b-4195-9bb6-07e3093f83d0",
    "48b84888-e226-43bd-bb04-6de75f098c5b",
    "48bfe8ed-3f38-4f4c-90d4-44cffc5ae115",
@@ -1102,6 +1109,7 @@
    "4a370b96-3f7d-41b4-9fb0-786baca59924",
    "4a47c6ef-8fe6-4331-ac0e-b484f14cf949",
    "4aff569a-a73f-4085-a760-22be56e71cce",
+   "4b1dddea-c4a8-4f9d-9f88-5a8a352948d3",
    "4b1de1b2-4056-4962-bd6b-388386ac7a34",
    "4b279b55-c565-4d57-a7bb-2965c0a1cf2b",
    "4b42dc5f-2a1c-4b22-92bf-02caa826adab",
@@ -1265,6 +1273,7 @@
    "62e7312b-4c86-49f6-a822-f56505903191",
    "62eb672d-5fdf-4bf2-8ff1-58ee51166d76",
    "635775f4-9eb6-40f0-a58a-90331bc1416a",
+   "63ec8465-edb0-47fe-8c5a-5d6d4ed04b16",
    "642fd37c-438f-4972-ba38-f6d022f3049a",
    "64854b73-87c1-4bb8-8fa0-993ed1b7b024",
    "6496d52b-7d56-4236-af98-ebc8325e40e0",
@@ -1374,6 +1383,7 @@
    "76ea3eaa-39fa-46c8-8a9c-28aab481edb0",
    "7717e463-75e2-42df-aa26-e12fff9571c6",
    "772f586a-1869-425b-93ef-ae89c12e198a",
+   "775883dd-252d-4ce1-b9a5-4b0270c02291",
    "7785b11d-40cf-40ea-83db-1962c3e928c0",
    "778904db-147f-4d9e-a896-a88da88c2383",
    "779f3c54-6740-4c42-80d0-b283f19009cb",
@@ -1430,6 +1440,7 @@
    "7d90b472-4200-43f2-8f12-3e8bafb82212",
    "7dcefef6-3024-4aa0-a747-f39c67ee8956",
    "7e0ae36a-3caf-47a8-b5bd-6f706011a177",
+   "7e3ba176-4cd7-4f56-bedb-a151e997bec3",
    "7e643371-6270-4a8d-8d4c-850fe99dbcfd",
    "7e673ac7-e0eb-4477-b6c6-e1be7b61ae7e",
    "7e687dfe-2703-43f8-b383-d49b3fbeaaa9",
@@ -1509,6 +1520,7 @@
    "8a328e53-9fed-485b-af1e-9f9b801b8599",
    "8a60d509-e337-4729-bc62-4bc4cd486d1b",
    "8a89eac5-64d5-4ed6-83fc-dc7a2ab0648f",
+   "8a9300dc-e151-4f77-bbb0-d99c02782035",
    "8abb39f6-8000-4ef8-b37c-52c9c18bc738",
    "8ad2fed4-c073-469e-8895-3527e17c1691",
    "8ae13779-96f1-4c06-a5fe-d379de48d3ef",
@@ -1585,6 +1597,7 @@
    "9642da60-ffc4-4344-b088-5692f1b7c583",
    "9676a74a-313c-46be-b6ce-d5f2340fccb3",
    "96dad156-eb11-4809-a28d-0f2d4789946e",
+   "9723d5bf-f5c6-40a5-8760-eeee66240d1a",
    "97381143-6d83-4dc8-97cc-5a4b8268dfce",
    "973b762a-fad9-4874-99d5-b046051aa401",
    "975e24ef-397c-49de-a4df-28e71571598d",
@@ -1866,6 +1879,7 @@
    "c023bdbb-f152-476d-8a39-6055c01cd084",
    "c03cdf41-efa4-4d2c-ad30-5691c1acb18b",
    "c061e5b0-a8f7-45d0-820c-2b62f4293650",
+   "c0a58aa8-89d8-4e62-916b-888602a0401c",
    "c0b462fa-9365-4236-a0d4-b7577a4af432",
    "c0b5d19e-d257-4e66-b4ce-b7e0feb3a61d",
    "c10c285b-7a17-442d-be5c-d7180a383c9f",
@@ -2055,8 +2069,10 @@
    "df759661-3dcc-4947-ad74-e116593604d7",
    "df77b9b9-3d9b-4dbc-9048-133c2bd1dc3f",
    "dfb6e6b3-88cc-437e-8ec6-3c4937d24f5d",
+   "dfbeb043-200a-4525-99c4-431bd65ef884",
    "dfe1f8bf-abf1-4682-b7c5-814dcbc0359d",
    "dfee885e-2e75-4d16-aa9a-734f0758ccd6",
+   "dfeff459-7eb0-4908-a6c8-540d52dcd20e",
    "e01d2037-bd16-499a-95a8-cc01dbd0e51e",
    "e02e2878-24e2-49c4-8295-a736f84989bc",
    "e046a321-1ff4-4ca5-b17a-a8fbbeae9850",
@@ -2102,6 +2118,7 @@
    "e5dc5212-1084-4fd1-bb4d-4a68ee0b2900",
    "e6421e10-304e-491c-af62-5d1878fbcf96",
    "e65279cc-e387-4863-a170-89772c7df7e4",
+   "e6651e2a-0900-4c28-b181-8c19abde6afe",
    "e68bc3db-4c03-4556-9d49-37cad943870c",
    "e694ecb9-898f-4129-849f-6d56aacef1d8",
    "e698c6ea-d5b0-46be-a6e5-f6babb4a6e9d",
@@ -2133,6 +2150,7 @@
    "ed053643-334e-4dff-8324-8dcd03a50cea",
    "ed15bb80-a1af-4e6e-905e-465a197d8684",
    "ed194b85-81c1-46fd-8b12-86eb5955e43f",
+   "ed74f59c-0fb7-44c4-9b4d-ed63b32af8ff",
    "ed780163-c165-4d13-aded-5c2a8b0eb524",
    "ed83abef-3afd-4327-9b4d-2058d8726638",
    "eda15a47-2e49-4b53-b036-7cfb7fc5c9f7",
@@ -2164,6 +2182,7 @@
    "f12fd3da-976c-49b5-91f1-0e1be739ee61",
    "f13e00fe-40e3-4e0a-8a6d-2a97ea08fbeb",
    "f17b620a-4762-4759-8859-2b309ae2a287",
+   "f17c91be-b07c-44d7-832a-7c79d143af41",
    "f19443c3-59b5-424a-bdc5-06200e5a7ad3",
    "f1f3c91f-a443-4fa6-bb26-109a3fd15346",
    "f203208f-83c0-4e62-9629-f2c09d87bf86",
@@ -2174,6 +2193,7 @@
    "f2c5ab99-3e87-4d23-bf7a-3da8c434b13c",
    "f2ebc098-7d80-43b1-a12a-23041b952750",
    "f36340d7-7cd8-46cd-bcad-3804566c6640",
+   "f38deecf-87ee-4e56-9630-07f7bb593838",
    "f3975e30-079b-4c25-86aa-66eddcde5cd4",
    "f3a30358-f83c-43cf-9cef-3775ce0ed9f8",
    "f3aced60-c733-422d-ae31-07f60998ebc5",
@@ -2186,6 +2206,7 @@
    "f572db55-ee83-4cb3-b948-9fc0f25c56cc",
    "f582782a-27b4-4805-b530-dcadb2c061ac",
    "f5a98bcc-23b1-4ff1-8591-839b1639ad2e",
+   "f5f6a863-af39-4606-a501-6c803225f71c",
    "f610ce23-38f7-4dcd-859a-b90e7bfcb2bf",
    "f62cafbd-0f62-472b-97d1-ad90e680b461",
    "f65fbd7e-844c-445f-9b04-27638459c42c",
@@ -2195,6 +2216,7 @@
    "f7ec0b59-b815-47f4-aeb9-f487122bf5ff",
    "f7f66490-0701-4d4c-b5fd-44362aade843",
    "f808d016-9199-439c-9fa9-33b96aeaab30",
+   "f82b3994-f818-4a80-8f5c-474899ef0bb5",
    "f85d121c-4386-4f80-93ba-744d715453ed",
    "f86bedd9-f85f-4eb2-959b-27874299559b",
    "f8cab643-db26-4bc1-a759-a865a44ccccc",
@@ -2231,18 +2253,19 @@
    "fe1febbf-4778-4589-b283-a0a846a3f7ce",
    "fe426187-82db-421f-b665-4a8e5bebb04d",
    "fe4e4375-aa5f-4bee-a031-3517a7d27750",
+   "fe785dfb-e959-483b-8ce5-f1ce8ac76728",
    "fe971fef-7fc6-4ae4-a216-be402d499e18",
    "ff3f9bfa-de53-4a22-9c07-21c142690dcb",
    "ff526dd0-30b3-4506-9aae-2ae10e16a8ab",
    "ff922f50-7f5e-4d84-88ba-a960cd77e8f1",
    "ffdb35d5-00d7-49b9-b497-9539b9a7a3ab"
   ],
-  "laatste_poging": "2026-12-07T16:09Z",
+  "laatste_poging": "2026-12-08T15:51Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-07T16:09Z"
+  "opgehaald": "2026-12-08T15:51Z"
  },
  "schriftelijke_vragen": {
-  "aantal_op_portaal": 903,
+  "aantal_op_portaal": 904,
   "gezien": [
    "007712ee-7bb3-4801-b6bc-523e74ed059f",
    "00baa082-547f-4dea-a2b9-a2a606727720",
@@ -2791,6 +2814,7 @@
    "9853d2ae-28f0-4f5a-b778-e4e1ac024d45",
    "98e73a2a-a274-4f8e-9e21-d91291139b61",
    "9938bab6-824f-44fe-ae54-b552075d886e",
+   "9978f6ab-7c48-41f1-8242-99db8df25924",
    "99b1fe85-76ec-4faa-b05f-dcdf539c5e10",
    "9a0afee1-5cbe-4316-a8af-a9f1358269f3",
    "9a539fc4-fe8c-4deb-8a04-4ba093a92da8",
@@ -2863,6 +2887,7 @@
    "abe2d454-4ef6-4f84-872c-e675ff221937",
    "ac1136c4-46f4-4210-944f-9d33dd979ca8",
    "ac4ff3a9-bde5-448c-9874-e4ab2ca24977",
+   "aca5c2f3-842b-48c7-8ffa-4f5fd8ceca9f",
    "aca6b492-4c82-42cd-893f-9b68534b7479",
    "aceae521-4f47-4a88-9f96-8a934e0919a8",
    "acf74ff7-b7d2-4d2c-9a82-5ffa18484f93",
@@ -3150,12 +3175,12 @@
    "ffa269d2-e961-4dac-a4ad-04262aa8701b",
    "ffd5b1f3-8464-48be-9d7c-b31dfb8fb6ff"
   ],
-  "laatste_poging": "2026-12-07T16:09Z",
+  "laatste_poging": "2026-12-08T15:51Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-07T16:09Z"
+  "opgehaald": "2026-12-08T15:51Z"
  },
  "termijnagenda": {
-  "aantal_op_portaal": 900,
+  "aantal_op_portaal": 902,
   "gezien": [
    "0018fe68-d8a2-4683-9cde-28089e3a67ab",
    "00579f4f-c644-453b-bf6d-b0ef43c907e6",
@@ -3296,6 +3321,7 @@
    "24d14fc2-c55f-41e5-ae81-671ca51932f3",
    "2513cdce-fd9d-49c1-8634-86b9074f89ad",
    "25972c92-14d3-4d07-9401-b9e9fb449559",
+   "25995849-33a3-44ab-b433-78069d606aaa",
    "25ae2d0c-75af-4422-8fad-8332ca5fbfeb",
    "2632c694-b26d-4959-b6f2-49ff09e859e3",
    "26eb2cb0-7e1e-4bb8-ba17-fac4340060d9",
@@ -3698,6 +3724,7 @@
    "8e2a8bb0-e9ee-4667-8bd3-c456b7601090",
    "8e42122e-f917-4d28-99a2-2b515baec284",
    "8e7dbc73-7114-4510-99f4-3c248d815c74",
+   "8ecb5257-eed4-4f65-ab3a-a881e6003e09",
    "8ed657fa-81e9-4956-bb83-f47c329460ec",
    "8ed9eb44-c6a6-417a-b17c-759b1460b3ee",
    "8f0d4bd0-8721-4e63-88df-780e5a4bfdbe",
@@ -3723,6 +3750,7 @@
    "94858b72-de68-49ba-8a1f-8d9e443beddb",
    "951194a4-dc39-413e-b25a-2309a6624afd",
    "951360ea-693f-4fd3-9e78-fed430f623fa",
+   "95169f68-7577-4e72-9480-91c090533352",
    "951c95f8-49d4-4e72-a517-561b1f8eb90b",
    "95e903c1-7984-450a-a6b3-6a1b964ea395",
    "96010f2a-3ce6-4e99-b288-cfc44a1da597",
@@ -4010,6 +4038,7 @@
    "e84037db-8dc6-4c58-9030-da864b3f91f7",
    "e8a2e4f6-c996-4dd7-8b65-a07164d8687f",
    "e910dca1-f224-4f47-ae80-f36a38134a77",
+   "e9184d53-36ad-458d-ad6b-a89cad1683a1",
    "e91b385e-5b64-4be2-b12f-ca9a1bbb5ba7",
    "e928ea13-8949-40e1-8824-a0f3d01a4f79",
    "e987f2f3-59eb-4195-9ada-3af14605daf8",
@@ -4082,9 +4111,9 @@
    "ff6210c6-36c4-4238-bad5-cc0904fd83b8",
    "ffaafeca-4d7d-48ca-9c2b-389ab7b0243c"
   ],
-  "laatste_poging": "2026-12-07T16:09Z",
+  "laatste_poging": "2026-12-08T15:51Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-07T16:09Z"
+  "opgehaald": "2026-12-08T15:51Z"
  },
  "toezeggingen": {
   "aantal_op_portaal": 1840,
@@ -5935,13 +5964,12 @@
    "ffcd8031-fc12-4087-a98b-639c8fe3b50e",
    "ffd4b4a3-dffe-4d92-89e0-048a27587f42"
   ],
-  "laatste_poging": "2026-12-07T16:09Z",
+  "laatste_poging": "2026-12-08T15:51Z",
   "nulmeting": "2026-11-24T13:55Z",
-  "opgehaald": "2026-12-07T16:09Z"
+  "opgehaald": "2026-12-08T15:51Z"
  },
  "zoeken": {
   "huisvestingsverordening": {
-   "fout": "HTTP 429 bij 'huisvestingsverordening' pagina 1",
    "gezien": [
     "0e38c62f-0c0b-4ec8-b7d0-3404af564b9d",
     "10085a39-c672-464e-8ba5-ed9fb1c29fb7",
@@ -5977,12 +6005,11 @@
     "https://nijmegen.bestuurlijkeinformatie.nl/Agenda/Index/54e5d949-4876-4978-bbb3-57b700fba345#21837380-36d7-4ddc-a733-d67a30ba4fab",
     "https://nijmegen.bestuurlijkeinformatie.nl/Agenda/Index/54e5d949-4876-4978-bbb3-57b700fba345#3092a464-98ab-49f7-bd34-eac7fe1eb64d"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-08T15:51Z"
   },
   "kamerverhuur": {
-   "fout": "HTTP 429 bij 'kamerverhuur' pagina 1",
    "gezien": [
     "0189075a-de8d-4f11-ace0-a21b9df9b4eb",
     "06fb63ea-835e-409e-bdaa-63a651b9e60c",
@@ -6003,6 +6030,7 @@
     "79e413c0-a76b-43f2-9bab-944705807d60",
     "7b8fbdf5-538f-47f9-9e61-b54fb0456482",
     "8cf7dbf4-6bdc-48be-b939-45944e21de03",
+    "a6a0d394-7803-4cc8-b705-617a606314dd",
     "af984524-9227-4629-b35e-59de3697417b",
     "b1161268-994c-4934-989d-3e323a43d16d",
     "b26279c2-78fe-4628-9544-cb5cc06a1d77",
@@ -6016,9 +6044,9 @@
     "f44bd0d5-f1fc-4618-9725-014cbbda4508",
     "ff611639-511c-46b7-8d1c-9449087919af"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-08T15:51Z"
   },
   "middenhuur": {
    "gezien": [
@@ -6055,9 +6083,9 @@
     "f595ded0-4440-47a5-b92b-efd7b1cd9ca8",
     "f9ea446e-3674-4d72-9f60-ca3944a212ab"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-07T16:09Z"
+   "opgehaald": "2026-12-08T15:51Z"
   },
   "onzelfstandig*": {
    "gezien": [
@@ -6095,9 +6123,9 @@
     "f44bd0d5-f1fc-4618-9725-014cbbda4508",
     "ff611639-511c-46b7-8d1c-9449087919af"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-07T16:09Z"
+   "opgehaald": "2026-12-08T15:51Z"
   },
   "opkoopbescherming": {
    "gezien": [
@@ -6131,14 +6159,14 @@
     "eb7fa1ef-60aa-42aa-a877-6d8bc161535f",
     "ec28e311-398e-4d95-8dfb-58e6f38274b7",
     "efea92d0-6c07-4fd6-bc11-d0e9a6121251",
+    "f17c91be-b07c-44d7-832a-7c79d143af41",
     "f44bd0d5-f1fc-4618-9725-014cbbda4508"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-07T16:09Z"
+   "opgehaald": "2026-12-08T15:51Z"
   },
   "optoppen": {
-   "fout": "HTTP 429 bij 'optoppen' pagina 1",
    "gezien": [
     "00c83ebd-370b-4afb-abba-6a0de0e5e49a",
     "10fd1d4b-e7a7-4d07-8e3b-89b5eeb9feb6",
@@ -6179,9 +6207,9 @@
     "f678f086-8acb-475e-96f0-1945c55e022a",
     "fa8d223a-8960-44f9-8893-cf20e1bb07ca"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-08T15:51Z"
   },
   "plint*": {
    "gezien": [
@@ -6220,12 +6248,11 @@
     "f44bd0d5-f1fc-4618-9725-014cbbda4508",
     "ff611639-511c-46b7-8d1c-9449087919af"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-07T16:09Z"
+   "opgehaald": "2026-12-08T15:51Z"
   },
   "short stay": {
-   "fout": "HTTP 429 bij 'short stay' pagina 2",
    "gezien": [
     "0189075a-de8d-4f11-ace0-a21b9df9b4eb",
     "16644c58-8c1d-4c88-8b00-8df2370870da",
@@ -6258,9 +6285,9 @@
     "edf18495-c1ae-4b68-9a38-cc711def7aff",
     "f76b50dc-b73e-4912-9fac-ca961ab41048"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-08T15:51Z"
   },
   "verkamer*": {
    "gezien": [
@@ -6295,14 +6322,14 @@
     "d3404cb3-bf50-448f-9c47-85a920df20ff",
     "da7f7bbc-f998-42ad-ac07-b55e56d3ecee",
     "e32bab60-b90f-45f8-af97-dce24779a2b9",
-    "eb7fa1ef-60aa-42aa-a877-6d8bc161535f"
+    "eb7fa1ef-60aa-42aa-a877-6d8bc161535f",
+    "fe785dfb-e959-483b-8ce5-f1ce8ac76728"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-07T16:09Z"
+   "opgehaald": "2026-12-08T15:51Z"
   },
   "woningsplitsing": {
-   "fout": "HTTP 429 bij 'woningsplitsing' pagina 2",
    "gezien": [
     "098e8580-61b9-4059-b2d6-19c8514d4893",
     "0e38c62f-0c0b-4ec8-b7d0-3404af564b9d",
@@ -6335,9 +6362,9 @@
     "e4549580-2d98-4f20-9846-707747556d13",
     "ec28e311-398e-4d95-8dfb-58e6f38274b7"
    ],
-   "laatste_poging": "2026-12-07T16:09Z",
+   "laatste_poging": "2026-12-08T15:51Z",
    "nulmeting": "2026-11-24T21:13Z",
-   "opgehaald": "2026-12-06T13:54Z"
+   "opgehaald": "2026-12-08T15:51Z"
   }
  },
  "zoeken_titels": [
@@ -6347,6 +6374,7 @@
   "1besluitlijstbindendadviesbijomgevingsvergunningbuitenplanseomgevingsplanactivit",
   "1ladderonderbouwinggeanonimiseerd",
   "20102026adviesbriefauditcommissieoverdestadsbegroting20272030",
+  "20250722aanbevelingenombudsman22juli2025inzakebriefadressennageslaagdeombudsbemi",
   "2bopabroerstraat16nijmegen",
   "2bopabroerstraat32",
   "2evaluatiebindendadviesrecht2026",
