@@ -888,3 +888,27 @@ waarom: 7 december 2026. Twee keer heette een veld anders dan in de API:
   geweest.
 proef: bag3d:velden die in geen enkel pand van versie; bag3d:zonder pand van deze versie heet het toch gemeten
 soort: gegevens
+
+---
+eis: Een besluit dat buiten behandeling is gesteld of geweigerd, telt als
+  zodanig en niet als "onbekend", zodra de publicatie dat in een hele zin of
+  in de titel zegt.
+waarom: 9 december 2026. De brief meldde bij Hugo de Grootstraat 15
+  (gmb-2026-571098) "uitkomst niet bekend", terwijl de publicatie "Afgebroken
+  buiten behandeling" zei. Van de 16 publicaties op "onbekend" waren er 15
+  buiten behandeling en 1 geweigerd; 13 zeiden het al in de titel. De regels
+  zijn afgelezen van vier echte publicaties; het losse woord beslist nog
+  steeds niets.
+proef: besluit:afgebroken buiten behandeling; besluit:besloot te weigeren; besluit:de titel zet buiten behandeling vooraan; publicatievelden:onbekend met oude regels opnieuw
+soort: gegevens
+
+---
+eis: Elk besluit dat in de lijst van de laatste dertig dagen staat, wordt
+  gelezen, ook als het buiten de soorten van het archief valt.
+waarom: 9 december 2026. De brief noemde de kelder aan Javastraat 60
+  (gmb-2026-570361, gmb-2026-570344) met "uitkomst niet bekend". Beide
+  publicaties zeiden "verleend", maar ze stonden niet in het archief en waren
+  dus nooit gelezen. Op die dag stonden er 114 besluiten in de lijst die het
+  archief niet kende.
+proef: publicatievelden:een besluit buiten het archief wordt gelezen
+soort: gegevens
