@@ -25,6 +25,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 
 import sys
 import time
@@ -302,57 +303,179 @@ def haal_landelijk():
 # Landelijke wetgeving in wording. Een persbericht zegt wat het kabinet wil,
 # het Staatsblad zegt wat er is aangenomen. Dat verschil telt: een voorgesteld
 # tarief is geen tarief.
+#
+# UITGEBREID (9 december 2026). De zes oorspronkelijke termen misten wat er
+# dit jaar voor een verhuurder verscheen: de Wet versterking regie
+# volkshuisvesting (Stb. 2026, 155 tot en met 157, verplicht een
+# urgentieregeling in de huisvestingsverordening), de wijziging van het
+# Besluit energieprestatievergoeding huur (Stb. 2026, 401) en de nieuwe
+# regels voor servicekosten (Stb. 2025, 156, per 1 januari 2027). En sinds de
+# verhuizing naar deze repo op 11 november meldde deze functie niets, ook
+# niet de Regeling huurtoeslaggrenzen 2027 (Stcrt. 2026, 39507, 13 november),
+# terwijl die titel "Besluit op de huurtoeslag" bevat. Zie RIJK_ZELFTOETS.
 RIJKSTERMEN = [
     ("overdrachtsbelasting", "het tarief in de aankoopkosten"),
-    ("huurprijzen woonruimte", "het puntenstelsel en de huurgrenzen"),
+    # "huurprijzen" in plaats van "huurprijzen woonruimte": de wet, het
+    # besluit en de uitvoeringsregeling heten allemaal "... huurprijzen
+    # woonruimte", maar een wijzigingsregeling noemt soms alleen het besluit
+    # ("Besluit huurprijzen").
+    ("huurprijzen", "het puntenstelsel en de huurgrenzen"),
+    ("huurverhoging", "de maximale jaarlijkse huurverhoging"),
     ("huurtoeslag", "de grenzen waarbinnen je huurder toeslag krijgt"),
     ("goed verhuurderschap", "verplichtingen voor verhuurders"),
     ("betaalbare huur", "de regulering van de middenhuur"),
+    ("vaste huurcontracten", "tijdelijke en vaste huurcontracten"),
+    ("tijdelijke huurovereenkomst", "tijdelijke en vaste huurcontracten"),
+    ("servicekosten", "wat je naast de kale huur mag rekenen"),
+    ("energieprestatievergoeding", "de vergoeding voor zeer zuinige woningen"),
+    ("huurcommissie", "de procedure bij een huurgeschil"),
+    ("regie volkshuisvesting", "de huisvestingsverordening en de "
+                               "volkshuisvestingsprogramma's"),
+    ("huisvestingswet", "opkoopbescherming, splitsen en omzetten"),
+    ("bouwwerken leefomgeving", "bouwregels, brandveiligheid en energielabels"),
+    ("waardering onroerende zaken", "de WOZ, waaraan de WWS-punten en de "
+                                    "grenzen voor kamerverhuur hangen"),
     ("box 3", "de belasting op vermogen bij prive-bezit"),
 ]
 
+# Publicaties die de zoekvraag terug moet vinden. Elke ronde zoekt hij ze
+# opnieuw, met hun eigen term en een venster rond hun datum, en legt vast of
+# dat lukte. Vindt hij een bekend stuk niet terug, dan is de zoekvraag fout
+# en niet de wereld stil. Zo meet de dienst zelf wat werkt, in plaats van mijn
+# vermoeden (de werkomgeving van Claude mag repository.overheid.nl niet
+# bevragen; de runner wel). Data: de dag van ondertekening; het venster loopt
+# dertig dagen door, want publicatie volgt later.
+RIJK_ZELFTOETS = [
+    ("huurtoeslag", "stcrt-2026-39507", "2026-11-12"),
+    ("energieprestatievergoeding", "stb-2026-401", "2026-11-17"),
+    ("huurprijzen", "stb-2026-267", "2026-09-10"),
+    ("regie volkshuisvesting", "stb-2026-155", "2026-06-24"),
+]
 
-def rijkspublicaties(dagen=7):
+RE_RIJK_ID = re.compile(r"\b((?:stb|stcrt)-\d{4}-\d+)\b")
+RIJK_STANDAARD_DAGEN = 7
+RIJK_MAX_DAGEN = 60
+RIJK_GEMELD_DAGEN = 120
+
+
+def rijk_venster(vandaag, laatst_geslaagd, standaard=RIJK_STANDAARD_DAGEN,
+                 maximum=RIJK_MAX_DAGEN):
+    """
+    Vanaf welke dag de landelijke publicaties worden gezocht.
+
+    Terug tot de laatste ronde waarin elke zoekterm een antwoord gaf,
+    minstens `standaard` dagen, hoogstens `maximum`. WAAROM (9 december
+    2026): het venster stond vast op zeven dagen bij een ronde per week.
+    Mislukt een zondag, dan was die week weg; zo ging het ook met de brief in
+    september (VERBETERLIJST van de brief, venster_vanaf).
+    """
+    vanaf = vandaag - dt.timedelta(days=standaard)
+    try:
+        laatst = dt.date.fromisoformat(laatst_geslaagd or "")
+        vanaf = min(vanaf, laatst - dt.timedelta(days=1))
+    except ValueError:
+        pass
+    return max(vanaf, vandaag - dt.timedelta(days=maximum))
+
+
+def rijk_query(term, vanaf, tot=None):
+    """
+    De zoekvraag voor een term.
+
+    Zonder dt.type: dat filter noemde "Wet", "AMvB", "Regeling" en "Besluit",
+    en of de dienst die waarden zo kent, is nooit gemeten. Sinds 11 november
+    gaf deze functie niets. Welke publicaties landelijk zijn, beslist nu het
+    kenmerk (stb- of stcrt-), dat in elk record staat.
+    """
+    q = (f'c.product-area==officielepublicaties and dt.title all "{term}" '
+         f'and dt.date>="{vanaf}"')
+    if tot:
+        q += f' and dt.date<="{tot}"'
+    return q
+
+
+def rijk_kenmerk(rec):
+    """stb-JJJJ-N of stcrt-JJJJ-N uit een record, of ""."""
+    tekst = " ".join((el.text or "") for el in rec.iter())
+    m = RE_RIJK_ID.search(tekst)
+    return m.group(1) if m else ""
+
+
+def rijkspublicaties(vanaf, bevraag=None, tot=None):
     """
     Wetgeving en regelingen op rijksniveau die deze portefeuille raken.
 
-    We zoeken in het Staatsblad en de Staatscourant, dus in wat daadwerkelijk
-    is gepubliceerd. Kamerstukken laten we buiten beschouwing: daar staat te
-    veel in dat nooit wet wordt.
+    Geeft (gevonden, mislukt): de publicaties uit het Staatsblad en de
+    Staatscourant, en de termen waarvoor de dienst geen antwoord gaf. "Geen
+    antwoord" en "niets gevonden" krijgen niet hetzelfde woord: alleen een
+    ronde zonder mislukte termen mag het venster opschuiven. Kamerstukken
+    blijven buiten beschouwing: daar staat te veel in dat nooit wet wordt.
     """
-    vanaf = (dt.date.today() - dt.timedelta(days=dagen)).isoformat()
-    gevonden = []
+    bevraag = bevraag or bevraag_sru
+    gevonden, mislukt = {}, []
     for term, waarom in RIJKSTERMEN:
-        # "any" splitst de term op losse woorden, waardoor "box 3" matcht op
-        # elke titel met een 3 erin en "huurprijzen woonruimte" op alles met
-        # het woord woonruimte. Met "all" moeten alle woorden voorkomen.
-        query = (f'c.product-area==officielepublicaties and '
-                 f'(dt.type=="Wet" or dt.type=="AMvB" or dt.type=="Regeling" or '
-                 f'dt.type=="Besluit") and '
-                 f'dt.title all "{term}" and dt.date>="{vanaf}"')
-        root = bevraag_sru(query)
+        root = bevraag(rijk_query(term, vanaf, tot))
+        if root is None:
+            mislukt.append(term)
+            continue
         for rec in records(root):
             titel = _tekst(rec, "title")
-            if not titel:
+            kenmerk = rijk_kenmerk(rec)
+            if not titel or not kenmerk:
                 continue
             # Alle woorden van de term moeten in de titel staan. De SRU is
             # soms ruimhartig; zo houden we alleen de echte treffers over.
             woorden_t = [w for w in term.lower().split() if len(w) > 2]
             if woorden_t and not all(w in titel.lower() for w in woorden_t):
                 continue
-            gevonden.append({
+            gevonden.setdefault(kenmerk, {
+                "kenmerk": kenmerk,
                 "titel": titel,
                 "datum": _tekst(rec, "date") or _tekst(rec, "available"),
                 "soort": _tekst(rec, "type"),
                 "waarom": waarom,
-                "url": _tekst(rec, "preferredUrl") or _tekst(rec, "publicatieurl"),
+                "url": (_tekst(rec, "preferredUrl")
+                        or f"https://zoek.officielebekendmakingen.nl/"
+                           f"{kenmerk}.html"),
             })
         time.sleep(1)
-    # Ontdubbelen op titel
-    uniek = {}
-    for g in gevonden:
-        uniek.setdefault(g["titel"], g)
-    return list(uniek.values())
+    return list(gevonden.values()), mislukt
+
+
+def rijk_zelftoets(bevraag=None):
+    """
+    Vindt de zoekvraag de publicaties uit RIJK_ZELFTOETS terug?
+
+    Per kenmerk "gevonden", "niet gevonden" of "geen antwoord".
+    """
+    bevraag = bevraag or bevraag_sru
+    uit = {}
+    for term, kenmerk, datum in RIJK_ZELFTOETS:
+        d = dt.date.fromisoformat(datum)
+        root = bevraag(rijk_query(term, d.isoformat(),
+                                  (d + dt.timedelta(days=30)).isoformat()))
+        if root is None:
+            uit[kenmerk] = "geen antwoord"
+        else:
+            uit[kenmerk] = ("gevonden" if any(rijk_kenmerk(r) == kenmerk
+                                              for r in records(root))
+                            else "niet gevonden")
+        time.sleep(1)
+    return uit
+
+
+def rijk_nieuw(items, gemeld, vandaag):
+    """
+    Alleen wat nog niet gemeld is, en de bijgewerkte lijst van gemelde
+    kenmerken. Nodig sinds het venster langer kan zijn dan een week: zonder
+    deze lijst komt hetzelfde stuk elke ronde terug.
+    """
+    grens = (vandaag - dt.timedelta(days=RIJK_GEMELD_DAGEN)).isoformat()
+    gemeld = {k: d for k, d in (gemeld or {}).items() if d >= grens}
+    nieuw = [it for it in items if it["kenmerk"] not in gemeld]
+    for it in nieuw:
+        gemeld[it["kenmerk"]] = vandaag.isoformat()
+    return nieuw, gemeld
 
 
 def bevraag_sru(query, aantal=25):
@@ -376,11 +499,32 @@ def bevraag_sru(query, aantal=25):
     return None
 
 
-def render_rijk(items):
-    """Alleen tonen als er iets is gepubliceerd."""
-    if not items:
+def render_rijk(items, mislukt=(), zelftoets=None, vanaf=""):
+    """
+    Alleen tonen als er iets is gepubliceerd, of als het zoeken niet deugde.
+
+    Een mislukte term of een bekende publicatie die niet terugkomt, is een
+    melding waard: dan weten we niet of er iets is verschenen. Een ronde
+    zonder treffers en zonder fouten blijft stil.
+    """
+    kwijt = sorted(k for k, v in (zelftoets or {}).items()
+                   if v == "niet gevonden")
+    if not items and not mislukt and not kwijt:
         return []
     r = ["", "### Landelijke regelgeving gepubliceerd", ""]
+    if mislukt:
+        r.append(f"_Niet gezocht, de dienst gaf geen antwoord: "
+                 f"{', '.join(mislukt)}. Deze termen komen de volgende ronde "
+                 f"opnieuw aan bod vanaf {vanaf}._")
+        r.append("")
+    if kwijt:
+        r.append(f"_Let op: de zoekvraag vond {', '.join(kwijt)} niet terug, "
+                 f"terwijl die publicaties bestaan. Wat hieronder staat (of "
+                 f"ontbreekt) is dus niet volledig; zie RIJK_ZELFTOETS in "
+                 f"regelgeving_monitor.py._")
+        r.append("")
+    if not items:
+        return r
     for it in items:
         r.append(f"- **{it['titel']}**"
                  + (f" ({it['soort']}, {it['datum'][:10]})" if it.get("datum") else "")
@@ -409,6 +553,34 @@ def schrijf_status(status):
             json.dump(status, f, ensure_ascii=False, indent=1, sort_keys=True)
     except Exception as e:
         print(f"Kon {STATUS_PAD} niet schrijven: {e}", file=sys.stderr)
+
+
+RE_CVDR_VERSIE = re.compile(r"^(CVDR\d+)_(\d+)$")
+
+
+def versies_samenvoegen(wijzigingen, nieuw):
+    """
+    Een regeling een keer melden, niet een keer per versie.
+
+    WAAROM (9 december 2026). De melding van 22 november zette "Omgevingsplan
+    gemeente Nijmegen is gewijzigd" zeven keer onder elkaar. CVDR geeft elke
+    versie van een regeling als eigen record (CVDR696550_1 tot en met _7), en
+    bij een wijziging krijgen ze allemaal dezelfde datum. Nu houden we per
+    regeling alleen de hoogste versie over; is die nieuw, dan meldt die het.
+    """
+    def basis(sleutel):
+        m = RE_CVDR_VERSIE.match(str(sleutel))
+        return (m.group(1), int(m.group(2))) if m else (str(sleutel), 0)
+
+    beste = {}
+    for soort, rij in ([("nieuw", n) for n in nieuw]
+                       + [("gewijzigd", w) for w in wijzigingen]):
+        b, v = basis(rij[0])
+        if b not in beste or v > beste[b][0]:
+            beste[b] = (v, soort, rij)
+    w2 = [rij for _v, soort, rij in beste.values() if soort == "gewijzigd"]
+    n2 = [rij for _v, soort, rij in beste.values() if soort == "nieuw"]
+    return w2, n2
 
 
 def render(wijzigingen, nieuw):
@@ -521,17 +693,33 @@ def main():
         elif (was.get("gewijzigd") or "") != (g.get("gewijzigd") or ""):
             wijzigingen.append((sleutel, was, g))
 
+    wijzigingen, nieuw = versies_samenvoegen(wijzigingen, nieuw)
+
+    # LANDELIJK. Het venster en de gemelde kenmerken staan in de stand.
+    vandaag = dt.date.today()
+    rijk_stand = dict(vorig.get("_rijk") or {})
+    vanaf = rijk_venster(vandaag, rijk_stand.get("laatst_geslaagd")).isoformat()
+    print(f"  landelijk vanaf {vanaf}", file=sys.stderr)
+    rijk_alles, rijk_mislukt = rijkspublicaties(vanaf)
+    rijk, rijk_stand["gemeld"] = rijk_nieuw(rijk_alles, rijk_stand.get("gemeld"),
+                                            vandaag)
+    if not rijk_mislukt:
+        rijk_stand["laatst_geslaagd"] = vandaag.isoformat()
+    zelftoets = rijk_zelftoets()
+    rijk_stand["zelftoets"] = {"datum": vandaag.isoformat(), **zelftoets}
+    print(f"  landelijk: {len(rijk_alles)} gevonden, {len(rijk)} nieuw, "
+          f"{len(rijk_mislukt)} termen zonder antwoord; zelftoets {zelftoets}",
+          file=sys.stderr)
+    huidig["_rijk"] = rijk_stand
+
     huidig["_termen"] = sorted(bekende_termen | alle_termen)
     schrijf_status(huidig)
     if basis:
         print(f"  {basis} regelingen bij {len(eerste_keer)} nieuwe zoektermen als "
               f"uitgangspunt vastgelegd, niet gemeld", file=sys.stderr)
 
-    rijk = rijkspublicaties()
-    if rijk:
-        print(f"  {len(rijk)} landelijke publicaties gevonden", file=sys.stderr)
-
-    regels = render(wijzigingen, nieuw) + render_rijk(rijk)
+    regels = render(wijzigingen, nieuw) + render_rijk(
+        rijk, rijk_mislukt, zelftoets, vanaf)
     if regels:
         for r in regels:
             print(r)
@@ -561,6 +749,87 @@ def proef():
             lijst = json.load(f)
         if [m["datum"] for m in lijst] != ["2026-11-11", "2026-11-12"]:
             fouten.append(f"een tweede melding vervangt de eerste: {lijst}")
+    # HET VENSTER VOOR LANDELIJK (9 december 2026, zie rijk_venster).
+    d = dt.date
+    for naam, uit, verwacht in (
+            ("gewone week", rijk_venster(d(2026, 12, 13), "2026-12-06"),
+             d(2026, 12, 5)),
+            ("na een gemiste zondag terug tot de laatste geslaagde",
+             rijk_venster(d(2026, 12, 13), "2026-11-29"), d(2026, 11, 28)),
+            ("nooit verder dan zestig dagen",
+             rijk_venster(d(2026, 12, 13), "2026-08-01"), d(2026, 10, 14)),
+            ("zonder stand zeven dagen", rijk_venster(d(2026, 12, 13), None),
+             d(2026, 12, 6))):
+        if uit != verwacht:
+            fouten.append(f"rijk_venster ({naam}): {uit}, verwacht {verwacht}")
+
+    # DE ZOEKVRAAG EN DE RECORDS. Nagebouwd op de vorm van de echte
+    # Regeling huurtoeslaggrenzen 2027 (Stcrt. 2026, 39507).
+    def _xml(*recs):
+        return ET.fromstring(
+            "<r>" + "".join(
+                f"<record><identifier>{k}</identifier><title>{t}</title>"
+                f"<date>{dd}</date></record>" for k, t, dd in recs) + "</r>")
+    huurtoeslag = ("stcrt-2026-39507",
+                   "Regeling van de Minister van Volkshuisvesting en Ruimtelijke "
+                   "Ordening tot wijziging van de bedragen genoemd in artikel 2a "
+                   "van het Besluit op de huurtoeslag (Regeling "
+                   "huurtoeslaggrenzen 2027)", "2026-11-13")
+    gemeente = ("gmb-2026-569940", "Beleidsregels Wet Bibob 2026 huurtoeslag",
+                "2026-12-08")
+    vragen = []
+
+    def _bevraag(q):
+        vragen.append(q)
+        if '"huurtoeslag"' in q:
+            return _xml(huurtoeslag, gemeente)
+        if '"servicekosten"' in q:
+            return None
+        return _xml()
+    items, mislukt = rijkspublicaties("2026-11-01", bevraag=_bevraag)
+    if [it["kenmerk"] for it in items] != ["stcrt-2026-39507"]:
+        fouten.append(f"rijkspublicaties: verwacht alleen de Staatscourant, "
+                      f"kreeg {[it['kenmerk'] for it in items]}")
+    if mislukt != ["servicekosten"]:
+        fouten.append(f"rijkspublicaties: geen antwoord niet als mislukt "
+                      f"gemeld: {mislukt}")
+    if any("dt.type" in q for q in vragen):
+        fouten.append("rijkspublicaties: de zoekvraag gebruikt weer dt.type, "
+                      "dat nooit is nagemeten")
+    zt = rijk_zelftoets(bevraag=_bevraag)
+    if zt.get("stcrt-2026-39507") != "gevonden" \
+            or zt.get("stb-2026-401") != "niet gevonden":
+        fouten.append(f"rijk_zelftoets: {zt}")
+    nieuw_, gemeld = rijk_nieuw(items, {"stb-2026-1": "2026-01-01"},
+                                d(2026, 12, 13))
+    if [it["kenmerk"] for it in nieuw_] != ["stcrt-2026-39507"] \
+            or "stb-2026-1" in gemeld:
+        fouten.append(f"rijk_nieuw eerste keer: {nieuw_} {gemeld}")
+    nieuw_, _g = rijk_nieuw(items, gemeld, d(2026, 12, 20))
+    if nieuw_:
+        fouten.append("rijk_nieuw: een gemeld stuk komt de volgende ronde terug")
+    if render_rijk([], [], {"stcrt-2026-39507": "gevonden"}, "2026-12-06"):
+        fouten.append("render_rijk: een stille, geslaagde ronde geeft toch een "
+                      "melding")
+    if not any("niet terug" in r for r in render_rijk(
+            [], [], {"stb-2026-401": "niet gevonden"}, "2026-12-06")):
+        fouten.append("render_rijk: een bekende publicatie die niet terugkomt, "
+                      "wordt niet gemeld")
+
+    # VERSIES VAN EEN REGELING EEN KEER (22 november 2026, zeven keer
+    # hetzelfde omgevingsplan; zie versies_samenvoegen).
+    _v = {"titel": "Omgevingsplan gemeente Nijmegen"}
+    w = [(f"CVDR696550_{n}", _v, _v) for n in range(1, 8)]
+    w2, n2 = versies_samenvoegen(w, [])
+    if [x[0] for x in w2] != ["CVDR696550_7"] or n2:
+        fouten.append(f"versies_samenvoegen: {[x[0] for x in w2]} {n2}")
+    w2, n2 = versies_samenvoegen(w, [("CVDR696550_8", _v)])
+    if w2 or [x[0] for x in n2] != ["CVDR696550_8"]:
+        fouten.append(f"versies_samenvoegen met nieuwe versie: {w2} {n2}")
+    w2, n2 = versies_samenvoegen([("BWBR0035303", _v, _v)], [])
+    if [x[0] for x in w2] != ["BWBR0035303"]:
+        fouten.append("versies_samenvoegen raakt een landelijke wet kwijt")
+
     for f in fouten:
         print(f"FOUT {f}", file=sys.stderr)
     print(f"Proef regelgeving_monitor: {len(fouten)} fouten", file=sys.stderr)

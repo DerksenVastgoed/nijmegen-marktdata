@@ -912,3 +912,26 @@ waarom: 9 december 2026. De brief noemde de kelder aan Javastraat 60
   archief niet kende.
 proef: publicatievelden:een besluit buiten het archief wordt gelezen
 soort: gegevens
+
+---
+eis: De landelijke zoektocht (Staatsblad en Staatscourant) leest terug tot
+  de laatste ronde waarin elke term een antwoord kreeg, meldt termen zonder
+  antwoord apart van "niets gevonden", en zoekt elke ronde een paar bekende
+  publicaties terug om te meten of de zoekvraag werkt.
+waarom: 9 december 2026. Sinds 11 november had de landelijke zoektocht
+  niets gemeld, ook niet de Regeling huurtoeslaggrenzen 2027 (Stcrt. 2026,
+  39507), terwijl "huurtoeslag" een zoekterm was. De zoekvraag filterde op
+  dt.type-waarden die nooit waren nagemeten, het venster was een vaste week
+  bij een ronde per week, en de Wet versterking regie volkshuisvesting,
+  het Besluit energieprestatievergoeding huur en de servicekosten vielen
+  buiten de termen.
+proef: regelgeving_monitor:rijk_venster; regelgeving_monitor:geen antwoord niet als mislukt; regelgeving_monitor:de zoekvraag gebruikt weer dt.type; regelgeving_monitor:rijk_zelftoets
+soort: gegevens
+
+---
+eis: Een regeling uit CVDR wordt een keer gemeld, niet een keer per versie.
+waarom: 22 november 2026. De melding zette "Omgevingsplan gemeente Nijmegen
+  is gewijzigd" zeven keer onder elkaar, een keer voor elke versie
+  (CVDR696550_1 tot en met _7).
+proef: regelgeving_monitor:versies_samenvoegen met nieuwe versie
+soort: gegevens
