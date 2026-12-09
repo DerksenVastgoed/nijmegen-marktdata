@@ -99,6 +99,55 @@ RE_VERWACHT = re.compile(
 ANDERS = ("weigerde", "geweigerd", "wijzen wij af", "afgewezen",
           "buiten behandeling", "ingetrokken", "van rechtswege")
 
+# DE EERSTE ECHTE AFLOPEN DIE GEEN VERLENING ZIJN.
+#
+# WAAROM (9 december 2026). De brief van die dag meldde bij Hugo de
+# Grootstraat 15 (gmb-2026-571098, bouwkundige splitsing) "uitkomst niet
+# bekend". De publicatie zegt het wel: "Afgebroken buiten behandeling voor
+# het realiseren van een bouwkundige splitsing aan Hugo de Grootstraat 15".
+# Van de 16 publicaties op "onbekend" hadden er 15 het signaal "buiten
+# behandeling" en 1 "geweigerd". Het voornemen hierboven ("zodat de eerste
+# echte weigering opvalt en wij het patroon uit dat geval kunnen halen") is
+# hiermee uitgevoerd: de zinnen hieronder zijn afgelezen van vier echte
+# publicaties, niet bedacht:
+#
+#   gmb-2026-571098  "Afgebroken buiten behandeling voor het realiseren van
+#                    een bouwkundige splitsing aan Hugo de Grootstraat 15"
+#   gmb-2025-572924  "Gemeente Nijmegen besloot om de aanvraag met kenmerk
+#                    [...] aan Tolhuis 7630, 6537RV Nijmegen niet te
+#                    behandelen" (titel: "Buiten behandelingstelling ...")
+#   gmb-2026-326204  titel "Buiten behandelingstelling Kamerverhuurvergunning,
+#                    aan van Heutszstraat 2, 6521CW Nijmegen"
+#   gmb-2026-465994  "Gemeente Nijmegen besloot een vergunning voor tijdelijke
+#                    verhuur te weigeren." en "De vergunning wordt geweigerd
+#                    omdat ..."
+#
+# Het losse woord blijft een signaal en beslist niets (zie ANDERS). Alleen de
+# hele zin beslist. Staat er ook een verlening in, dan weten wij het niet en
+# blijft het "onbekend".
+RE_BUITEN_BEHANDELING = re.compile(
+    r"(Afgebroken buiten behandeling"
+    r"|besloot om de aanvraag\b[^.]{0,200}?\bniet te behandelen)", re.I)
+# Zelfde vorm als "Afgebroken buiten behandeling", afgelezen van gmb-2026-358650
+# (Dunklerstraat en Wagenaarstraat): "Afgebroken ingetrokken voor 'Plaatsen
+# bouwobjecten ...'. Dit besluit namen wij op 23 juli 2026".
+RE_INGETROKKEN = re.compile(r"Afgebroken ingetrokken", re.I)
+RE_GEWEIGERD = re.compile(
+    r"(besloot een vergunning\b[^.]{0,200}?\bte weigeren"
+    r"|De vergunning wordt geweigerd)", re.I)
+# De nieuwe titels zetten de afloop vooraan in plaats van achter " - ".
+# Beide vormen afgelezen van het archief op 9 december 2026: 13 titels met
+# "Buiten behandelingstelling", 1 met "Buiten behandeling laten aanvraag"
+# (gmb-2026-550897, Buurmansweg 46).
+TITEL_BEGIN = {"buiten behandelingstelling": "buiten behandeling",
+               "buiten behandeling laten": "buiten behandeling"}
+
+# Welke versie van de regels een publicatie las. Een publicatie die op
+# "onbekend" uitkwam met een oudere versie wordt nog een keer gelezen, want
+# de tekst is niet veranderd maar ons lezen wel. Verhoog dit getal alleen
+# als een nieuwe regel een "onbekend" kan oplossen.
+REGELS_VERSIE = 2
+
 # DE STATUS IN DE TITEL, VAN VOOR DE NIEUWE OMGEVINGSWET.
 #
 # Tot in 2023 schreef Nijmegen de afloop achter in de titel: "Adagiostraat 63
@@ -135,7 +184,11 @@ def status_uit_titel(titel):
     (status, uitkomst) uit het laatste deel van een oude titel, of None als
     de titel geen bekende status heeft. uitkomst is leeg bij een fase.
     """
-    if " - " not in (titel or ""):
+    t = (titel or "").strip()
+    for begin, uitkomst in TITEL_BEGIN.items():
+        if t.lower().startswith(begin):
+            return t[:len(begin)], uitkomst
+    if " - " not in t:
         return None
     staart = titel.rsplit(" - ", 1)[-1].strip()
     if staart.lower() not in STATUS_TITEL:
@@ -210,8 +263,18 @@ def velden_uit(tekst):
         "verwacht_besluit": "",
     }
     anders = [w for w in ANDERS if w in t.lower()]
-    if RE_VERLEEND.search(t):
-        uit["uitkomst"] = "verleend"
+    afloop = [naam for naam, patroon in (("verleend", RE_VERLEEND),
+                                         ("buiten behandeling",
+                                          RE_BUITEN_BEHANDELING),
+                                         ("geweigerd", RE_GEWEIGERD),
+                                         ("ingetrokken", RE_INGETROKKEN))
+              if patroon.search(t)]
+    if len(afloop) == 1:
+        uit["uitkomst"] = afloop[0]
+    elif len(afloop) > 1:
+        # Twee aflopen in een tekst: dat hebben wij nooit gezien, en dan
+        # kiezen wij niet.
+        uit["uitkomst"] = "onbekend"
     elif anders:
         # GEEN OORDEEL ZONDER BEWIJS. Wij kennen de woorden van een
         # weigering niet, dus zeggen wij "onbekend" en melden wat er stond.
@@ -499,6 +562,56 @@ def proef():
     check("geen gok bij een onbekende afloop", w["uitkomst"], "onbekend")
     check("signaal erbij", w["signalen"], "geweigerd")
     check("zaaknummer blijft", w["zaaknummer"], "Z2026-00000001")
+
+    # 4c. DE ECHTE ZINNEN VAN EEN AFLOOP DIE GEEN VERLENING IS.
+    # Afgelezen van gmb-2026-571098, gmb-2025-572924 en gmb-2026-465994 op 9
+    # december 2026. Zie RE_BUITEN_BEHANDELING.
+    hugo = velden_uit(
+        "Besluit voor het realiseren van een bouwkundige splitsing , aan Hugo "
+        "de Grootstraat 15, 6522DC Nijmegen Afgebroken buiten behandeling "
+        "Afgebroken buiten behandeling voor het realiseren van een "
+        "bouwkundige splitsing aan Hugo de Grootstraat 15, 6522DC Nijmegen. "
+        "Dit besluit namen wij op 4 december 2026 voor de aanvraag met "
+        "zaaknummer Z2026-00003421.")
+    check("afgebroken buiten behandeling", hugo["uitkomst"],
+          "buiten behandeling")
+    check("besluitdatum bij buiten behandeling", hugo["besluitdatum"],
+          "2026-12-04")
+    tolhuis = velden_uit(
+        "Gemeente Nijmegen besloot om de aanvraag met kenmerk Z2025-00012345 "
+        "aan Tolhuis 7630, 6537RV Nijmegen niet te behandelen.")
+    check("besloot niet te behandelen", tolhuis["uitkomst"],
+          "buiten behandeling")
+    kanunnik = velden_uit(
+        "Gemeente Nijmegen besloot een vergunning voor tijdelijke verhuur te "
+        "weigeren. De vergunning wordt geweigerd omdat de woning op dit "
+        "moment nog geen drie maanden te koop staat in een gunstige "
+        "woningmarkt. Dit besluit namen wij op 2 oktober 2026 voor de "
+        "aanvraag met zaaknummer Z2026-00004641.")
+    check("besloot te weigeren", kanunnik["uitkomst"], "geweigerd")
+    check("afgebroken ingetrokken", velden_uit(
+        "Afgebroken ingetrokken voor 'Plaatsen bouwobjecten nabij kruising "
+        "Dunklerstraat en Wagenaarstraat te Nijmegen van 17-08-26 t/m "
+        "24-12-27'. Dit besluit namen wij op 23 juli 2026 voor de aanvraag "
+        "met zaaknummer Z2026-00003050.")["uitkomst"], "ingetrokken")
+    # Twee aflopen in een tekst: geen keuze.
+    check("verleend en geweigerd tegelijk", velden_uit(
+        "Gemeente Nijmegen verleende een omgevingsvergunning. De vergunning "
+        "wordt geweigerd omdat het niet mag.")["uitkomst"], "onbekend")
+    # Het verleende besluit van Hatertseweg 338 blijft verleend; de vaste
+    # tekst over intrekken is geen afloop.
+    check("Hatertseweg blijft verleend", velden_uit(besluit)["uitkomst"],
+          "verleend")
+    check("de titel zet buiten behandeling vooraan", met_titel(
+        _onbekend := {"uitkomst": "onbekend", "signalen": "buiten behandeling"},
+        "Buiten behandelingstelling Kamerverhuurvergunning, aan van Heutszstraat "
+        "2, 6521CW Nijmegen")["uitkomst"], "buiten behandeling")
+    check("buiten behandeling laten in de titel", met_titel(
+        _onbekend, "Buiten behandeling laten aanvraag omgevingsvergunning "
+        "voor het verbouwen van de woning")["uitkomst"], "buiten behandeling")
+    check("een gewone besluittitel zegt niets", status_uit_titel(
+        "Besluit voor het realiseren van een bouwkundige splitsing , aan Hugo "
+        "de Grootstraat 15, 6522DC Nijmegen"), None)
 
     # 5. EEN DATUM IN WOORDEN WORDT EEN DATUM OM MEE TE REKENEN.
     check("datum", datum("13 november 2026"), "2026-11-13")

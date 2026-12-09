@@ -66,8 +66,23 @@ def nog_te_doen(archief_rijen, bekend):
     stukken nog ter inzage liggen, en omdat een ronde die halverwege stopt
     dan het nuttigste deel af heeft.
     """
-    uit = [r for r in archief_rijen if r["gmb"] not in bekend]
+    uit = [r for r in archief_rijen
+           if r["gmb"] not in bekend or opnieuw_lezen(bekend[r["gmb"]])]
     return sorted(uit, key=lambda r: r.get("datum") or "", reverse=True)
+
+
+def opnieuw_lezen(v):
+    """
+    Of een vastgelegde publicatie nog een keer gelezen moet worden.
+
+    Alleen als zij op "onbekend" uitkwam met een oudere versie van de regels
+    in besluit.py. De tekst verandert niet, maar ons lezen wel: op 9 december
+    2026 stonden er 16 op "onbekend", waarvan 15 met een zin die nu herkend
+    wordt (zie besluit.RE_BUITEN_BEHANDELING). "Eenmaal gezien is genoeg"
+    blijft gelden voor alles wat wel een uitkomst of geen afloop heeft.
+    """
+    return ((v or {}).get("uitkomst") == "onbekend"
+            and (v or {}).get("gelezen_met", 1) < besluit.REGELS_VERSIE)
 
 
 def stand_van(velden):
@@ -200,6 +215,45 @@ def haal_tekst(gmb):
                   + (f_meta or "bestaat")), ""
 
 
+RECENT = "bekendmakingen_recent.json"
+
+
+def besluiten_uit_recent(pad=RECENT, al=()):
+    """
+    De besluiten uit de lijst van de laatste dertig dagen die niet in ons
+    archief staan, in dezelfde vorm als bijlagen.uit_archief.
+
+    WAAROM (9 december 2026). Het archief houdt alleen de soorten bij waar de
+    brief per pand iets mee doet. De brief noemt elke ochtend ook besluiten
+    daarbuiten, zoals de kelder aan Javastraat 60 (gmb-2026-570361 en
+    gmb-2026-570344). Die werden nooit gelezen, en de brief schreef "uitkomst
+    niet bekend" terwijl beide publicaties "verleend" zeiden. Niet gelezen
+    kreeg zo het woord van gelezen-en-niet-herkend.
+
+    Alleen besluiten: een aanvraag heeft geen afloop. Het pand blijft leeg,
+    want daarvoor is het archief er; de brief zoekt hier op publicatienummer.
+    """
+    try:
+        with open(pad, encoding="utf-8") as f:
+            recs = (json.load(f) or {}).get("records") or []
+    except Exception:
+        return []
+    al = set(al)
+    uit = []
+    for r in recs:
+        if not isinstance(r, dict):
+            continue
+        if not (r.get("titel") or "").strip().lower().startswith("besluit"):
+            continue
+        m = bijlagen.GMB.search(r.get("url") or "")
+        if not m or m.group(1).lower() in al:
+            continue
+        al.add(m.group(1).lower())
+        uit.append({"gmb": m.group(1).lower(), "datum": r.get("datum") or "",
+                    "pand": "", "titel": (r.get("titel") or "")[:70]})
+    return uit
+
+
 def titels_uit_archief(pad=bijlagen.ARCHIEF):
     """
     {gmb: volledige titel} uit het archief. bijlagen.uit_archief kapt de
@@ -240,6 +294,7 @@ def ronde(minuten=10, maximaal=0, pad=PAD, tempo=0.4, stand_pad=STAND):
     bekend = lees(pad)
     vorige = lees(stand_pad).get("mislukt") or {}
     rijen = bijlagen.uit_archief(soorten=None)
+    rijen += besluiten_uit_recent(al=[r["gmb"] for r in rijen])
     todo = nog_te_doen(rijen, bekend)
     if maximaal:
         todo = todo[:maximaal]
@@ -267,6 +322,7 @@ def ronde(minuten=10, maximaal=0, pad=PAD, tempo=0.4, stand_pad=STAND):
         v["pand"] = r.get("pand", "")
         v["datum"] = r.get("datum", "")
         v["gezien"] = dt.date.today().isoformat()
+        v["gelezen_met"] = besluit.REGELS_VERSIE
         bekend[r["gmb"]] = v
         gedaan += 1
         time.sleep(tempo)
@@ -345,6 +401,41 @@ def proef():
     check("alles bekend", nog_te_doen(rijen, {r["gmb"]: {} for r in rijen}),
           [])
     check("niets bekend", len(nog_te_doen(rijen, {})), 3)
+    # 1b. ONBEKEND MET OUDE REGELS WORDT NOG EEN KEER GELEZEN, de rest niet.
+    # Zo stond gmb-2026-571098 (Hugo de Grootstraat 15) er op 9 december 2026:
+    # zonder gelezen_met, dus gelezen met versie 1.
+    oud_onb = {"uitkomst": "onbekend", "signalen": "buiten behandeling"}
+    check("onbekend met oude regels opnieuw", [r["gmb"] for r in nog_te_doen(
+        rijen, {"gmb-2026-1": {"uitkomst": "verleend"},
+                "gmb-2026-2": oud_onb,
+                "gmb-2026-3": dict(oud_onb,
+                                   gelezen_met=besluit.REGELS_VERSIE)})],
+        ["gmb-2026-2"])
+    check("een lege uitkomst wordt niet opnieuw gelezen",
+          opnieuw_lezen({"uitkomst": ""}), False)
+
+    # 1c. BESLUITEN UIT DE LAATSTE DERTIG DAGEN DIE NIET IN HET ARCHIEF STAAN.
+    # Echte records uit bekendmakingen_recent.json van 9 december 2026.
+    import tempfile
+    _rec = {"records": [
+        {"titel": "Besluit voor het realiseren van een kelder, aan Javastraat "
+                  "60, 6524ME Nijmegen", "datum": "2026-12-08",
+         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-570361.html"},
+        {"titel": "Besluit voor het realiseren van een bouwkundige splitsing "
+                  ", aan Hugo de Grootstraat 15, 6522DC Nijmegen",
+         "datum": "2026-12-08",
+         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-571098.html"},
+        {"titel": "Aanvraag voor het plaatsen van een dakkapel, aan "
+                  "Voorbeeldstraat 1", "datum": "2026-12-08",
+         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-570001.html"}]}
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as _f:
+        json.dump(_rec, _f)
+    _r = besluiten_uit_recent(_f.name, al=["gmb-2026-571098"])
+    os.unlink(_f.name)
+    check("een besluit buiten het archief wordt gelezen",
+          [x["gmb"] for x in _r], ["gmb-2026-570361"])
+    check("zonder recent-bestand niets", besluiten_uit_recent("/bestaat/niet"),
+          [])
 
     # 2. DE STAND IS EEN TELLING EN GEEN SCHATTING.
     velden = {
