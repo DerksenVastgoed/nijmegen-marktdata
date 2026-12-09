@@ -136,7 +136,7 @@ RE_GEWEIGERD = re.compile(
     r"(besloot een vergunning\b[^.]{0,200}?\bte weigeren"
     r"|De vergunning wordt geweigerd)", re.I)
 # De nieuwe titels zetten de afloop vooraan in plaats van achter " - ".
-# Beide vormen afgelezen van het archief op 9 december 2026: 12 titels met
+# Beide vormen afgelezen van het archief op 9 december 2026: 13 titels met
 # "Buiten behandelingstelling", 1 met "Buiten behandeling laten aanvraag"
 # (gmb-2026-550897, Buurmansweg 46).
 TITEL_BEGIN = {"buiten behandelingstelling": "buiten behandeling",
