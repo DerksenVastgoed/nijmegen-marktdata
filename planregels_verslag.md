@@ -1,7 +1,7 @@
 # Planregels
 
 - links in bestemmingen.json: 237
-- deze ronde opgehaald: 160
+- deze ronde opgehaald: 0
 - mislukt: 0
 - nog te doen (tijd op): 0
 - artikelen in planregels.json: 237

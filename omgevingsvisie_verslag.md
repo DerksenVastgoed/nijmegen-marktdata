@@ -94,7 +94,7 @@ Per ringbuurt, adressen uit voorraad.json per werkingsgebied:
 - Galgenveld: Nijmegen-Oost 3119
 - Altrade: Nijmegen-Oost 3102, Nijmegen-Centrum 75
 - Biezen: Nijmegen-Oud-West 5251, Nijmegen-Nieuw-West 160
-- Hunnerberg: Nijmegen-Oost 2078
+- Hunnerberg: Nijmegen-Oost 2080
 - St. Anna: Nijmegen-Midden 1780
 
 ## Ringbuurten
