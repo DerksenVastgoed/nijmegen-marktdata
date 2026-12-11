@@ -3099,6 +3099,11 @@
     "soort": "besluit kamerverhuur"
    },
    {
+    "bron": "besluit",
+    "jaar": "2026",
+    "soort": "besluit kamerverhuur"
+   },
+   {
     "bron": "melding",
     "jaar": "2026",
     "soort": "melding brandveilig gebruik"
@@ -6762,6 +6767,18 @@
     "bron": "vergunning",
     "jaar": "2016",
     "soort": "onttrekking"
+   }
+  ],
+  "buurt": "Stadscentrum",
+  "straat": "Molenstraat"
+ },
+ "molenstraat120": {
+  "adres": "Molenstraat 120",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
    }
   ],
   "buurt": "Stadscentrum",

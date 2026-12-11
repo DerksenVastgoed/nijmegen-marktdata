@@ -3,7 +3,7 @@
   "2023": 13,
   "2024": 1,
   "2025": 102,
-  "2026": 111
+  "2026": 112
  },
  "per_buurt": {
   "'t Acker": {
@@ -199,10 +199,10 @@
    "totaal": 66
   },
   "Stadscentrum": {
-   "alleen_melding_of_besluit": 37,
+   "alleen_melding_of_besluit": 38,
    "alleen_vergunning": 147,
    "beide": 6,
-   "totaal": 190
+   "totaal": 191
   },
   "Tolhuis": {
    "alleen_melding_of_besluit": 4,
