@@ -1,6 +1,6 @@
 {
- "opgehaald": "2026-12-11T17:04:26+00:00",
- "vanaf": "2026-11-11",
+ "opgehaald": "2026-12-12T00:21:41+00:00",
+ "vanaf": "2026-11-12",
  "bron": "https://repository.overheid.nl/sru",
  "records": [
   {
@@ -2992,6 +2992,12 @@
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-531532.html"
   },
   {
+   "titel": "uitschrijving basisregistratie personen",
+   "datum": "2026-11-12",
+   "type": "uitschrijving basisregistratie personen",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-527470.html"
+  },
+  {
    "titel": "Verkeersbesluit voor het aanwijzen van een gereserveerde gehandicaptenparkeerplaats aan Kleverburgstraat 19, Biezenplein 2 en Einsteinstraat 221 te Nijmegen",
    "datum": "2026-11-12",
    "type": "verkeersbesluit of -mededeling",
@@ -3160,12 +3166,6 @@
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-529296.html"
   },
   {
-   "titel": "Beschikking ambtshalve uitschrijving uit de basisregistratie personen",
-   "datum": "2026-11-12",
-   "type": "uitschrijving basisregistratie personen",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-527470.html"
-  },
-  {
    "titel": "Bekendmaking ontwerpbesluit alcoholvergunning voor een paracommerciële horeca-inrichting gelegen aan Dijkstraat 1 B, 6663 AD te Lent",
    "datum": "2026-11-12",
    "type": "andere vergunning",
@@ -3194,174 +3194,6 @@
    "datum": "2026-11-12",
    "type": "andere vergunning",
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-529351.html"
-  },
-  {
-   "titel": "Verkeersbesluit voor het instellen van tijdelijke verkeersmaatregelen in verband met de Garmin Zevenheuvelenloop op zaterdag 14 en zondag 15 november 2026 te Nijmegen",
-   "datum": "2026-11-11",
-   "type": "verkeersbesluit of -mededeling",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-526071.html"
-  },
-  {
-   "titel": "Vergunning verleend - wijziging leidinggevende alcoholvergunning Planet Awesome Nijmegen - Energieweg 102 Nijmegen",
-   "datum": "2026-11-11",
-   "type": "andere beschikking",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-526408.html"
-  },
-  {
-   "titel": "Vergunning verleend - wijziging leidinggevende alcoholvergunning Bistro de Bok - In de Betouwstraat 14 Nijmegen",
-   "datum": "2026-11-11",
-   "type": "andere beschikking",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-526380.html"
-  },
-  {
-   "titel": "Vergunning verleend - objectvergunning - 22 december 2026 t/m 3 januari 2027, stretchtent, kluisjes, toiletvoorzieningen, pagodetent, koelcontainer, foldtables en bouwhekken - De Kolk te Nijmegen",
-   "datum": "2026-11-11",
-   "type": "andere beschikking",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-526009.html"
-  },
-  {
-   "titel": "Vergunning verleend - objectvergunning - 12 december 2026 tot en met 9 januari 2027, een kerstboom - Ewartstraat te Nijmegen",
-   "datum": "2026-11-11",
-   "type": "andere beschikking",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525981.html"
-  },
-  {
-   "titel": "Melding voor het verwijderen van asbest en slopen van een een hoogspanningsruimte 10 m3 regulier op de locatie Vossenlaan 44 te Nijmegen zaaknummer Z26MA.2390",
-   "datum": "2026-11-11",
-   "type": "omgevingsmelding",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524706.html"
-  },
-  {
-   "titel": "Melding voor het verwijderen van asbest (regulier) op de locatie Nijmeegsebaan 69 te Nijmegen zaaknummer Z26MA.2443",
-   "datum": "2026-11-11",
-   "type": "omgevingsmelding",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524711.html"
-  },
-  {
-   "titel": "Melding voor het verwijderen van asbest (mutatiewoning) op de locatie Geulstraat 95 te Nijmegen zaaknummer Z26MA.2435",
-   "datum": "2026-11-11",
-   "type": "omgevingsmelding",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524710.html"
-  },
-  {
-   "titel": "Melding voor het toepassen van grond of baggerspecie op of in de landbodem op de locatie nabij Grifdijk Noord 9A te Lent zaaknummer Z26MA.2414",
-   "datum": "2026-11-11",
-   "type": "omgevingsmelding",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524708.html"
-  },
-  {
-   "titel": "Melding voor het toepassen van grond of baggerspecie op of in de landbodem op de locatie nabij Grifdijk Noord 9A te Lent zaaknummer Z26MA.2413",
-   "datum": "2026-11-11",
-   "type": "omgevingsmelding",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524707.html"
-  },
-  {
-   "titel": "Melding voor het opslaan van gevaarlijke stoffen (stookinstallatie voor standaard brandstoffen) op de locatie nabij Sionsweg 6 te Nijmegen zaaknummer Z26MA.2335",
-   "datum": "2026-11-11",
-   "type": "omgevingsmelding",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524702.html"
-  },
-  {
-   "titel": "Melding voor het melden van een nieuwe activiteit (stookinstallatie voor standaard brandstoffen) op de locatie nabij Sionsweg 6 te Nijmegen zaaknummer Z26MA.2336",
-   "datum": "2026-11-11",
-   "type": "omgevingsmelding",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524704.html"
-  },
-  {
-   "titel": "Melding gereedmelding van de woning, aan Steltsestraat 115, 6663BP Lent",
-   "datum": "2026-11-11",
-   "type": "andere melding",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-527028.html"
-  },
-  {
-   "titel": "Kennisgeving termijnverlenging Z2026-00005396, Hatertseweg 164, 6533AT Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-526813.html"
-  },
-  {
-   "titel": "Kennisgeving termijnverlenging Z2026-00004424, Grevinckstraat 4, 6525CH Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525595.html"
-  },
-  {
-   "titel": "Besluit voor het realiseren van een pakketautomaat bij een tankstation, aan Hatertseweg 340, 6533GP Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524643.html"
-  },
-  {
-   "titel": "Besluit voor het plaatsen van reclame, aan Plein 1944 140, 6511JH Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524768.html"
-  },
-  {
-   "titel": "Besluit voor de bovenwoning scheiden van de winkel en verbouwen naar vier appartementen, aan In de Betouwstraat 42, 6511GD Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525604.html"
-  },
-  {
-   "titel": "Besluit voor 'Plaatsen afzetcontainer aan de Daltonstraat 25 te Nijmegen van 03-11-26 t/m 03-01-27'",
-   "datum": "2026-11-11",
-   "type": "andere vergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525805.html"
-  },
-  {
-   "titel": "Aanvraag omgevingsvergunning voor het vervangen van kozijnen en deuren i.v.m. verduurzaming aan de Hatertseweg 608, 6535ZZ in Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525932.html"
-  },
-  {
-   "titel": "Aanvraag omgevingsvergunning voor het verbouwen en uitbreiden van de woning, aan van Peltlaan 290, 6533ZX Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524828.html"
-  },
-  {
-   "titel": "Aanvraag omgevingsvergunning voor het realiseren van padelbanen en een informatiepunt, aan Oostkanaaldijk 100, 6534 AL Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524865.html"
-  },
-  {
-   "titel": "Aanvraag omgevingsvergunning voor het realiseren van een dakkapel aan de voor en achterzijde, aan Csardasstraat 51, 6544RW Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525982.html"
-  },
-  {
-   "titel": "Aanvraag omgevingsvergunning voor het plaatsen van gevelreclame, aan Burchtstraat 61, 6511RC Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525306.html"
-  },
-  {
-   "titel": "Aanvraag omgevingsvergunning voor het plaatsen van een dakkapel, aan Slotemaker de Bruïneweg 11, 6533CE Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525857.html"
-  },
-  {
-   "titel": "Aanvraag omgevingsvergunning voor het kappen van bomen, nabij de Oostkanaaldijk, in Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-527121.html"
-  },
-  {
-   "titel": "Aanvraag omgevingsvergunning voor het aanpassen van de draagconstructie, aan Bijsterhuizen 1103A, 6546AR Nijmegen",
-   "datum": "2026-11-11",
-   "type": "omgevingsvergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-527113.html"
-  },
-  {
-   "titel": "Aanvraag bouwobjectenvergunning voor Plaatsen bouwobjecten Papengas 4 Nijmegen vanaf 04-01-2027 t/m 12-02-2027",
-   "datum": "2026-11-11",
-   "type": "andere vergunning",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-526887.html"
   }
  ],
  "fout": ""
