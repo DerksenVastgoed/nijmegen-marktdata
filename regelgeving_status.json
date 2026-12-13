@@ -949,6 +949,20 @@
   "url": "",
   "waarom": "Verordening onroerendezaakbelastingen: het OZB-tarief voor woningen en niet-woningen, dat per WOZ-waarde doorwerkt in de exploitatiekosten"
  },
+ "_rijk": {
+  "gemeld": {
+   "stb-2026-454": "2026-12-13",
+   "stcrt-2026-42157": "2026-12-13"
+  },
+  "laatst_geslaagd": "2026-12-13",
+  "zelftoets": {
+   "datum": "2026-12-13",
+   "stb-2026-155": "gevonden",
+   "stb-2026-267": "gevonden",
+   "stb-2026-401": "gevonden",
+   "stcrt-2026-39507": "gevonden"
+  }
+ },
  "_termen": [
   "afvalstoffenheffing",
   "bouw",
