@@ -163,6 +163,18 @@
   "buurt": "Stadscentrum",
   "straat": "Arksteestraat"
  },
+ "arsenaalgas8": {
+  "adres": "de Arsenaalgas 8",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   }
+  ],
+  "buurt": "Stadscentrum",
+  "straat": "de Arsenaalgas"
+ },
  "assumburgstraat2": {
   "adres": "Assumburgstraat 2",
   "bronnen": [
