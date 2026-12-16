@@ -3,7 +3,7 @@
   "2023": 13,
   "2024": 1,
   "2025": 102,
-  "2026": 113
+  "2026": 114
  },
  "per_buurt": {
   "'t Acker": {
@@ -193,10 +193,10 @@
    "totaal": 1
   },
   "St. Anna": {
-   "alleen_melding_of_besluit": 8,
+   "alleen_melding_of_besluit": 9,
    "alleen_vergunning": 57,
    "beide": 1,
-   "totaal": 66
+   "totaal": 67
   },
   "Stadscentrum": {
    "alleen_melding_of_besluit": 39,

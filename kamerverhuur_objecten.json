@@ -4168,6 +4168,18 @@
   "buurt": "St. Anna",
   "straat": "Hatertseweg"
  },
+ "hatertseweg400": {
+  "adres": "Hatertseweg 400",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   }
+  ],
+  "buurt": "St. Anna",
+  "straat": "Hatertseweg"
+ },
  "hatertseweg459": {
   "adres": "Hatertseweg 459",
   "bronnen": [
