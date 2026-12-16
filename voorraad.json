@@ -53811,6 +53811,32 @@
    "status": "Verblijfsobject in gebruik",
    "vbo": "0268010000008502"
   },
+  "0268010000008522": {
+   "adres": "de Kluijskamp 1467",
+   "bag_gezien": "2026-12-16",
+   "buurten": [],
+   "doelen": [
+    "woonfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "label": "A",
+   "label_datum": "2020-11-02",
+   "label_gezien": "2026-12-16",
+   "label_nta8800": false,
+   "oppervlakte": 104,
+   "pand": "0268100000032089",
+   "pand_bouwjaar": 1978,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "Rest bebouwde kom",
+   "postcode": "6545JR",
+   "punt": [
+    5.804939,
+    51.82788
+   ],
+   "sleutel": "kluijskamp1467",
+   "status": "Verblijfsobject in gebruik",
+   "vbo": "0268010000008522"
+  },
   "0268010000008526": {
    "adres": "Graadt van Roggenstraat 23",
    "bag_gezien": "2026-11-05",
@@ -80750,6 +80776,32 @@
    "sleutel": "groesbeekseweg236",
    "status": "Verblijfsobject in gebruik",
    "vbo": "0268010000012926"
+  },
+  "0268010000012934": {
+   "adres": "Hazenkampseweg 285",
+   "bag_gezien": "2026-12-16",
+   "buurten": [],
+   "doelen": [
+    "woonfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "label": "C",
+   "label_datum": "2026-12-14",
+   "label_gezien": "2026-12-16",
+   "label_nta8800": true,
+   "oppervlakte": 118,
+   "pand": "0268100000042528",
+   "pand_bouwjaar": 1954,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "Rest bebouwde kom",
+   "postcode": "6531NG",
+   "punt": [
+    5.843847,
+    51.826079
+   ],
+   "sleutel": "hazenkampseweg285",
+   "status": "Verblijfsobject in gebruik",
+   "vbo": "0268010000012934"
   },
   "0268010000013011": {
    "adres": "Gorisstraat 1",
@@ -347854,7 +347906,7 @@
   },
   "0268010000054408": {
    "adres": "Pskovlaan 22",
-   "bag_gezien": "2026-10-16",
+   "bag_gezien": "2026-12-16",
    "buurten": [],
    "doelen": [
     "woonfunctie"
@@ -347867,7 +347919,7 @@
    "oppervlakte": 173,
    "pand": "0268100000017420",
    "pand_bouwjaar": 1990,
-   "pand_status": "Verbouwing pand",
+   "pand_status": "Pand in gebruik (niet ingemeten)",
    "parkeerzone": "Rest bebouwde kom",
    "postcode": "6544AK",
    "punt": [
@@ -347875,7 +347927,7 @@
     51.835201
    ],
    "sleutel": "pskovlaan22",
-   "status": "Verbouwing verblijfsobject",
+   "status": "Verblijfsobject in gebruik (niet ingemeten)",
    "vbo": "0268010000054408"
   },
   "0268010000054426": {
@@ -412524,6 +412576,32 @@
    "sleutel": "hatertseweg691",
    "status": "Verblijfsobject in gebruik",
    "vbo": "0268010000065751"
+  },
+  "0268010000065769": {
+   "adres": "Galvanistraat 37",
+   "bag_gezien": "2026-12-16",
+   "buurten": [],
+   "doelen": [
+    "woonfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "label": "B",
+   "label_datum": "2019-03-28",
+   "label_gezien": "2026-12-16",
+   "label_nta8800": false,
+   "oppervlakte": 117,
+   "pand": "0268100000016756",
+   "pand_bouwjaar": 1997,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "Rest bebouwde kom",
+   "postcode": "6533DV",
+   "punt": [
+    5.836794,
+    51.810561
+   ],
+   "sleutel": "galvanistraat37",
+   "status": "Verblijfsobject in gebruik",
+   "vbo": "0268010000065769"
   },
   "0268010000065813": {
    "adres": "Vonckstraat 27",
@@ -611366,7 +611444,7 @@
   },
   "0268010000096857": {
    "adres": "Derde Walstraat 2A",
-   "bag_gezien": "2026-11-05",
+   "bag_gezien": "2026-12-16",
    "betaald_parkeervlak": "Centrum",
    "buurten": [
     "Stadscentrum"
@@ -611379,7 +611457,7 @@
    "label_datum": "2018-04-09",
    "label_gezien": "2026-10-12",
    "label_nta8800": false,
-   "oppervlakte": 33,
+   "oppervlakte": 65,
    "pand": "0268100000006666",
    "pand_bouwjaar": 1887,
    "pand_status": "Pand in gebruik",
@@ -699572,6 +699650,58 @@
    "vbo": "0268010000113555",
    "vlak_soort": "vergunningenzone"
   },
+  "0268010000113560": {
+   "adres": "Ligusterstraat 18A",
+   "bag_gezien": "2026-12-16",
+   "buurten": [],
+   "doelen": [
+    "woonfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "label": "B",
+   "label_datum": "2026-03-26",
+   "label_gezien": "2026-12-16",
+   "label_nta8800": true,
+   "oppervlakte": 50,
+   "pand": "0268100000008837",
+   "pand_bouwjaar": 1956,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "Rest bebouwde kom",
+   "postcode": "6543SZ",
+   "punt": [
+    5.833865,
+    51.836885
+   ],
+   "sleutel": "ligusterstraat18a",
+   "status": "Verblijfsobject in gebruik",
+   "vbo": "0268010000113560"
+  },
+  "0268010000113561": {
+   "adres": "Ligusterstraat 18B",
+   "bag_gezien": "2026-12-16",
+   "buurten": [],
+   "doelen": [
+    "woonfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "label": "C",
+   "label_datum": "2026-03-26",
+   "label_gezien": "2026-12-16",
+   "label_nta8800": true,
+   "oppervlakte": 50,
+   "pand": "0268100000008837",
+   "pand_bouwjaar": 1956,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "Rest bebouwde kom",
+   "postcode": "6543SZ",
+   "punt": [
+    5.833947,
+    51.836822
+   ],
+   "sleutel": "ligusterstraat18b",
+   "status": "Verblijfsobject in gebruik",
+   "vbo": "0268010000113561"
+  },
   "0268010000113576": {
    "adres": "Plein 1944 151A-16",
    "bag_gezien": "2026-10-14",
@@ -700041,31 +700171,34 @@
  },
  "laatste_ronde": {
   "bag": {
-   "adressen_bijgewerkt": 1,
-   "adressen_nieuw": 2,
+   "adressen_bijgewerkt": 4,
+   "adressen_nieuw": 3,
    "adressen_onveranderd": 24474,
    "adressen_verwijderd": 0,
-   "buiten_de_ring": 133823,
+   "buiten_de_ring": 133871,
    "datum": "2026-12-16",
    "fouten": 0,
-   "historie_overgeslagen": 2575,
+   "historie_overgeslagen": 2576,
    "laatste_fout": "",
-   "met_punt": 29225,
-   "niet_woningen_bewaard": 2383,
-   "niet_woonfunctie": 2380,
-   "nog_gevormd": 2450,
+   "met_punt": 29232,
+   "niet_woningen_bewaard": 2384,
+   "niet_woonfunctie": 2381,
+   "nog_gevormd": 2452,
    "objecten_in_meer_panden": 118,
-   "objecten_met_pand": 29225,
-   "om_een_signaal": 846,
-   "opgeleverd": 0,
-   "opgeleverde_adressen": [],
+   "objecten_met_pand": 29232,
+   "om_een_signaal": 854,
+   "opgeleverd": 2,
+   "opgeleverde_adressen": [
+    "Ligusterstraat 18A",
+    "Ligusterstraat 18B"
+   ],
    "opnieuw_gezien": 0,
    "pand_behouden": 0,
    "pand_open": 0,
    "pand_open_totaal": 0,
    "pand_opgelost": 0,
-   "pijplijn_bewaard": 2368,
-   "pijplijn_gezien": 2368,
+   "pijplijn_bewaard": 2370,
+   "pijplijn_gezien": 2370,
    "postcodes_buiten_nijmegen": 0,
    "postcodes_gedaan": 1515,
    "postcodes_leeg": 2,
@@ -700080,25 +700213,25 @@
    "ronde_cyclus_begonnen": "2026-12-16",
    "ronde_cyclus_runs": 1,
    "ronde_hervat": false,
-   "ronde_objecten": 165623,
+   "ronde_objecten": 165679,
    "ronde_paginas": 171,
    "ronde_ronde_af": true,
-   "ronde_seconden": 276.7,
+   "ronde_seconden": 269.7,
    "ronde_tegels": 16,
    "ronde_tegels_deze_run": 16,
    "ronde_tegels_gedeeld": 0,
    "ronde_tegels_over": 0,
    "statussen": {
     "Niet gerealiseerd verblijfsobject": 449,
-    "Verblijfsobject gevormd": 2450,
-    "Verblijfsobject in gebruik": 26404,
-    "Verblijfsobject in gebruik (niet ingemeten)": 26,
-    "Verblijfsobject ingetrokken": 2126,
-    "Verbouwing verblijfsobject": 345
+    "Verblijfsobject gevormd": 2452,
+    "Verblijfsobject in gebruik": 26409,
+    "Verblijfsobject in gebruik (niet ingemeten)": 27,
+    "Verblijfsobject ingetrokken": 2127,
+    "Verbouwing verblijfsobject": 344
    },
    "terug_in_de_pijplijn": 0,
    "van_soort_gewisseld": 0,
-   "woningen_gezien": 24477,
+   "woningen_gezien": 24481,
    "zonder_adres": 0,
    "zonder_pandsleutel": 0,
    "zonder_punt": 0,
@@ -700106,26 +700239,26 @@
   },
   "bijgewerkt": "2026-12-16",
   "labels": {
-   "aanroepen_per_minuut": 29.0,
+   "aanroepen_per_minuut": 38.2,
    "datum": "2026-12-16",
    "fouten": 0,
-   "geen_label_bekend": 1,
-   "gevraagd": 2,
+   "geen_label_bekend": 0,
+   "gevraagd": 5,
    "herhaald_geen_label": 0,
    "herhaald_label_gevonden": 0,
    "herhaald_nog_te_vragen": 0,
    "laatste_fout": "",
-   "label_gevonden": 1,
+   "label_gevonden": 5,
    "label_prive": 0,
-   "labels_methode_2014": 6188,
-   "labels_nta8800": 10804,
+   "labels_methode_2014": 6190,
+   "labels_nta8800": 10807,
    "labels_zonder_methode": 0,
    "methode_blijft_onbekend": 0,
    "methode_ingehaald": 0,
    "methode_nog_in_te_halen": 0,
    "nog_nooit_gevraagd": 0,
    "opnieuw_aan_de_beurt": 0,
-   "seconden": 4.1
+   "seconden": 7.8
   },
   "panden": {
    "cyclus_begonnen": "2026-12-16",
@@ -700133,25 +700266,25 @@
    "datum": "2026-12-16",
    "fout": "",
    "hervat": false,
-   "met_bouwjaar": 187842,
-   "met_status": 187842,
-   "objecten": 188714,
-   "omzettingen": 187842,
+   "met_bouwjaar": 187843,
+   "met_status": 187843,
+   "objecten": 188715,
+   "omzettingen": 187843,
    "paginas": 196,
    "pandstatussen": {
-    "Bouw gestart": 581,
-    "Bouwvergunning verleend": 1609,
+    "Bouw gestart": 582,
+    "Bouwvergunning verleend": 1608,
     "Niet gerealiseerd pand": 1086,
     "Pand buiten gebruik": 5,
     "Pand gesloopt": 16414,
-    "Pand in gebruik": 166735,
-    "Pand in gebruik (niet ingemeten)": 179,
+    "Pand in gebruik": 166738,
+    "Pand in gebruik (niet ingemeten)": 177,
     "Pand ten onrechte opgevoerd": 680,
     "Sloopvergunning verleend": 103,
     "Verbouwing pand": 450
    },
    "ronde_af": true,
-   "seconden": 393.8,
+   "seconden": 195.3,
    "tegels": 16,
    "tegels_deze_run": 16,
    "tegels_gedeeld": 0,
@@ -700170,10 +700303,10 @@
    ]
   },
   "stand": {
-   "met_label": 16992,
-   "met_oppervlakte": 24506,
+   "met_label": 16997,
+   "met_oppervlakte": 24511,
    "postcodes_gedaan": 1515,
-   "woningen": 24506
+   "woningen": 24511
   }
  },
  "niet_woningen": {
@@ -737461,6 +737594,28 @@
    "status": "Verblijfsobject in gebruik",
    "vbo": "0268010000067502",
    "vlak_soort": "vergunningenzone"
+  },
+  "0268010000067637": {
+   "adres": "Hatertseweg 400",
+   "bag_gezien": "2026-12-16",
+   "buurten": [],
+   "doelen": [
+    "onderwijsfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "oppervlakte": 4988,
+   "pand": "0268100000042280",
+   "pand_bouwjaar": 1966,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "Rest bebouwde kom",
+   "postcode": "6533GV",
+   "punt": [
+    5.838657,
+    51.815836
+   ],
+   "sleutel": "hatertseweg400",
+   "status": "Verblijfsobject in gebruik",
+   "vbo": "0268010000067637"
   },
   "0268010000067651": {
    "adres": "Heyendaalseweg 6",
@@ -795026,50 +795181,6 @@
    "vbo": "0268010000113558",
    "vlak_soort": "vergunningenzone"
   },
-  "0268010000113560": {
-   "adres": "Ligusterstraat 18A",
-   "bag_gezien": "2026-10-14",
-   "buurten": [],
-   "doelen": [
-    "woonfunctie"
-   ],
-   "herkomst": "bekendmaking",
-   "oppervlakte": 50,
-   "pand": "0268100000008837",
-   "pand_bouwjaar": 1956,
-   "pand_status": "Pand in gebruik",
-   "parkeerzone": "Rest bebouwde kom",
-   "postcode": "6543SZ",
-   "punt": [
-    5.833865,
-    51.836885
-   ],
-   "sleutel": "ligusterstraat18a",
-   "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000113560"
-  },
-  "0268010000113561": {
-   "adres": "Ligusterstraat 18B",
-   "bag_gezien": "2026-10-14",
-   "buurten": [],
-   "doelen": [
-    "woonfunctie"
-   ],
-   "herkomst": "bekendmaking",
-   "oppervlakte": 50,
-   "pand": "0268100000008837",
-   "pand_bouwjaar": 1956,
-   "pand_status": "Pand in gebruik",
-   "parkeerzone": "Rest bebouwde kom",
-   "postcode": "6543SZ",
-   "punt": [
-    5.833947,
-    51.836822
-   ],
-   "sleutel": "ligusterstraat18b",
-   "status": "Verblijfsobject gevormd",
-   "vbo": "0268010000113561"
-  },
   "0268010000113564": {
    "adres": "van Broeckhuysenstraat 7A",
    "bag_gezien": "2026-11-05",
@@ -820552,6 +820663,102 @@
    "status": "Verblijfsobject gevormd",
    "vbo": "0268010000116211",
    "vlak_soort": "vergunningenzone"
+  },
+  "0268010000116325": {
+   "adres": "Buurmansweg 47",
+   "bag_gezien": "2026-12-16",
+   "betaald_parkeervlak": "D",
+   "buurten": [],
+   "doelen": [
+    "woonfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "oppervlakte": 32,
+   "pand": "0268100000049790",
+   "pand_bouwjaar": 1924,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "1e Schil",
+   "postcode": "6525RV",
+   "punt": [
+    5.867466,
+    51.815516
+   ],
+   "sleutel": "buurmansweg47",
+   "status": "Verblijfsobject gevormd",
+   "vbo": "0268010000116325",
+   "vlak_soort": "onbekend"
+  },
+  "0268010000116326": {
+   "adres": "Buurmansweg 47A",
+   "bag_gezien": "2026-12-16",
+   "betaald_parkeervlak": "D",
+   "buurten": [],
+   "doelen": [
+    "woonfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "oppervlakte": 22,
+   "pand": "0268100000049790",
+   "pand_bouwjaar": 1924,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "1e Schil",
+   "postcode": "6525RV",
+   "punt": [
+    5.86738,
+    51.815513
+   ],
+   "sleutel": "buurmansweg47a",
+   "status": "Verblijfsobject gevormd",
+   "vbo": "0268010000116326",
+   "vlak_soort": "onbekend"
+  },
+  "0268010000116327": {
+   "adres": "Buurmansweg 47B",
+   "bag_gezien": "2026-12-16",
+   "betaald_parkeervlak": "D",
+   "buurten": [],
+   "doelen": [
+    "woonfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "oppervlakte": 26,
+   "pand": "0268100000049790",
+   "pand_bouwjaar": 1924,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "1e Schil",
+   "postcode": "6525RV",
+   "punt": [
+    5.867294,
+    51.815509
+   ],
+   "sleutel": "buurmansweg47b",
+   "status": "Verblijfsobject gevormd",
+   "vbo": "0268010000116327",
+   "vlak_soort": "onbekend"
+  },
+  "0268010000116328": {
+   "adres": "Buurmansweg 47C",
+   "bag_gezien": "2026-12-16",
+   "betaald_parkeervlak": "D",
+   "buurten": [],
+   "doelen": [
+    "woonfunctie"
+   ],
+   "herkomst": "bekendmaking",
+   "oppervlakte": 27,
+   "pand": "0268100000049790",
+   "pand_bouwjaar": 1924,
+   "pand_status": "Pand in gebruik",
+   "parkeerzone": "1e Schil",
+   "postcode": "6525RV",
+   "punt": [
+    5.867197,
+    51.815506
+   ],
+   "sleutel": "buurmansweg47c",
+   "status": "Verblijfsobject gevormd",
+   "vbo": "0268010000116328",
+   "vlak_soort": "onbekend"
   }
  },
  "postcodes": {
