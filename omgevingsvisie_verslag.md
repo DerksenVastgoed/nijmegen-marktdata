@@ -92,7 +92,7 @@ Per ringbuurt, adressen uit voorraad.json per werkingsgebied:
 - Benedenstad: Nijmegen-Centrum 1713
 - Bottendaal: Nijmegen-Oost 2255
 - Galgenveld: Nijmegen-Oost 3119
-- Altrade: Nijmegen-Oost 3102, Nijmegen-Centrum 75
+- Altrade: Nijmegen-Oost 3101, Nijmegen-Centrum 75
 - Biezen: Nijmegen-Oud-West 5251, Nijmegen-Nieuw-West 160
 - Hunnerberg: Nijmegen-Oost 2080
 - St. Anna: Nijmegen-Midden 1780
