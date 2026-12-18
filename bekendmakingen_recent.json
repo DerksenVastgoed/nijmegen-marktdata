@@ -1,8 +1,104 @@
 {
- "opgehaald": "2026-12-18T07:06:43+00:00",
+ "opgehaald": "2026-12-18T14:19:26+00:00",
  "vanaf": "2026-11-18",
  "bron": "https://repository.overheid.nl/sru",
  "records": [
+  {
+   "titel": "Technische verwerking vervallen Voorbereidingsbesluit activiteit wonen",
+   "datum": "2026-12-18",
+   "type": "ruimtelijk plan of omgevingsdocument",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-594915.html"
+  },
+  {
+   "titel": "Sloopmelding t.b.v. renovatie en verduurzaming, aan Frans Halsstraat 18, Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsmelding",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590943.html"
+  },
+  {
+   "titel": "Melding voor het opslaan van propaan of propeen in opslagtanks op de locatie nabij Smitjesland 12 te Lent zaaknummer Z26MA.2706",
+   "datum": "2026-12-18",
+   "type": "omgevingsmelding",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590643.html"
+  },
+  {
+   "titel": "Melding brandveilig gebruik, 9 kamers en 1 studio, in totaal 11 personen, aan Graafseweg 20, 6512CB Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsmelding",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592034.html"
+  },
+  {
+   "titel": "Kennisgeving termijnverlenging Z2026-00007282, Drieskensacker 1063, 6546MB Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590908.html"
+  },
+  {
+   "titel": "Kennisgeving termijnverlenging Z2026-00005898, Harpstraat 10, 6544XS Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590890.html"
+  },
+  {
+   "titel": "Kennisgeving termijnverlenging Z2026-00005800, St. Agnetenweg 53A, 6545AT Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592553.html"
+  },
+  {
+   "titel": "Buiten behandelingstelling  het vernieuwen van het dak, aan Schependomlaan 19, 6542RL Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592157.html"
+  },
+  {
+   "titel": "Besluit voor woning: wijzigen kantoor van havenmeester tot woning, aan Kromme Elleboog 48, 6511ZB Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592534.html"
+  },
+  {
+   "titel": "Besluit voor het realiseren van vier appartementen in een bestaand gebouw, aan Mr. Franckenstraat 21, 6522AB Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-591542.html"
+  },
+  {
+   "titel": "Besluit voor het kappen van een boom, aan tegenover Wolfskuilseweg 112, 6542JM Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-591121.html"
+  },
+  {
+   "titel": "Besluit voor doorbreken draagmuur en plaatsen stalen draagconstructie, aan Heyendaalseweg 211, 6525SG Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-591948.html"
+  },
+  {
+   "titel": "Besluit voor 'Plaatsen bouwobjecten langs de Streekweg, nabij de kruising Streekweg/Van Rosenburgweg te Nijmegen van 23-11-26 t/m 23-04-27'",
+   "datum": "2026-12-18",
+   "type": "andere vergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-591455.html"
+  },
+  {
+   "titel": "Aanvraag omgevingsvergunning voor het verbouwen van de woning, aan Stockumstraat 12, 6511TN Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590850.html"
+  },
+  {
+   "titel": "Aanvraag omgevingsvergunning voor het realiseren van een dakterras, aan Jan van Galenstraat 82, 6512HL Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-591281.html"
+  },
+  {
+   "titel": "Aanvraag omgevingsvergunning voor het plaatsen van zonnepanelen, aan Postdwarsweg 21, 6523GC Nijmegen",
+   "datum": "2026-12-18",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-590966.html"
+  },
   {
    "titel": "het verbouwen van een bestaand kantoorgebouw tot appartementen, aan Panovenlaan 1, 6525DZ Nijmegen",
    "datum": "2026-12-17",
@@ -98,6 +194,12 @@
    "datum": "2026-12-17",
    "type": "omgevingsvergunning",
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-587546.html"
+  },
+  {
+   "titel": "Intrekking verzoek voor woongebouw: wijzigingen van brandcompartiment kamerverhuurpand, aan St. Annastraat 267, 6525GS Nijmegen",
+   "datum": "2026-12-17",
+   "type": "omgevingsvergunning",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-588324.html"
   },
   {
    "titel": "Besluit voor het splitsen van de bovenverdieping, aan Buurmansweg 47, 6525RV Nijmegen",

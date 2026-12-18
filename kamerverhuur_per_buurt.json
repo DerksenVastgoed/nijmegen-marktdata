@@ -3,7 +3,7 @@
   "2023": 13,
   "2024": 1,
   "2025": 102,
-  "2026": 114
+  "2026": 115
  },
  "per_buurt": {
   "'t Acker": {
@@ -127,10 +127,10 @@
    "totaal": 25
   },
   "Heseveld": {
-   "alleen_melding_of_besluit": 10,
+   "alleen_melding_of_besluit": 11,
    "alleen_vergunning": 32,
    "beide": 1,
-   "totaal": 43
+   "totaal": 44
   },
   "Hunnerberg": {
    "alleen_melding_of_besluit": 13,
@@ -193,10 +193,10 @@
    "totaal": 1
   },
   "St. Anna": {
-   "alleen_melding_of_besluit": 9,
+   "alleen_melding_of_besluit": 10,
    "alleen_vergunning": 57,
    "beide": 1,
-   "totaal": 67
+   "totaal": 68
   },
   "Stadscentrum": {
    "alleen_melding_of_besluit": 39,

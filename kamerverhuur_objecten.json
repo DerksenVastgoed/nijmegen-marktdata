@@ -3175,6 +3175,18 @@
   "buurt": "Heseveld",
   "straat": "Graafseweg"
  },
+ "graafseweg20": {
+  "adres": "Graafseweg 20",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   }
+  ],
+  "buurt": "Heseveld",
+  "straat": "Graafseweg"
+ },
  "graafseweg213": {
   "adres": "Graafseweg 213",
   "bronnen": [
@@ -9148,6 +9160,18 @@
     "bron": "vergunning",
     "jaar": "2019",
     "soort": "onttrekking"
+   }
+  ],
+  "buurt": "St. Anna",
+  "straat": "St. Annastraat"
+ },
+ "stannastraat267": {
+  "adres": "St. Annastraat 267",
+  "bronnen": [
+   {
+    "bron": "besluit",
+    "jaar": "2026",
+    "soort": "besluit kamerverhuur"
    }
   ],
   "buurt": "St. Anna",
