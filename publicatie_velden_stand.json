@@ -1,18 +1,18 @@
 {
- "vastgelegd": 1593,
- "met_zaaknummer": 722,
+ "vastgelegd": 1601,
+ "met_zaaknummer": 729,
  "uitkomsten": {
-  "geen uitspraak": 1022,
-  "verleend": 487,
+  "geen uitspraak": 1025,
+  "verleend": 491,
   "geen vergunning nodig": 32,
   "buiten behandeling": 28,
   "geweigerd": 15,
   "onbekend": 6,
-  "ingetrokken": 2,
+  "ingetrokken": 3,
   "maatwerkvoorschriften gesteld": 1
  },
- "nu_ter_inzage": 219,
- "datum": "2026-12-18",
+ "nu_ter_inzage": 220,
+ "datum": "2026-12-19",
  "doorlooptijden": [
   {
    "zaaknummer": "Z2026-00004767",
