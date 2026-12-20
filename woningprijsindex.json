@@ -65,5 +65,6 @@
   "kolom": "PrijsindexVerkoopprijzen_1"
  },
  "ingang": "opendata.cbs.nl",
- "opgehaald": "2026-12-20"
+ "opgehaald": "2026-12-20",
+ "laatste_poging_mislukt": "2026-12-20"
 }
