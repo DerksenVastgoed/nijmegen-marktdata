@@ -2,13 +2,14 @@
 
 Raster van 0.5 m binnen elke BAG-pandomtrek; aandeel = deel van de rasterpunten van het pand dat in het registervlak valt.
 
-- 1044 vlakken (260 rijksmonument, 784 gemeentelijk monument), 0 zonder antwoord van de BAG
-- 6489 paren vlak-pand met overlap
+- FOUT https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeName=bag%3Apand&outputFormat=application%2Fjson&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A28992&count=1000&bbox=187556.848%2C428143.262%2C187576.781%2C428159.34%2Curn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A28992: HTTPError HTTP Error 470: status code 470
+- 1044 vlakken (260 rijksmonument, 784 gemeentelijk monument), 1 zonder antwoord van de BAG
+- 6486 paren vlak-pand met overlap
 - 28 paren deels in het vlak (0,01 tot 0,99) met de verblijfsobjecten erbij: 568 verblijfsobjecten, waarvan 307 in het vlak; 0 keer geen antwoord van de BAG
 - velden van bag:verblijfsobject: {'identificatie': 'str', 'rdf_seealso': 'str', 'oppervlakte': 'int', 'status': 'str', 'gebruiksdoel': 'str', 'openbare_ruimte': 'str', 'huisnummer': 'int', 'huisletter': 'str', 'toevoeging': 'str', 'postcode': 'str', 'woonplaats': 'str', 'bouwjaar': 'int', 'pandidentificatie': 'str', 'pandstatus': 'str'}
 
 ## Verdeling van aandeel_pand (deel van het pand in het vlak)
-- 0.00 tot 0.01: 5367
+- 0.00 tot 0.01: 5365
 - 0.01 tot 0.05: 10
 - 0.05 tot 0.10: 0
 - 0.10 tot 0.25: 3
@@ -16,7 +17,7 @@ Raster van 0.5 m binnen elke BAG-pandomtrek; aandeel = deel van de rasterpunten 
 - 0.50 tot 0.75: 2
 - 0.75 tot 0.90: 4
 - 0.90 tot 0.99: 7
-- 0.99 tot 1.00 (incl.): 1094
+- 0.99 tot 1.00 (incl.): 1093
 
 ## Som per pand, rijksmonument (2401 panden)
 - 0.00 tot 0.05: 2128
@@ -31,13 +32,13 @@ Raster van 0.5 m binnen elke BAG-pandomtrek; aandeel = deel van de rasterpunten 
 - 0.95 tot 1.0: 10
 - 1.00 tot meer: 252
 
-## Som per pand, gemeentelijk monument (2433 panden)
+## Som per pand, gemeentelijk monument (2432 panden)
 - 0.00 tot 0.05: 1617
 - 0.15 tot 0.2: 1
 - 0.25 tot 0.3: 1
 - 0.90 tot 0.95: 1
 - 0.95 tot 1.0: 2
-- 1.00 tot meer: 811
+- 1.00 tot meer: 810
 
 ## St. Anthoniusplaats 15-16 (31169)
 

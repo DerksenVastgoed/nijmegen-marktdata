@@ -20314,32 +20314,6 @@
     }
    ]
   },
-  "2773": {
-   "soort": "Gemeentelijk monument",
-   "titel": "woonhuis",
-   "naam": "woonhuis",
-   "nummers": [],
-   "panden": [
-    {
-     "pand": "0268100000018481",
-     "punten": 680,
-     "in_vlak": 0,
-     "aandeel_pand": 0.0
-    },
-    {
-     "pand": "0268100000018482",
-     "punten": 691,
-     "in_vlak": 691,
-     "aandeel_pand": 1.0
-    },
-    {
-     "pand": "0268100000018745",
-     "punten": 607,
-     "in_vlak": 0,
-     "aandeel_pand": 0.0
-    }
-   ]
-  },
   "2774": {
    "soort": "Gemeentelijk monument",
    "titel": "woonhuis",
