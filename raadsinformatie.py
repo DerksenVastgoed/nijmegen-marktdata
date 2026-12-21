@@ -357,6 +357,7 @@ def lees_resultaten(html):
         m = re.search(r"id=([0-9a-f-]{36})", url) or re.search(
             r"/Item/([0-9a-f-]{36})", url)
         soort = re.search(r'aria-label="([^"]+)"', p)
+        onder = re.search(r'<span class="subTitle">(.*?)</span>', kop.group(0), re.S)
         kop_tekst = re.sub(r'<span class="subTitle">.*?</span>', " ",
                            kop.group(0), flags=re.S)
         titel = _schoon(H.unescape(re.sub(r"<[^>]+>", " ", kop_tekst)))
@@ -364,12 +365,17 @@ def lees_resultaten(html):
         tekst = _schoon(H.unescape(re.sub(r"<[^>]+>", " ",
                                           alinea.group(1)))) if alinea else ""
         datum = ""
-        d = re.match(r"(\d{1,2}) (\w+) (\d{4}) --\s*", tekst)
+        # Een agendapunt heeft alleen de datum, zonder "--" en fragment
+        # erachter (zo getoond op 21 december 2026; de ruwe HTML van een
+        # agendapunt hebben we niet vastgelegd, zie proef_dossiers()).
+        d = re.match(r"(\d{1,2}) (\w+) (\d{4})(?: --\s*|\s*$)", tekst)
         if d and d.group(2) in _MAANDEN:
             datum = f"{int(d.group(1)):02d}-{_MAANDEN[d.group(2)]:02d}-{d.group(3)}"
             tekst = tekst[d.end():]
         uit.append({"sleutel": m.group(1) if m else url, "url": url,
                     "titel": titel, "soort": soort.group(1) if soort else "",
+                    "onder": _schoon(H.unescape(re.sub(r"<[^>]+>", " ", onder.group(1))))
+                    if onder else "",
                     "datum": datum, "tekst": tekst})
     return uit
 
@@ -485,6 +491,120 @@ def verwerk_zoeken(stand, resultaten, nu, al_gemeld=()):
     return stand, regels
 
 
+DOSSIERS_PAD = "dossiers.txt"
+HERINNER_DAGEN = 7
+
+
+def lees_dossiers(pad=DOSSIERS_PAD, tekst=None):
+    """
+    De dossiers uit dossiers.txt. Een dossier zonder zoek of moet is een
+    tikfout en geen leeg dossier: dan een fout, anders volgt hij stil niets.
+    """
+    if tekst is None:
+        with open(pad, encoding="utf-8") as f:
+            tekst = f.read()
+    uit, huidig = [], None
+    for nr, ruw in enumerate(tekst.splitlines(), 1):
+        r = ruw.strip()
+        if not r or r.startswith("#"):
+            continue
+        if r.startswith("[") and r.endswith("]"):
+            huidig = {"naam": r[1:-1].strip(), "zoek": "", "moet": [],
+                      "datums": [], "tot": ""}
+            uit.append(huidig)
+            continue
+        sleutel, _, waarde = r.partition(":")
+        sleutel, waarde = sleutel.strip().lower(), waarde.strip()
+        if huidig is None or not _ or sleutel not in ("zoek", "moet", "datum", "tot"):
+            raise ValueError(f"{pad} regel {nr} niet te lezen: {r!r}")
+        if sleutel == "zoek":
+            huidig["zoek"] = waarde
+        elif sleutel == "moet":
+            huidig["moet"] = [m.strip().lower() for m in waarde.split(";") if m.strip()]
+        elif sleutel == "tot":
+            dt.date.fromisoformat(waarde)
+            huidig["tot"] = waarde
+        else:
+            d, _, wat = waarde.partition("|")
+            dt.date.fromisoformat(d.strip())
+            huidig["datums"].append((d.strip(), wat.strip()))
+    for d in uit:
+        if not d["zoek"] or not d["moet"]:
+            raise ValueError(f"dossier {d['naam']!r} mist zoek of moet")
+    return uit
+
+
+def _hoort_bij(dossier, t):
+    tekst = " ".join((t.get("titel") or "", t.get("onder") or "",
+                      t.get("tekst") or "")).lower()
+    tekst = tekst.replace("\u2018", "'").replace("\u2019", "'")
+    return all(m in tekst for m in dossier["moet"])
+
+
+def dossier_regels(stand, dossier, uitkomst, nu, vandaag):
+    """
+    Wat er nieuw is in een dossier, en welke datum er binnen een week valt.
+
+    uitkomst: de treffers van zoek(), of de Exception als zoeken mislukte.
+    vandaag: een datetime.date. Geeft (stand, regels).
+
+    DE EERSTE KEER IS EEN NULMETING, net als bij de lijsten: wat er al lag
+    staat als gezien genoteerd. Een herinnering hangt daar niet van af; die
+    komt uit de vaste datums en komt elke datum een keer.
+
+    WAAROM DIT BESTAAT (21 december 2026). Het ontwerp van de omgevingsvisie,
+    wijziging 2026, kwam op 17 december als vier treffers in het blok
+    "Raadsdocumenten waarin deze woorden staan", tussen andere treffers op
+    "optoppen" en "plint". In de brief van die dag stond het niet. Een
+    beleidstraject waarvan de zienswijzetermijn loopt is geen woordtreffer.
+    """
+    stand = json.loads(json.dumps(stand or {}))
+    alle = stand.setdefault("dossiers", {})
+    oud = alle.get(dossier["naam"]) or {}
+    regels = []
+    if isinstance(uitkomst, Exception):
+        oud["fout"] = str(uitkomst)[:300]
+        oud["laatste_poging"] = nu
+    else:
+        gezien = set(oud.get("gezien") or [])
+        titels = set(oud.get("titels") or [])
+        nulmeting = "gezien" not in oud
+        eigen = [t for t in uitkomst if _hoort_bij(dossier, t)]
+        for t in eigen:
+            k = titelsleutel(t["titel"])
+            if not nulmeting and t["sleutel"] not in gezien and k not in titels:
+                soort = t.get("soort") or "Stuk"
+                waar = t.get("onder") if soort == "Agendapunt" else ""
+                regels.append(f"- {soort}: {t['titel']}"
+                              + (f" ({waar})" if waar else "")
+                              + (f" ({t['datum']})" if t.get("datum") and not waar else "")
+                              + f" {t['url']}")
+            titels.add(k)
+        oud.update({"gezien": sorted(gezien | {t["sleutel"] for t in eigen}),
+                    "titels": sorted(titels), "opgehaald": nu,
+                    "laatste_poging": nu,
+                    "buiten_filter": len(uitkomst) - len(eigen),
+                    "nulmeting": oud.get("nulmeting") or nu})
+        oud.pop("fout", None)
+    herinnerd = set(oud.get("herinnerd") or [])
+    for d, wat in dossier["datums"]:
+        dagen = (dt.date.fromisoformat(d) - vandaag).days
+        if 0 <= dagen <= HERINNER_DAGEN and d not in herinnerd:
+            wanneer = "vandaag" if dagen == 0 else (
+                "morgen" if dagen == 1 else f"over {dagen} dagen")
+            regels.append(f"- Herinnering, {wanneer} ({d[8:]}-{d[5:7]}-{d[:4]}): {wat}")
+            herinnerd.add(d)
+    oud["herinnerd"] = sorted(herinnerd)
+    alle[dossier["naam"]] = oud
+    return stand, regels
+
+
+def dossier_kop(naam):
+    return (f"**Dossier {naam}: nieuw in de raadsstukken** (alles wat het "
+            f"raadsportaal bij dit traject vindt: agendapunten van college, "
+            f"commissie en raad, moties, amendementen, verslagen en bijlagen)")
+
+
 def pas_in(regels, budget):
     """
     Regels tot ze samen in budget passen; wat niet past wordt een slotregel
@@ -521,11 +641,29 @@ KOP_DOCUMENTEN = ("**Raadsdocumenten waarin deze woorden staan** (gezocht in de 
                   "vergadering)")
 
 
-def melding_tekst(regels, docregels):
-    """De tekst van een melding, nooit langer dan MAX_TEKENS. Leeg als er niets is."""
-    if not (regels or docregels):
+def melding_tekst(regels, docregels, dossiers=()):
+    """
+    De tekst van een melding, nooit langer dan MAX_TEKENS. Leeg als er niets is.
+
+    dossiers: [(naam, regels)]. Die gaan voor: een gevolgd traject is
+    gekozen door een mens, een woordtreffer door een patroon. Ze krijgen
+    hooguit de helft van de ruimte.
+    """
+    dossiers = [(n, r) for n, r in dossiers if r]
+    if not (regels or docregels or dossiers):
         return ""
-    vrij = MAX_TEKENS - len(KOP_LIJSTEN) - len(KOP_DOCUMENTEN) - 10
+    voor = []
+    if dossiers:
+        ruimte = MAX_TEKENS // 2
+        for naam, r in dossiers:
+            kop = dossier_kop(naam)
+            blok = kop + "\n" + "\n".join(pas_in(r, max(400, ruimte - len(kop))))
+            ruimte -= len(blok) + 2
+            voor.append(blok)
+    if not (regels or docregels):
+        return "\n\n".join(voor)
+    vrij = (MAX_TEKENS - sum(len(b) + 2 for b in voor)
+            - len(KOP_LIJSTEN) - len(KOP_DOCUMENTEN) - 10)
     # De lijststukken krijgen hooguit de helft als er ook documenten zijn: een
     # motie is schaarser en zegt meer dan een treffer in een bijlage.
     deel_l = vrij // 2 if docregels else vrij
@@ -536,7 +674,7 @@ def melding_tekst(regels, docregels):
         blokken.append(KOP_LIJSTEN + "\n" + "\n".join(l))
     if d:
         blokken.append(KOP_DOCUMENTEN + "\n" + "\n".join(d))
-    return "\n\n".join(blokken)
+    return "\n\n".join(voor + blokken)
 
 
 def _lees(pad, standaard):
@@ -568,6 +706,7 @@ def main():
             print(f"  {naam}: MISLUKT {e}", file=sys.stderr)
 
     zoekresultaten = {}
+    token = None
     try:
         time.sleep(args.pauze)
         token = _token(sessie)
@@ -583,8 +722,32 @@ def main():
         zoekresultaten = {t: e for t in ZOEKTERMEN}
         print(f"  zoeken: MISLUKT {e}", file=sys.stderr)
 
+    # DOSSIERS. Een tikfout in dossiers.txt laat de ronde falen in plaats van
+    # stil niets te volgen; de lijsten en zoektermen hierboven zijn dan al
+    # opgehaald, maar worden pas weggeschreven als het bestand klopt.
+    vandaag = dt.datetime.now(dt.timezone.utc).date()
+    dossiers = [d for d in lees_dossiers()
+                if not d["tot"] or dt.date.fromisoformat(d["tot"]) >= vandaag]
+    dossierresultaten = {}
+    for d in dossiers:
+        try:
+            if token is None:
+                raise RuntimeError("geen zoektoken, zie zoeken hierboven")
+            dossierresultaten[d["naam"]] = zoek(d["zoek"], sessie, token, args.pauze)
+            print(f"  dossier '{d['naam']}': {len(dossierresultaten[d['naam']])} "
+                  f"treffers", file=sys.stderr)
+        except Exception as e:
+            dossierresultaten[d["naam"]] = e
+            print(f"  dossier '{d['naam']}': MISLUKT {e}", file=sys.stderr)
+
     oude_stand = _lees(STAND_PAD, {})
     al_gemeld = nieuwe_titels(oude_stand, resultaten)
+    # Wat bij een dossier hoort, staat in het dossierblok en niet nog eens
+    # tussen de woordtreffers.
+    for d in dossiers:
+        u = dossierresultaten[d["naam"]]
+        if not isinstance(u, Exception):
+            al_gemeld += [t["titel"] for t in u if _hoort_bij(d, t)]
     # In het log welke lijststukken nieuw waren, ook als het filter ze liet
     # liggen: dan is na te gaan of het filter iets mist. Op 24 november stonden
     # er twee nieuwe punten op de termijnagenda en kwam er niets in de
@@ -593,6 +756,10 @@ def main():
         print(f"  nieuw op een lijst: {_schoon(titel)[:100]}", file=sys.stderr)
     stand, regels = verwerk(oude_stand, resultaten, nu)
     stand, docregels = verwerk_zoeken(stand, zoekresultaten, nu, al_gemeld)
+    dossierblokken = []
+    for d in dossiers:
+        stand, r = dossier_regels(stand, d, dossierresultaten[d["naam"]], nu, vandaag)
+        dossierblokken.append((d["naam"], r))
     with open(STAND_PAD, "w", encoding="utf-8") as f:
         json.dump(stand, f, ensure_ascii=False, indent=1, sort_keys=True)
 
@@ -604,7 +771,7 @@ def main():
             isinstance(u, Exception) for u in resultaten.values()):
         with open(MELDINGEN_PAD, "w", encoding="utf-8") as f:
             json.dump([], f)
-    blokken = melding_tekst(regels, docregels)
+    blokken = melding_tekst(regels, docregels, dossierblokken)
     if blokken:
         from regelgeving_monitor import voeg_melding_toe
         voeg_melding_toe(MELDINGEN_PAD, blokken)
@@ -613,12 +780,16 @@ def main():
 
     mislukt = [n for n, u in resultaten.items() if isinstance(u, Exception)]
     zoek_mislukt = [t for t, u in zoekresultaten.items() if isinstance(u, Exception)]
-    if mislukt or zoek_mislukt:
+    dossier_mislukt = [n for n, u in dossierresultaten.items()
+                       if isinstance(u, Exception)]
+    if mislukt or zoek_mislukt or dossier_mislukt:
         leg_vast("raadsinformatie",
                  "Niet gelezen: " + "; ".join(
                      [f"{n}: {stand[n].get('fout')}" for n in mislukt]
                      + [f"zoeken '{t}': {stand['zoeken'][t].get('fout')}"
-                        for t in zoek_mislukt]))
+                        for t in zoek_mislukt]
+                     + [f"dossier '{n}': {stand['dossiers'][n].get('fout')}"
+                        for n in dossier_mislukt]))
         return 1
     return 0
 
@@ -764,6 +935,7 @@ def proef():
         fouten.append(f"de termijnagendaregel mist datum of stand: {t}")
 
     fouten += proef_zoeken()
+    fouten += proef_dossiers()
     for f in fouten:
         print(f"FOUT {f}", file=sys.stderr)
     print(f"Proef raadsinformatie: {len(fouten)} fouten", file=sys.stderr)
@@ -799,6 +971,13 @@ def proef_zoeken():
             fouten.append(f"document-id verkeerd: {t[0]['sleutel']}")
         if "335.000" not in t[1]["tekst"] or t[1]["tekst"].startswith("14 oktober"):
             fouten.append("het tekstfragment is verkeerd gelezen")
+    if t[2].get("onder") != "Moties" or t[0].get("onder") != "":
+        fouten.append(f"de regel onder de titel verkeerd gelezen: "
+                      f"{[x.get('onder') for x in t]}")
+    d_alleen = re.sub(r"(<p>\s*\d{1,2} \w+ \d{4}) --.*?</p>", r"\1</p>", vol,
+                      count=1, flags=re.S)
+    if lees_resultaten(d_alleen)[0]["datum"] != "11-11-2026":
+        fouten.append("een treffer met alleen een datum (agendapunt) krijgt geen datum")
     if lees_resultaten(leeg) != []:
         fouten.append("'Geen resultaten gevonden' wordt niet als leeg gelezen")
     try:
@@ -858,6 +1037,129 @@ def proef_zoeken():
                       "hoeveel er wegviel")
     if melding_tekst(["- kort"], []) != KOP_LIJSTEN + "\n- kort":
         fouten.append("een korte melding wordt verbouwd")
+    return fouten
+
+
+# Echte treffers van /Search op '"wijziging 2026" omgevingsvisie', overgenomen
+# op 21 december 2026 uit de weergave van het portaal (de ruwe HTML hebben we
+# toen niet kunnen vastleggen: dit netwerk komt niet bij het portaal).
+_DOSSIER_ECHT = [
+    {"sleutel": BASIS + "/Agenda/Index/7aef89bd-b3bb-4210-80ec-ac861acc709a"
+                "#0960456d-2f29-4570-ba3c-d8420a58bd42",
+     "url": BASIS + "/Agenda/Index/7aef89bd-b3bb-4210-80ec-ac861acc709a"
+            "#0960456d-2f29-4570-ba3c-d8420a58bd42",
+     "titel": "10.4.23. D23 d.d. 8 december 2026 over Ontwerp-wijzigingsbesluit "
+              "'Omgevingsplan gemeente Nijmegen, wijziging 2026-02",
+     "onder": "Besluitronde (raadsvergadering) - woensdag 3 februari 2027 18:30",
+     "soort": "Agendapunt", "datum": "03-02-2027", "tekst": ""},
+    {"sleutel": BASIS + "/Agenda/Index/ee9fdb6a-d436-407a-84f9-0737de730c8e"
+                "#645ae58d-87cb-46b9-9321-699fa4beacef",
+     "url": BASIS + "/Agenda/Index/ee9fdb6a-d436-407a-84f9-0737de730c8e"
+            "#645ae58d-87cb-46b9-9321-699fa4beacef",
+     "titel": "3.2. Ontwerp wijzigingsbesluit \u2018Omgevingsvisie gemeente "
+              "Nijmegen, wijziging 2026\u2019 en omgevingseffectrapport",
+     "onder": "B&W Agenda en Besluiten - dinsdag 15 december 2026 12:00",
+     "soort": "Agendapunt", "datum": "15-12-2026", "tekst": ""},
+    {"sleutel": "6e5a39fe-c3c3-4817-ad7e-0f76a08c4dd3",
+     "url": "https://api0600.ibabs.eu/publicdownload.aspx?site=Nijmegen&id="
+            "6e5a39fe-c3c3-4817-ad7e-0f76a08c4dd3",
+     "titel": "Collegevoorstel Ontwerp wijzigingsbesluit \u2018Omgevingsvisie "
+              "gemeente Nijmegen, wijziging 2026\u2019 en omgevingseffectrapport",
+     "onder": "", "soort": "Document", "datum": "15-12-2026",
+     "tekst": "In deze startnotitie is de aanpak, inhoud en het proces van de "
+              "eerste actualisatie van de omgevingsvisie (de zogenaamde "
+              "wijziging 2026 ) beschreven."},
+    {"sleutel": "2c5ed455-7f0b-486f-b397-fca7148878ea",
+     "url": "https://api0600.ibabs.eu/publicdownload.aspx?site=Nijmegen&id="
+            "2c5ed455-7f0b-486f-b397-fca7148878ea",
+     "titel": "CV Bijlage 1 Brief aan de raad Ontwerp wijzigingsbesluit "
+              "\u2018Omgevingsvisie gemeente Nijmegen, wijziging 2026\u2019 en "
+              "omgevingseffectrapport",
+     "onder": "", "soort": "Document", "datum": "15-12-2026",
+     "tekst": "Hierin zijn de onderwerpen benoemd waarop we de omgevingsvisie "
+              "willen actualiseren."},
+    {"sleutel": "93624b3d-ebb8-42c0-bc25-a67c91532fe3",
+     "url": "https://api0600.ibabs.eu/publicdownload.aspx?site=Nijmegen&id="
+            "93624b3d-ebb8-42c0-bc25-a67c91532fe3",
+     "titel": "Collegevoorstel Wijzigingsbesluit 2026-D van Mandaatbesluit "
+              "gemeente Nijmegen 2019",
+     "onder": "", "soort": "Document", "datum": "15-12-2026",
+     "tekst": "Het Wijzigingsbesluit 2026-D van het Mandaatbesluit gemeente "
+              "Nijmegen 2019 vaststellen waarin een aantal mandaatregisters "
+              "worden aangepast. Verder worden twee nieuwe mandaten ingevoerd "
+              "die zien op het Omgevingsplan."},
+]
+
+
+def proef_dossiers():
+    """Op het echte dossiers.txt en echte treffers van 21 december 2026."""
+    fouten = []
+    hier = os.path.dirname(os.path.abspath(__file__))
+    ds = lees_dossiers(os.path.join(hier, DOSSIERS_PAD))
+    ov = [d for d in ds if d["naam"] == "Omgevingsvisie Nijmegen, wijziging 2026"]
+    if len(ov) != 1 or len(ov[0]["datums"]) != 2:
+        return [f"dossiers.txt niet gelezen zoals bedoeld: {ds}"]
+    ov = ov[0]
+    for kapot in ("[X]\nmoet: a\n", "[X]\nzoek: a\nmoet: a\nzoekterm: b\n",
+                  "zoek: a\n", "[X]\nzoek: a\nmoet: a\ndatum: 28-01-2027 | x\n"):
+        try:
+            lees_dossiers(tekst=kapot)
+            fouten.append(f"een kapot dossiers.txt wordt stil gelezen: {kapot!r}")
+        except ValueError:
+            pass
+
+    E = _DOSSIER_ECHT
+    bij = [t["sleutel"] for t in E if _hoort_bij(ov, t)]
+    if bij != [E[1]["sleutel"], E[2]["sleutel"], E[3]["sleutel"]]:
+        fouten.append(f"het filter laat verkeerde treffers door: {bij} "
+                      f"(omgevingsplan 2026-02 en mandaatbesluit horen er niet bij)")
+
+    nu, dag = "2026-12-21T04:41Z", dt.date(2026, 12, 21)
+    st, r = dossier_regels({}, ov, E, nu, dag)
+    if r:
+        fouten.append(f"de nulmeting van een dossier meldt: {r}")
+    # Een stuk dat er bij de nulmeting nog niet was: de brief aan de raad.
+    st0, _ = dossier_regels({}, ov, E[:3] + E[4:], nu, dag)
+    st1, r1 = dossier_regels(st0, ov, E, nu, dag)
+    if len(r1) != 1 or "Brief aan de raad" not in r1[0] or E[3]["url"] not in r1[0]:
+        fouten.append(f"een nieuw stuk in het dossier komt niet precies een keer: {r1}")
+    _, r1b = dossier_regels(st1, ov, E, nu, dag)
+    if r1b:
+        fouten.append(f"een gemeld stuk komt de volgende dag terug: {r1b}")
+    # Een agendapunt noemt de vergadering.
+    st2, _ = dossier_regels({}, ov, E[2:], nu, dag)
+    _, r2 = dossier_regels(st2, ov, E, nu, dag)
+    if len(r2) != 1 or "Agendapunt" not in r2[0] or "B&W Agenda en Besluiten" not in r2[0]:
+        fouten.append(f"een agendapunt zegt niet in welke vergadering: {r2}")
+    # Mislukt zoeken: niets vergeten, fout bewaard.
+    st3, r3 = dossier_regels(st1, ov, RuntimeError("HTTP 500"), nu, dag)
+    o1, o3 = st1["dossiers"][ov["naam"]], st3["dossiers"][ov["naam"]]
+    if o3.get("gezien") != o1.get("gezien") or "500" not in o3.get("fout", ""):
+        fouten.append("een mislukte dossierronde wist wat we zagen of zwijgt erover")
+    # Herinneringen: een week voor de datum, elke datum een keer.
+    _, rd = dossier_regels(st1, ov, E, nu, dt.date(2027, 1, 10))
+    if rd:
+        fouten.append(f"herinnering te vroeg: {rd}")
+    st4, r4 = dossier_regels(st1, ov, E, nu, dt.date(2027, 1, 11))
+    if len(r4) != 1 or "over 7 dagen (18-01-2027)" not in r4[0] or "Inloop" not in r4[0]:
+        fouten.append(f"herinnering voor de inloopavond klopt niet: {r4}")
+    st5, r5 = dossier_regels(st4, ov, E, nu, dt.date(2027, 1, 12))
+    if r5:
+        fouten.append(f"een herinnering komt twee keer: {r5}")
+    _, r6 = dossier_regels(st5, ov, RuntimeError("x"), nu, dt.date(2027, 1, 28))
+    if len(r6) != 1 or "vandaag (28-01-2027)" not in r6[0] or "zienswijze" not in r6[0]:
+        fouten.append(f"de herinnering voor de laatste dag ontbreekt als zoeken "
+                      f"mislukt: {r6}")
+    # Het dossierblok gaat voor en de melding blijft binnen MAX_TEKENS.
+    lang = [f"- {'Een heel lange titel ' * 40} {i}" for i in range(40)]
+    m = melding_tekst(lang, lang, [(ov["naam"], r1 + lang)])
+    if not m.startswith(dossier_kop(ov["naam"])) or len(m) > MAX_TEKENS \
+            or KOP_LIJSTEN not in m or KOP_DOCUMENTEN not in m:
+        fouten.append(f"dossierblok niet voorop, of de melding te lang ({len(m)})")
+    if melding_tekst([], [], [(ov["naam"], [])]) != "":
+        fouten.append("een dossier zonder nieuws maakt toch een melding")
+    if melding_tekst(["- kort"], [], [(ov["naam"], [])]) != KOP_LIJSTEN + "\n- kort":
+        fouten.append("een leeg dossier verbouwt de gewone melding")
     return fouten
 
 
