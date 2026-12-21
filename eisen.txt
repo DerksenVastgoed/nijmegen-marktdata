@@ -786,8 +786,11 @@ waarom: 21 december 2026. Het ontwerp van de omgevingsvisie, wijziging 2026,
   raad-digest en stond niet in de brief van die dag; de zienswijzetermijn
   liep toen al. Gemeten op 21 december: de zoekopdracht op het portaal gaf
   123 treffers, waaronder het Omgevingsplan 2026-02 en het Mandaatbesluit
-  2026-D, die er niet over gaan; vandaar het "moet"-filter.
-proef: raadsinformatie:het filter laat verkeerde treffers door; raadsinformatie:de nulmeting van een dossier meldt; raadsinformatie:een nieuw stuk in het dossier komt niet precies een keer; raadsinformatie:een agendapunt zegt niet in welke vergadering; raadsinformatie:een herinnering komt twee keer; raadsinformatie:een kapot dossiers.txt wordt stil gelezen
+  2026-D, die er niet over gaan; vandaar het "moet"-filter. In de eerste
+  echte ronde liet dat filter nog drie stukken over het Omgevingsplan
+  "wijziging 2026-01" en "-02" door; sindsdien mag een moet-tekst niet
+  doorlopen in een letter, cijfer of streepje.
+proef: raadsinformatie:het filter laat verkeerde treffers door; raadsinformatie:het filter neemt het omgevingsplan mee; raadsinformatie:de nulmeting van een dossier meldt; raadsinformatie:een nieuw stuk in het dossier komt niet precies een keer; raadsinformatie:een agendapunt zegt niet in welke vergadering; raadsinformatie:een herinnering komt twee keer; raadsinformatie:een kapot dossiers.txt wordt stil gelezen
 soort: gegevens
 let op: of het blok ook bovenaan de brief zelf komt, beslist het model dat
   de brief schrijft in de briefrepo; daar is niets aan veranderd. De naam
