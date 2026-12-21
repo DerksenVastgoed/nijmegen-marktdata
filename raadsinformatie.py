@@ -538,7 +538,14 @@ def _hoort_bij(dossier, t):
     tekst = " ".join((t.get("titel") or "", t.get("onder") or "",
                       t.get("tekst") or "")).lower()
     tekst = tekst.replace("\u2018", "'").replace("\u2019", "'")
-    return all(m in tekst for m in dossier["moet"])
+    # Een moet-tekst telt alleen als hij niet doorloopt in een letter, cijfer
+    # of streepje. WAAROM (21 december 2026, de eerste echte ronde): van de
+    # dertien stukken die het filter doorliet, gingen er drie over het
+    # Omgevingsplan "wijziging 2026-01" en "2026-02". Hun titel bevat
+    # "wijziging 2026" als begin van "wijziging 2026-02", en de omgevingsvisie
+    # wordt in elk omgevingsplanstuk wel genoemd.
+    return all(re.search(re.escape(m) + r"(?![\w-])", tekst)
+               for m in dossier["moet"])
 
 
 def dossier_regels(stand, dossier, uitkomst, nu, vandaag):
@@ -743,11 +750,14 @@ def main():
     oude_stand = _lees(STAND_PAD, {})
     al_gemeld = nieuwe_titels(oude_stand, resultaten)
     # Wat bij een dossier hoort, staat in het dossierblok en niet nog eens
-    # tussen de woordtreffers.
+    # tussen de woordtreffers. Dat gaat NA het log hieronder: op 21 december
+    # stond elk dossierstuk daar als "nieuw op een lijst", elke ronde opnieuw,
+    # terwijl het niet nieuw was en op geen lijst stond.
+    dossiertitels = []
     for d in dossiers:
         u = dossierresultaten[d["naam"]]
         if not isinstance(u, Exception):
-            al_gemeld += [t["titel"] for t in u if _hoort_bij(d, t)]
+            dossiertitels += [t["titel"] for t in u if _hoort_bij(d, t)]
     # In het log welke lijststukken nieuw waren, ook als het filter ze liet
     # liggen: dan is na te gaan of het filter iets mist. Op 24 november stonden
     # er twee nieuwe punten op de termijnagenda en kwam er niets in de
@@ -755,7 +765,8 @@ def main():
     for titel in al_gemeld:
         print(f"  nieuw op een lijst: {_schoon(titel)[:100]}", file=sys.stderr)
     stand, regels = verwerk(oude_stand, resultaten, nu)
-    stand, docregels = verwerk_zoeken(stand, zoekresultaten, nu, al_gemeld)
+    stand, docregels = verwerk_zoeken(stand, zoekresultaten, nu,
+                                      al_gemeld + dossiertitels)
     dossierblokken = []
     for d in dossiers:
         stand, r = dossier_regels(stand, d, dossierresultaten[d["naam"]], nu, vandaag)
@@ -1113,6 +1124,21 @@ def proef_dossiers():
     if bij != [E[1]["sleutel"], E[2]["sleutel"], E[3]["sleutel"]]:
         fouten.append(f"het filter laat verkeerde treffers door: {bij} "
                       f"(omgevingsplan 2026-02 en mandaatbesluit horen er niet bij)")
+
+    # Echte titels uit de eerste ronde (21 december 2026, run 50822066480),
+    # die het filter toen doorliet. Hun fragment hebben we niet; de proef
+    # geeft ze het zwaarste geval mee: een fragment dat de omgevingsvisie
+    # noemt.
+    for titel in ("Collegevoorstel ontwerp wijzigingsbesluit Omgevingsplan "
+                  "gemeente Nijmegen, wijziging 2026-02",
+                  "Collegevoorstel Definitief wijzigingsbesluit 'Omgevingsplan "
+                  "gemeente Nijmegen, wijziging 2026-01"):
+        if _hoort_bij(ov, {"titel": titel, "tekst": "Dit past binnen de "
+                           "omgevingsvisie."}):
+            fouten.append(f"het filter neemt het omgevingsplan mee: {titel}")
+    if not _hoort_bij(ov, {"titel": "CV Bijlage 6 Participatieverslag "
+                                    "Omgevingsvisie, wijziging 2026"}):
+        fouten.append("het filter mist een titel die eindigt op 'wijziging 2026'")
 
     nu, dag = "2026-12-21T04:41Z", dt.date(2026, 12, 21)
     st, r = dossier_regels({}, ov, E, nu, dag)
