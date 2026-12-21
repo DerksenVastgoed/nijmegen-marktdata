@@ -775,6 +775,27 @@ let op: de datum bij een treffer is die van de vergadering, niet van
   drie pagina's van een term staat, ziet hij niet.
 
 ---
+eis: Een gevolgd dossier (dossiers.txt) krijgt een eigen blok voor de
+  woordtreffers, met elk nieuw stuk een keer, een agendapunt met de naam van
+  de vergadering, en een week voor elke vaste datum een keer een
+  herinnering. Een treffer telt alleen als alle "moet"-teksten erin staan.
+  Een kapot dossiers.txt laat de ronde falen in plaats van stil niets te
+  volgen, en een mislukte zoekronde houdt de herinneringen niet tegen.
+waarom: 21 december 2026. Het ontwerp van de omgevingsvisie, wijziging 2026,
+  kwam op 17 december als vier woordtreffers (optoppen, plint) in het
+  raad-digest en stond niet in de brief van die dag; de zienswijzetermijn
+  liep toen al. Gemeten op 21 december: de zoekopdracht op het portaal gaf
+  123 treffers, waaronder het Omgevingsplan 2026-02 en het Mandaatbesluit
+  2026-D, die er niet over gaan; vandaar het "moet"-filter.
+proef: raadsinformatie:het filter laat verkeerde treffers door; raadsinformatie:de nulmeting van een dossier meldt; raadsinformatie:een nieuw stuk in het dossier komt niet precies een keer; raadsinformatie:een agendapunt zegt niet in welke vergadering; raadsinformatie:een herinnering komt twee keer; raadsinformatie:een kapot dossiers.txt wordt stil gelezen
+soort: gegevens
+let op: of het blok ook bovenaan de brief zelf komt, beslist het model dat
+  de brief schrijft in de briefrepo; daar is niets aan veranderd. De naam
+  van de vergadering bij een agendapunt komt uit de regel onder de titel;
+  dat die regel bij een agendapunt de vergadering is, is gezien in de
+  weergave van het portaal en niet in ruwe HTML vastgelegd.
+
+---
 eis: De tekst van elk artikel waar een bestemming naar verwijst, staat in
   planregels.json; een mislukte ophaling laat een oude tekst staan.
 waarom: 28 november. Wat een aanduiding toestaat, staat alleen in het

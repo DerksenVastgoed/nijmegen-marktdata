@@ -1,0 +1,27 @@
+# Dossiers die we volgen in de raadsstukken van Nijmegen.
+#
+# Een dossier is een beleidstraject dat maanden loopt: ontwerp, inspraak,
+# commissie, amendementen, besluit. De gewone zoektermen in raadsinformatie.py
+# vangen losse woorden; een dossier volgt alles wat bij een traject hoort,
+# ook een amendement waarvan de titel het woord niet bevat.
+#
+#   [naam]                  zoals het in de brief heet
+#   zoek: ...               de zoekopdracht op het raadsportaal
+#   moet: a; b              een treffer telt alleen als al deze stukken tekst
+#                           in titel, vergadering of fragment staan (hoofdletters
+#                           tellen niet). Het portaal zoekt ruim: op 21 december
+#                           2026 gaf "wijziging 2026" omgevingsvisie ook het
+#                           Omgevingsplan 2026-02 en het Mandaatbesluit 2026-D.
+#   datum: JJJJ-MM-DD | ...  een vaste datum; een week ervoor komt er een keer
+#                           een herinnering in de brief
+#   tot: JJJJ-MM-DD          na deze datum wordt het dossier niet meer gevolgd
+#
+# Hier staat alleen openbaar beleid. Niets over eigen panden: deze repo is
+# openbaar.
+
+[Omgevingsvisie Nijmegen, wijziging 2026]
+zoek: "wijziging 2026" omgevingsvisie
+moet: omgevingsvisie; wijziging 2026
+datum: 2027-01-18 | Inloopbijeenkomst over het ontwerp op het stadhuis, Korte Nieuwstraat 6, 19.00 tot 20.30 uur
+datum: 2027-01-28 | Laatste dag van de terinzagelegging: tot en met deze dag kan iedereen een zienswijze indienen, schriftelijk of digitaal
+tot: 2027-12-31
