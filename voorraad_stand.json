@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-20",
+ "datum": "2026-12-21",
  "ronde": {
   "bag": {
    "adressen_bijgewerkt": 0,
@@ -7,7 +7,7 @@
    "adressen_onveranderd": 24481,
    "adressen_verwijderd": 0,
    "buiten_de_ring": 133949,
-   "datum": "2026-12-20",
+   "datum": "2026-12-21",
    "fouten": 0,
    "historie_overgeslagen": 2576,
    "laatste_fout": "",
@@ -38,13 +38,13 @@
    "postcodes_nijmegen": 1517,
    "postcodes_totaal": 1517,
    "punt_behouden": 0,
-   "ronde_cyclus_begonnen": "2026-12-20",
+   "ronde_cyclus_begonnen": "2026-12-21",
    "ronde_cyclus_runs": 1,
    "ronde_hervat": false,
    "ronde_objecten": 165815,
    "ronde_paginas": 171,
    "ronde_ronde_af": true,
-   "ronde_seconden": 225.9,
+   "ronde_seconden": 239.3,
    "ronde_tegels": 16,
    "ronde_tegels_deze_run": 16,
    "ronde_tegels_gedeeld": 0,
@@ -65,10 +65,10 @@
    "zonder_punt": 0,
    "zonder_vbo": 0
   },
-  "bijgewerkt": "2026-12-20",
+  "bijgewerkt": "2026-12-21",
   "labels": {
    "aanroepen_per_minuut": 0.0,
-   "datum": "2026-12-20",
+   "datum": "2026-12-21",
    "fouten": 0,
    "geen_label_bekend": 0,
    "gevraagd": 0,
@@ -89,9 +89,9 @@
    "seconden": 0.0
   },
   "panden": {
-   "cyclus_begonnen": "2026-12-20",
+   "cyclus_begonnen": "2026-12-21",
    "cyclus_runs": 1,
-   "datum": "2026-12-20",
+   "datum": "2026-12-21",
    "fout": "",
    "hervat": false,
    "met_bouwjaar": 187859,
@@ -112,7 +112,7 @@
     "Verbouwing pand": 452
    },
    "ronde_af": true,
-   "seconden": 277.0,
+   "seconden": 398.8,
    "tegels": 16,
    "tegels_deze_run": 16,
    "tegels_gedeeld": 0,
