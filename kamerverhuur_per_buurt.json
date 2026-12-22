@@ -3,7 +3,7 @@
   "2023": 13,
   "2024": 1,
   "2025": 102,
-  "2026": 115
+  "2026": 116
  },
  "per_buurt": {
   "'t Acker": {
@@ -49,10 +49,10 @@
    "totaal": 82
   },
   "Brakkenstein": {
-   "alleen_melding_of_besluit": 3,
+   "alleen_melding_of_besluit": 4,
    "alleen_vergunning": 21,
    "beide": 0,
-   "totaal": 24
+   "totaal": 25
   },
   "De Kamp": {
    "alleen_melding_of_besluit": 4,

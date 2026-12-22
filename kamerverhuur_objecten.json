@@ -7931,6 +7931,18 @@
   "buurt": "Hunnerberg",
   "straat": "Pater Brugmanstraat"
  },
+ "patereijmardweg19": {
+  "adres": "Pater Eijmardweg 19",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   }
+  ],
+  "buurt": "Brakkenstein",
+  "straat": "Pater Eijmardweg"
+ },
  "paukenstraat105": {
   "adres": "Paukenstraat 105",
   "bronnen": [
