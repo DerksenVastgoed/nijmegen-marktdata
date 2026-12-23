@@ -3,7 +3,7 @@
   "2023": 13,
   "2024": 1,
   "2025": 102,
-  "2026": 116
+  "2026": 120
  },
  "per_buurt": {
   "'t Acker": {
@@ -103,10 +103,10 @@
    "totaal": 8
   },
   "Hazenkamp": {
-   "alleen_melding_of_besluit": 6,
+   "alleen_melding_of_besluit": 7,
    "alleen_vergunning": 29,
    "beide": 3,
-   "totaal": 38
+   "totaal": 39
   },
   "Hees": {
    "alleen_melding_of_besluit": 3,
@@ -209,6 +209,12 @@
    "alleen_vergunning": 3,
    "beide": 0,
    "totaal": 7
+  },
+  "Weezenhof": {
+   "alleen_melding_of_besluit": 1,
+   "alleen_vergunning": 0,
+   "beide": 0,
+   "totaal": 1
   },
   "Wolfskuil": {
    "alleen_melding_of_besluit": 7,

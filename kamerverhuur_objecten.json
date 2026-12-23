@@ -4358,6 +4358,18 @@
   "buurt": "Biezen",
   "straat": "Havikstraat"
  },
+ "hazenpark30": {
+  "adres": "Hazenpark 30",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   }
+  ],
+  "buurt": "Hazenkamp",
+  "straat": "Hazenpark"
+ },
  "heemraadstraat6": {
   "adres": "Heemraadstraat 6",
   "bronnen": [
@@ -5207,6 +5219,11 @@
  "janvangoyenstraat1": {
   "adres": "Jan van Goyenstraat 1",
   "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   },
    {
     "bron": "melding",
     "jaar": "2026",
@@ -7934,6 +7951,11 @@
  "patereijmardweg19": {
   "adres": "Pater Eijmardweg 19",
   "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   },
    {
     "bron": "melding",
     "jaar": "2026",
@@ -12040,6 +12062,18 @@
   ],
   "buurt": "'t Broek",
   "straat": "Wedesteinbroek"
+ },
+ "weezenhof2976": {
+  "adres": "Weezenhof 2976",
+  "bronnen": [
+   {
+    "bron": "melding",
+    "jaar": "2026",
+    "soort": "melding brandveilig gebruik"
+   }
+  ],
+  "buurt": "Weezenhof",
+  "straat": "Weezenhof"
  },
  "wegdoorjonkerbos100": {
   "adres": "Weg door Jonkerbos 100",
