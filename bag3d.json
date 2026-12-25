@@ -176882,9 +176882,43 @@
   },
   "0268100000109853": {
    "leeg": true
+  },
+  "0268100000022550": {
+   "b3_opp_buitenmuur": 79.99,
+   "b3_opp_dak_plat": 0.0,
+   "b3_opp_dak_schuin": 59.91,
+   "b3_opp_grond": 50.93,
+   "b3_bouwlagen": 3,
+   "b3_h_nok": 32.12838363647461,
+   "b3_h_maaiveld": 23.41200065612793,
+   "b3_dak_type": "slanted",
+   "b3_volume_lod13": 407.2638854980469,
+   "b3_kwaliteitsindicator": true,
+   "identificatie": "NL.IMBAG.Pand.0268100000022550",
+   "b3_h_dak_max": 32.084999084472656,
+   "b3_h_dak_min": 29.19099998474121,
+   "opgehaald": "2026-12-25",
+   "velden_versie": 3
+  },
+  "0268100000027156": {
+   "b3_opp_buitenmuur": 89.07,
+   "b3_opp_dak_plat": 18.21,
+   "b3_opp_dak_schuin": 78.84,
+   "b3_opp_grond": 76.87,
+   "b3_bouwlagen": 3,
+   "b3_h_nok": 35.416229248046875,
+   "b3_h_maaiveld": 25.833999633789062,
+   "b3_dak_type": "slanted",
+   "b3_volume_lod13": 547.599853515625,
+   "b3_kwaliteitsindicator": true,
+   "identificatie": "NL.IMBAG.Pand.0268100000027156",
+   "b3_h_dak_max": 35.3650016784668,
+   "b3_h_dak_min": 28.993000030517578,
+   "opgehaald": "2026-12-25",
+   "velden_versie": 3
   }
  },
- "bijgewerkt": "2026-12-24",
+ "bijgewerkt": "2026-12-25",
  "bron": "3D BAG, TU Delft en 3DGI, op basis van de BAG en het AHN; CC BY 4.0",
  "mislukt": {
   "0268100000106134": 1,
