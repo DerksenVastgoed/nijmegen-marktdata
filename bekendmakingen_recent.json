@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-25T19:26:39+00:00",
+ "opgehaald": "2026-12-25T23:31:42+00:00",
  "vanaf": "2026-11-25",
  "bron": "https://repository.overheid.nl/sru",
  "records": [
@@ -3058,6 +3058,12 @@
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-554214.html"
   },
   {
+   "titel": "uitschrijving basisregistratie personen",
+   "datum": "2026-11-26",
+   "type": "uitschrijving basisregistratie personen",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-552015.html"
+  },
+  {
    "titel": "Verzoek voor omgevingsvergunning aan Triangelstraat 59, 6544VH Nijmegen is vergunningsvrij",
    "datum": "2026-11-26",
    "type": "andere vergunning",
@@ -3194,12 +3200,6 @@
    "datum": "2026-11-26",
    "type": "omgevingsvergunning",
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-551288.html"
-  },
-  {
-   "titel": "Beschikking ambtshalve uitschrijving uit de basisregistratie personen",
-   "datum": "2026-11-26",
-   "type": "uitschrijving basisregistratie personen",
-   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-552015.html"
   },
   {
    "titel": "Aanvraag omgevingsvergunning voor het vernieuwen en verhogen van het dak, aan van Welderenstraat 82-84, 6511MR Nijmegen",
