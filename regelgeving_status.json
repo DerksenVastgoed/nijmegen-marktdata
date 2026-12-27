@@ -929,6 +929,46 @@
   "url": "",
   "waarom": "Legesverordening: wat een omgevingsvergunning of een omzettingsvergunning kost bij splitsen of verkameren"
  },
+ "CVDR774499_1": {
+  "bron": "gemeente",
+  "geldig_tot": "",
+  "geldig_vanaf": "2027-01-01",
+  "gewijzigd": "2027-01-01",
+  "term": "leges",
+  "titel": "Verordening op de heffing en de invordering van leges gemeente Nijmegen 2027",
+  "url": "",
+  "waarom": "Legesverordening: wat een omgevingsvergunning of een omzettingsvergunning kost bij splitsen of verkameren"
+ },
+ "CVDR774503_1": {
+  "bron": "gemeente",
+  "geldig_tot": "",
+  "geldig_vanaf": "2027-01-01",
+  "gewijzigd": "2027-01-01",
+  "term": "rioolheffing",
+  "titel": "Verordening op de heffing en de invordering van rioolheffing gemeente Nijmegen 2027",
+  "url": "",
+  "waarom": "Rioolheffing: een vaste last per pand of per gebruiker"
+ },
+ "CVDR774511_1": {
+  "bron": "gemeente",
+  "geldig_tot": "",
+  "geldig_vanaf": "2027-01-01",
+  "gewijzigd": "2027-01-01",
+  "term": "afvalstoffenheffing",
+  "titel": "Verordening op de heffing en de invordering van afvalstoffenheffing en reinigingsrechten gemeente Nijmegen 2027",
+  "url": "",
+  "waarom": "Afvalstoffenheffing: een vaste last per woning"
+ },
+ "CVDR774513_1": {
+  "bron": "gemeente",
+  "geldig_tot": "",
+  "geldig_vanaf": "2027-01-01",
+  "gewijzigd": "2027-01-01",
+  "term": "onroerende",
+  "titel": "Verordening op de heffing en de invordering van onroerende-zaakbelastingen gemeente Nijmegen 2027",
+  "url": "",
+  "waarom": "Verordening onroerendezaakbelastingen: het OZB-tarief voor woningen en niet-woningen, dat per WOZ-waarde doorwerkt in de exploitatiekosten"
+ },
  "CVDR78379_1": {
   "bron": "gemeente",
   "geldig_tot": "2012-01-23",
@@ -964,12 +1004,17 @@
    "stb-2026-454": "2026-12-13",
    "stb-2026-462": "2026-12-20",
    "stb-2026-474": "2026-12-20",
+   "stb-2026-483": "2026-12-27",
+   "stb-2026-488": "2026-12-27",
+   "stb-2026-489": "2026-12-27",
+   "stcrt-2026-41288": "2026-12-27",
    "stcrt-2026-42157": "2026-12-13",
-   "stcrt-2026-44417": "2026-12-20"
+   "stcrt-2026-44417": "2026-12-20",
+   "stcrt-2026-45249": "2026-12-27"
   },
-  "laatst_geslaagd": "2026-12-20",
+  "laatst_geslaagd": "2026-12-27",
   "zelftoets": {
-   "datum": "2026-12-20",
+   "datum": "2026-12-27",
    "stb-2026-155": "gevonden",
    "stb-2026-267": "gevonden",
    "stb-2026-401": "gevonden",
