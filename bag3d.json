@@ -176916,9 +176916,25 @@
    "b3_h_dak_min": 28.993000030517578,
    "opgehaald": "2026-12-25",
    "velden_versie": 3
+  },
+  "0268100000016833": {
+   "b3_opp_buitenmuur": 53.82,
+   "b3_opp_dak_plat": 22.74,
+   "b3_opp_dak_schuin": 81.07,
+   "b3_opp_grond": 74.71,
+   "b3_bouwlagen": 4,
+   "b3_h_maaiveld": 42.04999923706055,
+   "b3_dak_type": "slanted",
+   "b3_volume_lod13": 616.3319091796875,
+   "b3_kwaliteitsindicator": true,
+   "identificatie": "NL.IMBAG.Pand.0268100000016833",
+   "b3_h_dak_max": 50.83000183105469,
+   "b3_h_dak_min": 45.29399871826172,
+   "opgehaald": "2026-12-29",
+   "velden_versie": 3
   }
  },
- "bijgewerkt": "2026-12-25",
+ "bijgewerkt": "2026-12-29",
  "bron": "3D BAG, TU Delft en 3DGI, op basis van de BAG en het AHN; CC BY 4.0",
  "mislukt": {
   "0268100000106134": 1,
