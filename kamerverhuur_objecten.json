@@ -8091,6 +8091,18 @@
   "buurt": "Hengstdal",
   "straat": "de Pijnboomstraat"
  },
+ "pijnboomstraat21": {
+  "adres": "Pijnboomstraat 21",
+  "bronnen": [
+   {
+    "bron": "besluit",
+    "jaar": "2026",
+    "soort": "besluit kamerverhuur"
+   }
+  ],
+  "buurt": "Hengstdal",
+  "straat": "Pijnboomstraat"
+ },
  "planetenstraat30": {
   "adres": "Planetenstraat 30",
   "bronnen": [
