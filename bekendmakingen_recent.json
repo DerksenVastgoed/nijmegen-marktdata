@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-30T08:29:59+00:00",
+ "opgehaald": "2026-12-30T20:24:57+00:00",
  "vanaf": "2026-11-30",
  "bron": "https://repository.overheid.nl/sru",
  "records": [
@@ -50,6 +50,12 @@
    "datum": "2026-12-30",
    "type": "omgevingsvergunning",
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-610965.html"
+  },
+  {
+   "titel": "Aanwijzingsbesluit veiligheidsrisicogebied kortstondig preventief fouilleren jaarwisseling 2026-2027",
+   "datum": "2026-12-30",
+   "type": "ander besluit van algemene strekking",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-612680.html"
   },
   {
    "titel": "Aanvraag omgevingsvergunning voor de bouw van een winkelcentrum en woningen , aan Weezenhof 5514 -5534, Nijmegen",
