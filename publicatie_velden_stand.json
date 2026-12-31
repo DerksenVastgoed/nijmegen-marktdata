@@ -1,9 +1,9 @@
 {
- "vastgelegd": 1660,
- "met_zaaknummer": 787,
+ "vastgelegd": 1676,
+ "met_zaaknummer": 802,
  "uitkomsten": {
-  "geen uitspraak": 1041,
-  "verleend": 532,
+  "geen uitspraak": 1047,
+  "verleend": 542,
   "geen vergunning nodig": 32,
   "buiten behandeling": 28,
   "geweigerd": 15,
@@ -11,8 +11,8 @@
   "ingetrokken": 3,
   "maatwerkvoorschriften gesteld": 1
  },
- "nu_ter_inzage": 210,
- "datum": "2026-12-30",
+ "nu_ter_inzage": 219,
+ "datum": "2026-12-31",
  "doorlooptijden": [
   {
    "zaaknummer": "Z2026-00008084",
