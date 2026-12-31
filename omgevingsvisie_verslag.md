@@ -88,13 +88,13 @@ Regeling: `https://lokaleregelgeving.overheid.nl/CVDR744138`
 - Nijmegen-Zuid: `3b3afab4346041bd86c272f25ceb4dba`, GML aanwezig
 
 Per ringbuurt, adressen uit voorraad.json per werkingsgebied:
-- Stadscentrum: Nijmegen-Centrum 4818, Nijmegen-Oost 112
-- Benedenstad: Nijmegen-Centrum 1713
+- Stadscentrum: Nijmegen-Centrum 4819, Nijmegen-Oost 112
+- Benedenstad: Nijmegen-Centrum 1714
 - Bottendaal: Nijmegen-Oost 2255
-- Galgenveld: Nijmegen-Oost 3119
+- Galgenveld: Nijmegen-Oost 3120
 - Altrade: Nijmegen-Oost 3101, Nijmegen-Centrum 75
 - Biezen: Nijmegen-Oud-West 5251, Nijmegen-Nieuw-West 160
-- Hunnerberg: Nijmegen-Oost 2080
+- Hunnerberg: Nijmegen-Oost 2081
 - St. Anna: Nijmegen-Midden 1780
 
 ## Ringbuurten
