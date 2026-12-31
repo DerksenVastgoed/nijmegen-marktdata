@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-31T08:31:38+00:00",
+ "opgehaald": "2026-12-31T20:40:13+00:00",
  "vanaf": "2026-12-01",
  "bron": "https://repository.overheid.nl/sru",
  "records": [
@@ -110,6 +110,12 @@
    "datum": "2026-12-31",
    "type": "omgevingsvergunning",
    "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-611692.html"
+  },
+  {
+   "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Watertorstraat 2027",
+   "datum": "2026-12-31",
+   "type": "ander besluit van algemene strekking",
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-612696.html"
   },
   {
    "titel": "Aanvraag omgevingsvergunning voor woongebouw: het splitsen van de woning in 5 wooneenheden , aan Steltsestraat 6A, 6663BR Lent",
